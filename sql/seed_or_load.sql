@@ -1,0 +1,10 @@
+-- PostgreSQL Bulk Load Reference Script (run after executing schema.sql)
+-- Prefer running: python scripts/load_database.py --target postgres
+-- If loading manually via psql from the repository root:
+--
+-- \copy dim_facility FROM 'dashboard/powerbi_data/dim_facility.csv' WITH (FORMAT csv, HEADER true);
+-- \copy dim_fuel FROM 'dashboard/powerbi_data/dim_fuel.csv' WITH (FORMAT csv, HEADER true);
+-- \copy dim_application FROM 'dashboard/powerbi_data/dim_application.csv' WITH (FORMAT csv, HEADER true);
+-- \copy dim_geography FROM 'dashboard/powerbi_data/dim_geography.csv' WITH (FORMAT csv, HEADER true);
+-- \copy dim_primary_title FROM 'dashboard/powerbi_data/dim_primary_title.csv' WITH (FORMAT csv, HEADER true);
+-- \copy fact_energy_consumption FROM 'dashboard/powerbi_data/fact_energy_consumption.csv' WITH (FORMAT csv, HEADER true);

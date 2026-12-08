@@ -1,0 +1,452 @@
+facility_id,distinct_fuels,distinct_applications,total_mmbtu,total_gwh_t,thermal_process_mmbtu,facility_name,state_code,city_display,primary_title,sector_name,reporting_year_scope,share_pct,rank
+55419,2,2,59764319.0,17515.188733649,21574952.0,Plaquemine Cogeneration Plant,LA,Plaquemine,Chemical Manufacturing,Industrial NAICS Cogen,2024,2.1797510670531905,1
+50625,2,2,47006185.0,13776.149644135001,14740596.0,ExxonMobil Beaumont Refinery,TX,Beaumont,Petroleum Refineries,Industrial NAICS Cogen,2024,1.714430677472451,2
+55470,2,2,46130504.0,13519.512937784,26855996.0,Green Power 2,TX,Texas City,Petroleum Refineries,Industrial NAICS Cogen,2024,1.6824924470017215,3
+50481,5,1,41866716.0,12269.920324835999,35643662.0,Tennessee Eastman Operations,TN,Kingsport,Chemical Manufacturing,Industrial NAICS Cogen,2024,1.526981657316515,4
+10554,2,2,38629253.0,11321.113805963,16521167.0,Formosa Utility Venture Ltd,TX,Point Comfort,Plastics Material and Resin Manufacturing,Industrial NAICS Cogen,2024,1.4089034536847589,5
+1391,2,2,38288617.0,11221.283272807,26413418.0,Louisiana 1,LA,Baton Rouge,Petroleum Refineries,Industrial NAICS Cogen,2024,1.3964796246024476,6
+55089,2,2,37574959.0,11012.130809089,4533696.0,Taft Cogeneration Facility,LA,Hahnville,Chemical Manufacturing,Industrial NAICS Cogen,2024,1.370450769709764,7
+10298,2,1,35015477.0,10262.020859867,26023344.0,Bayou Cogen Plant,TX,Pasadena,Chemical Manufacturing,Industrial NAICS Cogen,2024,1.2771001934135056,8
+50973,2,3,34384346.0,10077.054666566,27269563.0,Motiva Enterprises Port Arthur Refinery,TX,Port Arthur,Petroleum Refineries,Industrial NAICS Cogen,2024,1.254081300306059,9
+10692,1,1,32946075.0,9655.539146325,20352020.0,ExxonMobil Baytown Turbine,TX,Baytown,Industrial Gas Manufacturing,Industrial NAICS Cogen,2024,1.201624034843674,10
+50216,3,2,31699330.0,9290.15434243,18643277.0,Watson Cogeneration,CA,Carson,Petroleum Refineries,Industrial NAICS Cogen,2024,1.1561521916173965,11
+10865,3,1,28834845.0,8450.656858995,24660295.0,Archer Daniels Midland Decatur,IL,Decatur,Food Manufacturing,Industrial NAICS Cogen,2024,1.051677409008264,12
+50900,6,1,28178841.0,8258.401110711,18460564.0,Covington Facility,VA,Covington,Paperboard Mills,Industrial NAICS Cogen,2024,1.0277513366808746,13
+10789,2,2,27119143.0,7947.834358153,12522813.0,Sabine River Operations,TX,Orange,Plastics Material and Resin Manufacturing,Industrial NAICS Cogen,2024,0.9891015555923603,14
+50152,2,2,26772936.0,7846.371126456,17819685.0,Dow St Charles Operations,LA,Taft,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.9764745384975737,15
+55313,2,2,26001547.0,7620.299380837,12135037.0,Ingleside Cogeneration,TX,Houston,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.9483400926610354,16
+50489,2,2,25598798.0,7502.265328658,18921629.0,PPG Powerhouse C,LA,Lake Charles,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.933650850364062,17
+10864,3,2,25090654.0,7353.343058433999,19973185.0,Archer Daniels Midland Cedar Rapids,IA,Cedar Rapids,Food Manufacturing,Industrial NAICS Cogen,2024,0.9151175943218295,18
+50296,4,1,24757484.0,7255.700593364,22696352.0,Packaging Corp of America,TN,Counce,Paperboard Mills,Industrial NAICS Cogen,2024,0.9029660685425411,19
+54562,3,1,24264328.0,7111.170871288,22925596.0,Longview Fibre,WA,Longview,Paperboard Mills,Industrial NAICS Cogen,2024,0.8849794615634892,20
+52175,1,1,23509360.0,6889.91164456,22615835.0,CITGO Refinery Powerhouse,LA,Sulphur,Petroleum Refineries,Industrial NAICS Cogen,2024,0.8574439298093164,21
+54104,5,1,23282896.0,6823.541613616,20727190.0,Ashdown,AR,Ashdown,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.8491842331557139,22
+10245,3,1,22611738.0,6626.844667398,16735855.0,ArcelorMittal Burns Harbor,IN,Burns Harbor,Iron and Steel Mills and Ferroalloy Manufacturing,Industrial NAICS Cogen,2024,0.8247054573386366,23
+54802,3,2,22525786.0,6601.654628806,19053164.0,Mead Coated Board,AL,Mahrt,Paperboard Mills,Industrial NAICS Cogen,2024,0.8215705774161305,24
+50733,3,1,22290522.0,6532.705573062,17108359.0,Gary Works,IN,Gary,Iron and Steel Mills and Ferroalloy Manufacturing,Industrial NAICS Cogen,2024,0.8129899232127554,25
+55117,1,1,22252442.0,6521.545429382,8435712.0,RS Cogen,LA,Lake Charles,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.811601052361012,26
+10560,4,1,21897074.0,6417.397374254,19947259.0,Jesup Plant,GA,Jesup,Paper Manufacturing,Industrial NAICS Cogen,2024,0.7986399111624224,27
+50398,3,1,21122791.0,6190.477481161,16878300.0,International Paper Savanna Mill,GA,Savannah,Paperboard Mills,Industrial NAICS Cogen,2024,0.7703999140589476,28
+50192,3,1,20874067.0,6117.583689757,17730849.0,International Paper Valliant OK,OK,Valliant,Paperboard Mills,Industrial NAICS Cogen,2024,0.7613283406942157,29
+52193,2,2,20331453.0,5958.559262162999,14237950.0,Delaware City Plant,DE,Delaware City,Petroleum Refineries,Industrial NAICS Cogen,2024,0.7415378793405442,30
+52151,4,1,20316356.0,5954.134769276,16465809.0,Sylvamo Corporation Eastover Facility,SC,Eastover,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.7409872547804399,31
+50101,3,1,20229754.0,5928.754234534001,18314620.0,WestRock (TX),TX,Evadale,Paper Manufacturing,Industrial NAICS Cogen,2024,0.7378286677661892,32
+50189,4,1,19915447.0,5836.639967737,18198972.0,Domtar Paper Co LLC Plymouth NC,NC,Plymouth,Paper Manufacturing,Industrial NAICS Cogen,2024,0.7263651217893282,33
+52140,3,1,19868953.0,5823.013924663,17329806.0,International Paper Prattville Mill,AL,Prattville,Paperboard Mills,Industrial NAICS Cogen,2024,0.7246693717530638,34
+50810,3,1,19627400.0,5752.2217454,17153589.0,Westrock Hodge (LA),LA,Hodge,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.7158593423189477,35
+10488,3,1,19571813.0,5735.930807723,17706052.0,DeRidder Mill,LA,Deridder,Paperboard Mills,Industrial NAICS Cogen,2024,0.7138319483054012,36
+50406,8,1,19388864.0,5682.313761343999,16862582.0,Somerset Plant,ME,Skowhegan,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.7071593502629753,37
+50043,2,2,19278078.0,5649.845597537999,9088272.0,Houston Chemical Complex Battleground,TX,Houston,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.7031187135460313,38
+54096,2,3,19211079.0,5630.210133609,16796597.0,International Paper Riverdale Mill,AL,Selma,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.7006750959463478,39
+50028,3,2,19085565.0,5593.425620115,12982827.0,Plant 31 Paper Mill,LA,West Monroe,Paperboard Mills,Industrial NAICS Cogen,2024,0.6960972930029208,40
+55051,2,1,19030796.0,5577.374414516,11962126.0,Westlake Plaquemine,LA,Plaquemine,All Other Basic Inorganic Chemical Manufacturing (Legacy NAICS 325188),Industrial NAICS Cogen,2024,0.6940997334525235,41
+54087,6,1,19006589.0,5570.280044819,15713416.0,International Paper Georgetown Mill,SC,Georgetown,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.6932168448835071,42
+54101,6,1,18919453.0,5544.743010163,16079557.0,Georgia-Pacific Cedar Springs,GA,Cedar Springs,Paperboard Mills,Industrial NAICS Cogen,2024,0.6900387815815769,43
+10202,5,1,18835072.0,5520.013386112,16031357.0,Fernandina Beach Mill,FL,Fernandina Beach,Paperboard Mills,Industrial NAICS Cogen,2024,0.6869611998761949,44
+10860,3,1,18640666.0,5463.038625286,13398630.0,Archer Daniels Midland Clinton,IA,Clinton,Food Manufacturing,Industrial NAICS Cogen,2024,0.6798707369874344,45
+50637,3,1,17251003.0,5055.768700213,15524008.0,Clearwater Paper IPP Lewiston,ID,Lewiston,Paperboard Mills,Industrial NAICS Cogen,2024,0.6291863243181569,46
+10233,3,1,17231302.0,5049.9949084419995,15034369.0,Leaf River Cellulose LLC,MS,New Augusta,Paper Manufacturing,Industrial NAICS Cogen,2024,0.6284677806036035,47
+50304,3,2,17145164.0,5024.750358644,2883469.0,Shell Deer Park,TX,Deer Park,Petroleum and Coal Products Manufacturing,Industrial NAICS Cogen,2024,0.6253261168056136,48
+50482,3,1,17051767.0,4997.378406457,15164758.0,Clewiston Sugar House,FL,Clewiston,Crop Production,Industrial NAICS Cogen,2024,0.6219196995015099,49
+52120,1,1,16935210.0,4963.21892991,5598655.0,Freeport Energy,TX,Freeport,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.617668580282323,50
+10436,1,1,16665380.0,4884.13958198,10868119.0,ExxonMobil Baytown Refinery,TX,Baytown,Petroleum and Coal Products Manufacturing,Industrial NAICS Cogen,2024,0.6078272194124207,51
+10426,6,1,16659578.0,4882.439184038,15039141.0,Inland Paperboard Packaging Rome,GA,Rome,Paperboard Mills,Industrial NAICS Cogen,2024,0.6076156062642638,52
+10699,4,1,16543026.0,4848.281172846,14237148.0,Georgia-Pacific Consr Prods LP-Naheola,AL,Pennington,Paper Manufacturing,Industrial NAICS Cogen,2024,0.6033646694073209,53
+54097,3,1,16531592.0,4844.930199032,14441116.0,International Paper Texarkana Mill,TX,Queen City,Paperboard Mills,Industrial NAICS Cogen,2024,0.6029476434273097,54
+50187,6,1,16504811.0,4837.081464581001,15043096.0,Nippon Dynawave Packaging Longview WA,WA,Longview,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.6019708747749847,55
+10017,7,1,16430427.0,4815.2816713170005,14398021.0,WestRock-West Point Mill,VA,West Point,Paper Manufacturing,Industrial NAICS Cogen,2024,0.5992579081406341,56
+54358,4,1,16318665.0,4782.527470215,14250768.0,Clearwater Paper Corporation - Augusta,GA,Augusta,Paperboard Mills,Industrial NAICS Cogen,2024,0.5951816743136243,57
+54464,5,1,16274335.0,4769.535632785,14407476.0,Riverwood International Macon Mill,GA,Macon,Paper Manufacturing,Industrial NAICS Cogen,2024,0.5935648506566449,58
+54789,2,1,15642721.0,4584.427886191,12954017.0,Georgia-Pacific Brewton Mill,AL,Brewton,Paper Manufacturing,Industrial NAICS Cogen,2024,0.5705283413564095,59
+10208,6,1,15548608.0,4556.846095168,13757772.0,Escanaba Mill,MI,Escanaba,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.567095809778938,60
+54427,3,1,15507604.0,4544.8290118840005,13444590.0,Gaylord Container Bogalusa,LA,Bogalusa,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.5656002934867931,61
+10213,2,2,15318261.0,4489.338069531,907314.0,El Segundo Cogen,CA,El Segundo,Petroleum Refineries,Industrial NAICS Cogen,2024,0.5586944906064983,62
+10216,4,1,14795360.0,4336.09095056,10836838.0,Alabama River Pulp,AL,Perdue Hill,Paper Manufacturing,Industrial NAICS Cogen,2024,0.5396230106367662,63
+50250,3,1,14522974.0,4256.262513154,13005095.0,International Paper Pensacola,FL,Cantonment,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.5296884261876346,64
+50639,5,1,14496801.0,4248.591965871,12309289.0,Sappi Cloquet Mill,MN,Cloquet,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.5287338327842028,65
+54752,4,1,14352520.0,4206.3073889199995,11131916.0,International Paper Pine Hill Mill,AL,Pine Hill,Paperboard Mills,Industrial NAICS Cogen,2024,0.5234715513934369,66
+50806,5,1,14202102.0,4162.224235242,12574242.0,Florence Mill,SC,Florence,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.5179854385841534,67
+10605,5,1,14095745.0,4131.054082895,12646987.0,Brunswick Cellulose,GA,Brunswick,Paper Manufacturing,Industrial NAICS Cogen,2024,0.5141063383431119,68
+58933,1,2,13986539.0,4099.0489712690005,0.0,Shell Chemical Appalachia LLC,PA,Monaca,Petrochemical Manufacturing,Industrial NAICS Cogen,2024,0.5101233280953317,69
+50229,2,1,13877495.0,4067.0913371449997,12922870.0,Texas Petrochemicals,TX,Houston,Petrochemical Manufacturing,Industrial NAICS Cogen,2024,0.5061462263842631,70
+54995,2,1,13841791.0,4056.627530161,11141901.0,Indiana Harbor E 5 AC Station,IN,East Chicago,Iron and Steel Mills and Ferroalloy Manufacturing,Industrial NAICS Cogen,2024,0.5048440140709585,71
+57915,2,1,13711271.0,4018.375903241,12586195.0,Genesis Alkali,WY,Green River,Nonmetallic Mineral Mining and Quarrying,Industrial NAICS Cogen,2024,0.5000836300486493,72
+54763,4,1,13457918.0,3944.125486178,11772112.0,WestRock Demopolis Mill,AL,Demopolis,Paperboard Mills,Industrial NAICS Cogen,2024,0.4908432257182473,73
+50804,5,1,13410524.0,3930.235679204,5537027.0,Port Wentworth Mill,GA,Port Wentworth,Paper Manufacturing,Industrial NAICS Cogen,2024,0.4891146504780289,74
+55429,3,1,13095253.0,3837.838891963,11793298.0,Kentucky Mills,KY,Hawesville,Paper Manufacturing,Industrial NAICS Cogen,2024,0.47761594506048827,75
+50397,6,1,13071437.0,3830.859113027,10843685.0,Pixelle Specialty Solutions LLC - Spring,PA,Spring Grove,Paper Manufacturing,Industrial NAICS Cogen,2024,0.47674731721896724,76
+10684,2,1,12985168.0,3805.576170928,11748153.0,Argus Cogen Plant,CA,Trona,All Other Basic Inorganic Chemical Manufacturing (Legacy NAICS 325188),Industrial NAICS Cogen,2024,0.4736008755301795,77
+56708,1,1,12980100.0,3804.0908871,0.0,CFB Power Plant,TX,Point Comfort,Plastics Material and Resin Manufacturing,Industrial NAICS Non-Cogen,2024,0.47341603315946956,78
+60084,4,1,12847167.0,3765.132079857,10530111.0,PCA-Valdosta Mill,GA,Valdosta,Paperboard Mills,Industrial NAICS Cogen,2024,0.4685676411181149,79
+10611,2,1,12816541.0,3756.156487411,10889052.0,Georgia-Pacific Palatka Operations,FL,Palatka,Paper Manufacturing,Industrial NAICS Cogen,2024,0.46745063590000857,80
+54429,3,1,12641125.0,3704.747144875,7646490.0,Alabama Pine Pulp,AL,Perdue Hill,Paper Manufacturing,Industrial NAICS Cogen,2024,0.4610527848146778,81
+50184,4,1,12328292.0,3613.064864732,10517027.0,Columbus MS,MS,Columbus,Paper Manufacturing,Industrial NAICS Cogen,2024,0.4496429992274038,82
+55044,5,1,12174744.0,3568.064398824,10954110.0,Packaging Corp. of America Jackson Mill,AL,Jackson,Paper Manufacturing,Industrial NAICS Cogen,2024,0.4440427276532579,83
+52109,2,2,12140127.0,3557.9191600169997,8015289.0,Richmond Cogen,CA,Richmond,Petroleum Refineries,Industrial NAICS Cogen,2024,0.44278016089183997,84
+54268,2,1,11729655.0,3437.6217205049998,6020059.0,HF Sinclair Puget Sound Refining,WA,Anacortes,Petroleum Refineries,Industrial NAICS Cogen,2024,0.42780924187249236,85
+54318,2,1,11416344.0,3345.799352424,10418397.0,General Chemical,WY,Green River,All Other Basic Inorganic Chemical Manufacturing (Legacy NAICS 325188),Industrial NAICS Cogen,2024,0.4163820224546738,86
+50846,1,2,11400281.0,3341.0917529509998,9534154.0,"Atlantic Alumina, Gramercy Operations",LA,Gramercy,Primary Metal Manufacturing,Industrial NAICS Cogen,2024,0.41579616550899234,87
+10244,5,1,11252440.0,3297.76384324,10142489.0,Pixelle Specialty Solutions LLC - Chilli,OH,Chillicothe,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.41040404220036375,88
+52130,2,1,11050211.0,3238.4963879809998,9036313.0,Whiting Refinery,IN,Whiting,Petroleum Refineries,Industrial NAICS Cogen,2024,0.4030282553443452,89
+10416,3,2,11035311.0,3234.129630081,8697751.0,Pensacola Florida Plant,FL,Cantonment,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.40248481585666207,90
+50254,6,1,10915990.0,3199.16010529,9947094.0,KapStone Kraft Paper Corp,NC,Roanoke Rapids,Paperboard Mills,Industrial NAICS Cogen,2024,0.3981328867888875,91
+50465,4,1,10724509.0,3143.042577139,8809521.0,Flint River Operations,GA,Oglethorpe,Paper Manufacturing,Industrial NAICS Cogen,2024,0.39114910581297757,92
+50732,2,1,10671783.0,3127.590115593,8771846.0,Mon Valley Works,PA,Dravosburg,Iron and Steel Mills and Ferroalloy Manufacturing,Industrial NAICS Cogen,2024,0.38922605947555594,93
+55309,2,2,10402735.0,3048.7399491849997,3725028.0,Air Products Port Arthur,TX,Port Arthur,Industrial Gas Manufacturing,Industrial NAICS Cogen,2024,0.3794132200606447,94
+50251,4,1,10386214.0,3043.898123194,8380325.0,Billerud Quinnesec Mill,MI,Norway,Paper Manufacturing,Industrial NAICS Cogen,2024,0.37881065873339553,95
+54912,2,2,10329903.0,3027.395002113,5349425.0,Martinez Refining,CA,Martinez,Petroleum and Coal Products Manufacturing,Industrial NAICS Cogen,2024,0.3767568586668904,96
+57046,1,1,10217113.0,2994.339524023,5794887.0,Archer Daniels Midland Columbus,NE,Columbus,Food Manufacturing,Industrial NAICS Cogen,2024,0.37264313116247544,97
+56312,2,1,10196222.0,2988.216977762,4684321.0,Shute Creek Facility,WY,Kemmerer,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.3718811852338051,98
+10613,3,1,10146826.0,2973.740442646,8663527.0,"Woodland Pulp, LLC",ME,Baileyville,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.3700795921510133,99
+10486,4,1,10108928.0,2962.633637888,8710904.0,Boise Cascade International Falls,MN,International Falls,Paper Manufacturing,Industrial NAICS Cogen,2024,0.36869735928495856,100
+54216,2,1,9740823.0,2854.752737433,9178027.0,U S Alliance Coosa Pines,AL,Coosa Pines,Paper Manufacturing,Industrial NAICS Cogen,2024,0.35527166850552183,101
+50628,2,2,9733496.0,2852.605406216,7966141.0,Paulsboro Refinery,NJ,Paulsboro,Petroleum Refineries,Industrial NAICS Cogen,2024,0.3550044348728873,102
+54100,4,1,9693669.0,2840.933267499,8523705.0,International Paper Vicksburg Mill,MS,Vicksburg,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.3535518466530244,103
+52006,2,2,9626471.0,2821.239482441,623959.0,LaO Energy Systems,LA,Plaquemine,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.3511009710360222,104
+56152,1,1,9558404.0,2801.291018684,4534250.0,Freeport Energy Center,TX,Freeport,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.34861840086098,105
+10154,1,1,9348118.0,2739.662290378,5685696.0,Power Island,TX,Alvin,Industrial Gas Manufacturing,Industrial NAICS Cogen,2024,0.34094875548467535,106
+54656,2,1,9303147.0,2726.482594437,7541750.0,International Paper Riegelwood Mill,NC,Riegelwood,Paperboard Mills,Industrial NAICS Cogen,2024,0.33930855298799084,107
+57470,3,1,9168864.0,2687.1281413439997,8376551.0,Marlboro Mill,SC,Bennettsville,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.33441092314070514,108
+50305,2,1,9084511.0,2662.406723281,6855260.0,Alpena Cement Plant,MI,Alpena,Cement Manufacturing,Industrial NAICS Cogen,2024,0.3313343626638906,109
+50638,3,1,8914919.0,2612.704226249,8095480.0,Clearwater Paper APP CB,AR,Arkansas City,Paperboard Mills,Industrial NAICS Cogen,2024,0.3251489271205912,110
+56787,1,1,8864949.0,2598.059468379,6250534.0,Geismar Cogen,LA,Geismar,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.3233263988521665,111
+54321,2,2,8855785.0,2595.373765735,7601767.0,Goodyear Beaumont Chemical Plant,TX,Beaumont,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.32299216533101693,112
+50813,5,1,8809358.0,2581.767358418,5304416.0,Hopewell Mill,VA,Hopewell,Paperboard Mills,Industrial NAICS Cogen,2024,0.32129885894882465,113
+56248,1,1,8778621.0,2572.759235091,6258950.0,Shell Chemical,LA,Geismar,Industrial Gas Manufacturing,Industrial NAICS Cogen,2024,0.3201778052888973,114
+50188,2,1,8756811.0,2566.367356581,7828215.0,International Paper Co. - New Bern Mill,NC,New Bern,Paper Manufacturing,Industrial NAICS Cogen,2024,0.319382341179745,115
+56192,3,1,8575764.0,2513.307731244,7683760.0,Georgia-Pacific Wauna Mill,OR,Clatskanie,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.3127791137350086,116
+50491,2,1,8546815.0,2504.823618865,5495888.0,Axiall Natrium Plant,WV,New Martinsville,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.3117232728136033,117
+52089,1,1,8407530.0,2464.00322463,7681323.0,Celanese Acetate LLC,VA,Narrows,Textile Product Mills,Industrial NAICS Cogen,2024,0.3066432077772309,118
+54556,1,1,8281884.0,2427.180025764,5784550.0,Ingredion Incorporated,IL,Bedford Park,Food Manufacturing,Industrial NAICS Cogen,2024,0.3020605904705573,119
+58109,2,1,7715154.0,2261.087897934,7144660.0,Georgia-Pacific Toledo Mill,OR,Toledo,Paperboard Mills,Industrial NAICS Cogen,2024,0.28139055954071346,120
+55122,1,1,7703036.0,2257.536463556,4963496.0,NAFTA Region Olefins Complex Cogen Fac,TX,Port Arthur,Petrochemical Manufacturing,Industrial NAICS Cogen,2024,0.28094858640569703,121
+10562,7,1,7565613.0,2217.261767523,6068396.0,Fernandina Plant,FL,Fernandina Beach,Paper Manufacturing,Industrial NAICS Cogen,2024,0.2759364330690606,122
+54091,4,2,7414289.0,2172.9130915190003,3809815.0,Mansfield Mill,LA,Mansfield,Paperboard Mills,Industrial NAICS Cogen,2024,0.2704172762211301,123
+50150,2,2,7321921.0,2145.842709391,2391722.0,Union Carbide Seadrift Cogen,TX,Seadrift,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.26704838906688055,124
+10362,3,1,7318351.0,2144.796445921,4269706.0,Georgia-Pacific Muskogee,OK,Muskogee,Paper Manufacturing,Industrial NAICS Cogen,2024,0.2669181824245297,125
+54637,1,1,7307893.0,2141.731509403,4784847.0,JCO Oxides Olefins Plant,TX,Port Neeches,Petroleum and Coal Products Manufacturing,Industrial NAICS Cogen,2024,0.266536753554584,126
+10025,1,1,7256577.0,2126.692277967,5025152.0,"RED-Rochester, LLC",NY,Rochester,Miscellaneous Manufacturing,Industrial NAICS Cogen,2024,0.2646651333700237,127
+10319,2,2,7244799.0,2123.240487729,4626899.0,Geismar,LA,Geismar,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.26423556086761213,128
+10690,1,1,7201931.0,2110.677120101,4546907.0,ExxonMobil Baton Rouge Turbine Generator,LA,Baton Rouge,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.26267205993083353,129
+10398,2,1,7008766.0,2054.0660603859997,5041220.0,Cleveland Works,OH,Cleveland,Iron and Steel Mills and Ferroalloy Manufacturing,Industrial NAICS Cogen,2024,0.25562685935108076,130
+55311,1,2,6977690.0,2044.95858599,4405690.0,BASF Freeport Works,TX,Feeeport,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.2544934415309974,131
+52152,2,1,6793744.0,1991.049347824,5185959.0,International Paper Franklin Mill,VA,Franklin,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.24778448045708026,132
+50729,2,1,6780803.0,1987.256716013,6251765.0,Clairton Works,PA,Clairton,Iron and Steel Mills and Ferroalloy Manufacturing,Industrial NAICS Cogen,2024,0.24731249049667034,133
+50965,1,1,6725437.0,1971.030547027,6722862.0,Toledo Ref Power Recovery Train,OH,Oregon,Petroleum Refineries,Industrial NAICS Cogen,2024,0.24529315689431697,134
+50463,1,2,6703641.0,1964.642771511,3038871.0,Procter & Gamble Mehoopany Mill,PA,Mehoopany,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.24449820339944836,135
+54638,2,1,6675257.0,1956.324244247,6427240.0,Johnsonburg Mill,PA,Johnsonburg,Paper Manufacturing,Industrial NAICS Cogen,2024,0.2434629694116364,136
+50627,1,2,6661702.0,1952.3516668419998,5166914.0,ExxonMobil Oil Joliet Refinery,IL,Channahon,Petroleum Refineries,Industrial NAICS Cogen,2024,0.24296858536764004,137
+54281,4,1,6580132.0,1928.445865372,5963074.0,Interstate Paper LLC Riceboro,GA,Riceboro,Paperboard Mills,Industrial NAICS Cogen,2024,0.23999352771594107,138
+50191,2,1,6462052.0,1893.840041692,5661572.0,IP Springfield Oregon,OR,Springfield,Paperboard Mills,Industrial NAICS Cogen,2024,0.23568686095717417,139
+10697,2,1,6401996.0,1876.239369716,5737811.0,St Francisville Mill,LA,St. Francisville,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.23349647156977152,140
+10867,1,1,6238681.0,1828.376479351,5127809.0,Primient Decatur Plant Cogen,IL,Decatur,Food Manufacturing,Industrial NAICS Cogen,2024,0.227539973587827,141
+52133,2,1,6061720.0,1776.51434212,5497172.0,Tesoro Mandan Cogeneration Plant,ND,Mandan,Petroleum Refineries,Industrial NAICS Cogen,2024,0.22108577256904186,142
+10397,1,1,5947794.0,1743.125935374,4680639.0,Indiana Harbor West,IN,East Chicago,Iron and Steel Mills and Ferroalloy Manufacturing,Industrial NAICS Cogen,2024,0.21693061236274713,143
+10790,1,1,5793160.0,1697.80719436,3477976.0,Victoria Texas Plant,TX,Victoria,Plastics Material and Resin Manufacturing,Industrial NAICS Cogen,2024,0.2112907317091635,144
+52132,1,2,5786630.0,1695.89344073,3413699.0,Power Station 4,TX,Texas City,Petroleum Refineries,Industrial NAICS Cogen,2024,0.21105256661825264,145
+56233,1,1,5762090.0,1688.70147839,0.0,EG178 Facility,TX,Snyder,Oil and Gas Extraction,Industrial NAICS Non-Cogen,2024,0.2101575327237732,146
+59145,1,1,5750621.0,1685.340247091,0.0,Freeport LP Pretreatment Facility,TX,Freeport,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.20973923020805246,147
+50752,1,1,5687177.0,1666.746650567,2812630.0,South Belridge Cogeneration Facility,CA,Mckittrick,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.20742527216398737,148
+50544,5,1,5669312.0,1661.510937152,5657041.0,Port Townsend Paper,WA,Port Townsend,Paper Manufacturing,Industrial NAICS Cogen,2024,0.20677369186550015,149
+54004,4,2,5658876.0,1658.452448196,4719303.0,"WestRock Southeast, LLC.",GA,Dublin,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.20639306538942892,150
+10511,3,1,5656331.0,1657.706582501,5017139.0,Finch Paper,NY,Glen Falls,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.20630024300713673,151
+10610,3,1,5579478.0,1635.183196938,3035366.0,Georgia-Pacific Monticello Paper,MS,Monticello,Paperboard Mills,Industrial NAICS Cogen,2024,0.20349722589660563,152
+50476,4,1,5542102.0,1624.229375242,5043503.0,Packaging of America Tomahawk Mill,WI,Tomahawk,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.20213403164884422,153
+50530,2,2,5510814.0,1615.059769794,3559682.0,Equilon Los Angeles Refining,CA,Wilmington,Petroleum Refineries,Industrial NAICS Cogen,2024,0.20099288166960724,154
+54098,2,1,5431464.0,1591.8045859439999,4807533.0,Kaukauna Paper Mill,WI,Kaukauna,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.1980987928543282,155
+10855,1,1,5348194.0,1567.400563774,4817714.0,Cargill Corn Milling Division,IA,Eddyville,Food Manufacturing,Industrial NAICS Cogen,2024,0.19506173203960495,156
+58063,1,1,5277618.0,1546.716784878,205024.0,SABIC Innovative Plastics Mt. Vernon,IN,Mount Vernon,Plastics Material and Resin Manufacturing,Industrial NAICS Cogen,2024,0.1924876524904287,157
+63632,1,1,5249061.0,1538.347556331,763487.0,Primient Loudon Plant,TN,Loudon,Food Manufacturing,Industrial NAICS Cogen,2024,0.19144610876896778,158
+50479,4,1,5222136.0,1530.456619656,4967889.0,Georgia-Pacific Big Island,VA,Big Island,Paperboard Mills,Industrial NAICS Cogen,2024,0.1904640880840101,159
+10418,1,1,5033223.0,1475.091697833,4408065.0,Ascend Performance Materials Texas Inc.,TX,Alvin,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.18357396835671566,160
+54451,2,1,5002617.0,1466.121966807,3121721.0,Los Angeles Refinery Wilmington,CA,Wilmington,Petroleum and Coal Products Manufacturing,Industrial NAICS Cogen,2024,0.1824576925875861,161
+50464,1,1,4935349.0,1446.407666779,1500120.0,Oxnard,CA,Oxnard,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.18000426389916524,162
+10360,1,1,4863759.0,1425.426713889,3596394.0,Consumer Operations LLC,WI,Green Bay,Paper Manufacturing,Industrial NAICS Cogen,2024,0.17739320128686747,163
+10568,2,1,4662364.0,1366.403679844,3766068.0,Port Arthur Texas Refinery,TX,Port Arthur,Petroleum Refineries,Industrial NAICS Cogen,2024,0.17004783245317964,164
+54099,4,1,4641775.0,1360.369641025,3542040.0,Ticonderoga Mill,NY,Ticonderoga,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.16929690120405827,165
+10361,4,2,4619245.0,1353.766751395,3736945.0,Savannah River Mill,GA,Rincon,Paper Manufacturing,Industrial NAICS Cogen,2024,0.16847517693174274,166
+10252,4,1,4610881.0,1351.3155055510001,3939159.0,Domtar Kingsport Mill,TN,Kingsport,Paper Manufacturing,Industrial NAICS Cogen,2024,0.16817012136966342,167
+64854,1,1,4532460.0,1328.33258466,0.0,Primient,IN,Lafayette,Food Manufacturing,Industrial NAICS Cogen,2024,0.16530991545935467,168
+50112,1,1,4429332.0,1298.108758572,0.0,Sierra Pacific Quincy Facility,CA,Quincy,Wood Product Manufacturing,Industrial NAICS Non-Cogen,2024,0.16154858475561049,169
+54533,3,1,4427226.0,1297.491551046,4323069.0,Southern Minnesota Beet Sugar,MN,Renville,Food Manufacturing,Industrial NAICS Cogen,2024,0.16147177377835809,170
+54518,1,2,4290841.0,1257.521062711,1820220.0,Formosa Plastics,LA,Baton Rouge,Plastics Material and Resin Manufacturing,Industrial NAICS Cogen,2024,0.15649747884361534,171
+56500,1,1,4096372.0,1200.527838412,0.0,Western 102 Power Plant,NV,Mccarran,Metal Ore Mining,Industrial NAICS Non-Cogen,2024,0.1494047181905781,172
+51008,2,1,4045908.0,1185.738303468,4045908.0,Enterprise Sugar Factory,LA,Jeanerette,Food Manufacturing,Industrial NAICS Cogen,2024,0.1475641725324276,173
+10003,1,1,4038978.0,1183.707321438,3198601.0,Colorado Energy Nations Company,CO,Golden,Beverage and Tobacco Product Manufacturing,Industrial NAICS Cogen,2024,0.14731141846198165,174
+54374,3,2,4001817.0,1172.816510007,3915226.0,Sinclair Oil Refinery,WY,Sinclair,Petroleum Refineries,Industrial NAICS Cogen,2024,0.14595606579072032,175
+10243,1,1,3964463.0,1161.869135873,953861.0,Ticona Polymers Inc,TX,Bishop,Plastics Material and Resin Manufacturing,Industrial NAICS Cogen,2024,0.1445936739368333,176
+50614,6,1,3937086.0,1153.8457311060001,3401059.0,Mosinee Mill,WI,Mosinee,Paper Manufacturing,Industrial NAICS Cogen,2024,0.143595167705001,177
+55308,1,1,3923566.0,1149.883411186,3046161.0,Calvert City,KY,Calvert City,All Other Basic Inorganic Chemical Manufacturing (Legacy NAICS 325188),Industrial NAICS Cogen,2024,0.143102060196714,178
+57072,2,1,3899913.0,1142.951402823,1041028.0,Granite City Works,IL,Granite City,Iron and Steel Mills and Ferroalloy Manufacturing,Industrial NAICS Cogen,2024,0.14223937736435363,179
+50115,1,1,3896862.0,1142.057243202,2512069.0,US Borax,CA,Boron,Nonmetallic Mineral Mining and Quarrying,Industrial NAICS Cogen,2024,0.14212809992294953,180
+54214,1,1,3847306.0,1127.533816726,3600791.0,American Crystal Sugar East Grand Forks,MN,East Grand Forks,Food Manufacturing,Industrial NAICS Cogen,2024,0.14032067124834371,181
+62449,1,1,3760388.0,1102.060671548,0.0,Kimberly Clark Mobile - CHP Plant,AL,Mobile,Paper Manufacturing,Industrial NAICS Cogen,2024,0.1371505589402602,182
+54690,1,1,3728573.0,1092.736617683,3492316.0,Amalgamated Sugar LLC Nampa,ID,Nampa,Food Manufacturing,Industrial NAICS Cogen,2024,0.13599018798048573,183
+56051,1,1,3724427.0,1091.521545317,0.0,THUMS,CA,Long Beach,Oil and Gas Extraction,Industrial NAICS Non-Cogen,2024,0.13583897320760424,184
+52149,2,2,3715464.0,1088.894749944,2400057.0,West Point (PA),PA,West Point,Food Manufacturing,Industrial NAICS Cogen,2024,0.13551207064867107,185
+50803,1,1,3580704.0,1049.400501984,2949620.0,Seminole Mill,FL,Jacksonville,Paperboard Mills,Industrial NAICS Cogen,2024,0.13059704344328973,186
+50626,1,1,3554271.0,1041.653756241,0.0,Chalmette Refining LLC,LA,Chalmette,Petroleum Refineries,Industrial NAICS Non-Cogen,2024,0.1296329672031603,187
+50026,1,1,3461120.0,1014.35389952,2203196.0,Corpus Refinery,TX,Corpus Christi,Petroleum Refineries,Industrial NAICS Cogen,2024,0.12623552212147082,188
+65405,1,2,3437689.0,1007.486952919,371371.0,"Flint Hills Resources Pine Bend, LLC",MN,Rosemount,Petroleum Refineries,Industrial NAICS Cogen,2024,0.12538093617275242,189
+50119,2,1,3286303.0,963.120106513,2517063.0,Phillips 66 Rodeo Refinery,CA,Rodeo,Petroleum Refineries,Industrial NAICS Cogen,2024,0.11985951803299391,190
+54472,2,1,3278920.0,960.9563633199999,2875054.0,Simplot Phosphates,WY,Rock Springs,Nitrogenous Fertilizer Manufacturing,Industrial NAICS Cogen,2024,0.11959024194322448,191
+57919,2,1,3233822.0,947.739447362,2869007.0,Sonoco Products Co,SC,Hartsville,Paperboard Mills,Industrial NAICS Cogen,2024,0.11794540744553755,192
+54207,2,1,3221464.0,944.117675944,2974672.0,Clevelandcliffs Warren,OH,Warren,Iron and Steel Mills and Ferroalloy Manufacturing,Industrial NAICS Cogen,2024,0.11749468092280009,193
+56406,1,1,3166938.0,928.137686598,2477269.0,Sierra Pacific Burlington Facility,WA,Mt Vernon,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.11550598417747046,194
+57953,3,2,3124998.0,915.846288858,2290792.0,Roquette America,IA,Keokuk,Food Manufacturing,Industrial NAICS Cogen,2024,0.1139763296732133,195
+58075,1,1,3114980.0,912.91030358,1772941.0,El Dorado Refinery,KS,El Dorado,Petroleum Refineries,Industrial NAICS Cogen,2024,0.11361094868075627,196
+50474,2,1,3093353.0,906.572057063,2810276.0,Swift Creek Chemical Complex,FL,White Springs,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.11282215902974127,197
+10504,1,1,3017662.0,884.389220002,2876931.0,Amalgamated Sugar Twin Falls,ID,Twin Falls,Food Manufacturing,Industrial NAICS Cogen,2024,0.11006152290475969,198
+52072,1,1,3016287.0,883.986247377,2547262.0,Radford Army Ammunition Plant,VA,Radford,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.11001137328760774,199
+54210,1,1,3004797.0,880.618861587,2509666.0,American Crystal Sugar Hillsboro,ND,Hillsboro,Food Manufacturing,Industrial NAICS Cogen,2024,0.10959230485046145,200
+55558,1,2,2874858.0,842.537508918,352885.0,Combined Locks Energy Center,WI,Combined Locks,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.10485311132092714,201
+10234,3,1,2869789.0,841.051932019,1736609.0,Biron Mill,WI,Wisconsin Rapids,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.10466823247776837,202
+58066,1,1,2853393.0,836.246739903,1727659.0,"PCA, Filer City Mill",MI,Filer City,Paper Manufacturing,Industrial NAICS Cogen,2024,0.10407023020662387,203
+10427,1,1,2822290.0,827.13135259,0.0,New-Indy Ontario Mill,CA,Ontario,Paperboard Mills,Industrial NAICS Non-Cogen,2024,0.1029358276304219,204
+52107,1,1,2627169.0,769.947045999,1715813.0,Kern River Eastridge Cogen,CA,Bakersfield,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.0958192869407424,205
+50146,2,1,2623092.0,768.752195532,2367577.0,Imperial Savannah LP,GA,Port Wentworth,Food Manufacturing,Industrial NAICS Cogen,2024,0.09567058876683071,206
+50049,2,1,2590663.0,759.2481960729999,47488.0,Humboldt Sawmill Company,CA,Scotia,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.09448782372346985,207
+50110,1,1,2510802.0,735.843252942,2043842.0,Sierra Pacific Burney Facility,CA,Burney,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.09157509748683465,208
+58084,1,3,2495944.0,731.488804024,1420582.0,"Kimberly Clark-Unit 1,2,3",CT,New Milford,Paper Manufacturing,Industrial NAICS Cogen,2024,0.09103318984200269,209
+59658,2,1,2466760.0,722.93581996,1930831.0,SPI Anderson 2,CA,Anderson,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.08996877789512046,210
+10144,1,1,2414880.0,707.73129648,1944699.0,Sierra Pacific Lincoln Facility,CA,Lincoln,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.08807658724941564,211
+10261,1,1,2383202.0,698.447393342,0.0,Enterprise Products Operating,TX,Mont Belvieu,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.08692121301513195,212
+50410,1,2,2347109.0,687.8695817390001,1658148.0,Chester Operations,PA,Chester,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.08560481291922939,213
+55882,1,1,2338776.0,685.427421096,1763229.0,Sierra Pacific Aberdeen,WA,Aberdeen,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.08530088800306404,214
+66615,1,1,2334739.0,684.244293469,2184270.0,Eunice LA Plant,LA,Eunice,Petroleum Refineries,Industrial NAICS Cogen,2024,0.08515364872710586,215
+10301,1,1,2316946.0,679.029681166,2234621.0,Louisiana Sugar Refining,LA,Gramercy,Food Manufacturing,Industrial NAICS Cogen,2024,0.08450469444493497,216
+55857,1,1,2316067.0,678.772071757,1917927.0,Oak Point Cogen,LA,Belle Chasse,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.08447263516240655,217
+57937,1,1,2288514.0,670.697086494,2126866.0,Western Sugar Coop - Scottsbluff,NE,Scottsbluff,Food Manufacturing,Industrial NAICS Cogen,2024,0.08346770977957876,218
+63829,1,1,2270842.0,665.517935782,1954765.0,"POET Biorefining - Marion, LLC",OH,Marion,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.08282316866371725,219
+50475,1,1,2265537.0,663.963194127,1299383.0,Corpus Christi,TX,Corpus Christi,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.08262968232263274,220
+56139,1,1,2223518.0,651.648643778,2085788.0,Neptune Gas Processing Plant,LA,Centerville,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.08109714649491741,221
+50395,2,1,2200258.0,644.831812318,1471402.0,Georgia-Pacific Corp - Nekoosa Mill,WI,Nekoosa,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.08024879733495029,222
+63285,1,1,2199135.0,644.502693585,0.0,Valero Wilmington Cogeneration Plant,CA,Wilmington,Petroleum Refineries,Industrial NAICS Cogen,2024,0.08020783877490545,223
+54212,1,1,2164751.0,634.425740321,1919331.0,American Crystal Sugar Crookston,MN,Crookston,Food Manufacturing,Industrial NAICS Cogen,2024,0.07895377009406668,224
+57585,1,1,2158195.0,632.504366845,1080408.0,Oxnard Paper Mill,CA,Oxnard,Paper Manufacturing,Industrial NAICS Cogen,2024,0.07871465671948609,225
+50933,1,1,2156323.0,631.955737933,2156323.0,Rhinelander Mill,WI,Rhinelander,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.07864638029526175,226
+56509,2,1,2114925.0,619.823184675,30914.0,Tesoro SLC Cogeneration Plant,UT,Salt Lake City,Petroleum Refineries,Industrial NAICS Cogen,2024,0.07713649385827467,227
+57884,1,2,2111007.0,618.674932497,0.0,Lake Charles Polymers,LA,Westlake,Plastics Material and Resin Manufacturing,Industrial NAICS Non-Cogen,2024,0.0769935948037282,228
+10521,2,2,2096839.0,614.522702569,1218915.0,Lederle Laboratories,NY,Pearl River,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.07647685314859431,229
+57322,1,1,2073036.0,607.546733556,1635783.0,Mont Belvieu Cogeneration Unit,TX,Mont Belvieu,Petroleum and Coal Products Manufacturing,Industrial NAICS Cogen,2024,0.07560869944890827,230
+54795,2,1,2001840.0,586.68125064,1735576.0,Domino Sugar Baltimore,MD,Baltimore,Food Manufacturing,Industrial NAICS Cogen,2024,0.07301200698145258,231
+55799,1,1,1988221.0,582.689916691,1209788.0,Otsego Mill Power Plant,MI,Otsego,Paperboard Mills,Industrial NAICS Cogen,2024,0.07251528870073064,232
+54618,3,1,1988186.0,582.679659206,1753769.0,Ingredion Winston Salem,NC,Winston-Salem,Food Manufacturing,Industrial NAICS Cogen,2024,0.0725140121650213,233
+65512,1,1,1982148.0,580.910096508,637138.0,"Kansas Ethanol, LLC",KS,Lyons,Machinery Manufacturing,Industrial NAICS Cogen,2024,0.07229379151893871,234
+54213,1,1,1975342.0,578.915455282,1734381.0,American Crystal Sugar Drayton,ND,Drayton,Food Manufacturing,Industrial NAICS Cogen,2024,0.07204556003214867,235
+10093,2,1,1900592.0,557.0083980320001,1152792.0,Tesoro Hawaii,HI,Kapolei,Petroleum Refineries,Industrial NAICS Cogen,2024,0.06931924448152346,236
+50067,2,1,1820860.0,533.64126106,1592071.0,Borger Plant,TX,Borger,Industrial Gas Manufacturing,Industrial NAICS Cogen,2024,0.06641122319078835,237
+63853,3,1,1796654.0,526.547184434,1482306.0,POET Biorefining - Chancellor,SD,Chancellor,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.06552837109422067,238
+54236,2,2,1796156.0,526.401235076,1444068.0,Pfizer Groton Plant,CT,Groton,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.06551020781469943,239
+10195,1,1,1789291.0,524.389302661,976256.0,CF Industries Yazoo City Complex,MS,Yazoo City,Nitrogenous Fertilizer Manufacturing,Industrial NAICS Cogen,2024,0.06525982445342797,240
+55851,2,1,1781541.0,522.118002411,1096530.0,Valero Refinery Cogeneration Unit 1,CA,Benicia,Petroleum Refineries,Industrial NAICS Cogen,2024,0.06497716297493505,241
+50622,1,1,1751832.0,513.411156072,1028843.0,Berry Cogen Tanne Hills 18,CA,Maricopa,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.06389360299241299,242
+63924,1,1,1749058.0,512.598177118,1535297.0,"POET Biorefining- Alexandria, LLC",IN,Alexandria,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.06379242841933695,243
+58184,1,1,1746361.0,511.807764631,1186151.0,Rand Whitney CHP Plant,CT,Montville,Paperboard Mills,Industrial NAICS Cogen,2024,0.06369406222482141,244
+52122,1,1,1724680.0,505.45369228,344734.0,Wasson CO2 Removal Plant,TX,Denver City,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.06290330306156917,245
+54211,1,1,1714664.0,502.518293144,1489483.0,American Crystal Sugar Moorhead,MN,Moorhead,Food Manufacturing,Industrial NAICS Cogen,2024,0.0625379950140098,246
+50971,1,1,1645191.0,482.157771561,971082.0,Tropicana Products Bradenton,FL,Bradenton,Food Manufacturing,Industrial NAICS Cogen,2024,0.06000414457590164,247
+54605,2,1,1603827.0,470.035182717,1009420.0,Pratt & Whitney,CT,East Hartford,Transportation Equipment Manufacturing,Industrial NAICS Cogen,2024,0.05849549820217506,248
+63921,1,1,1543207.0,452.269218697,1147926.0,POET Biorefining - Shelbyville,IN,Shelbyville,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.05628453835362791,249
+10430,2,1,1537487.0,450.59285257700003,1381384.0,Anheuser-Busch St Louis,MO,St. Louis,Food Manufacturing,Industrial NAICS Cogen,2024,0.05607591594627571,250
+10224,2,1,1532625.0,449.167941375,1379486.0,Merck Rahway Power Plant,NJ,Rahway,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.055898586900026345,251
+61857,1,2,1501808.0,440.136372368,61017.0,Toray Plastic America's CHP Plant,RI,North Kingstown,Plastics and Rubber Products Manufacturing,Industrial NAICS Cogen,2024,0.05477461544419201,252
+63638,1,1,1482787.0,434.561868877,0.0,Tracy 210,CA,Tracy,Food Manufacturing,Industrial NAICS Non-Cogen,2024,0.0540808729948483,253
+55066,1,1,1479889.0,433.712549119,0.0,Heat Recovery Coke Facility,IN,East Chicago,Iron and Steel Mills and Ferroalloy Manufacturing,Industrial NAICS Non-Cogen,2024,0.05397517583811636,254
+56469,1,1,1474127.0,432.023874017,1167460.0,Roseburg Forest Products Biomass,CA,Weed,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.053765021587912985,255
+57457,1,1,1438812.0,421.674071652,69727.0,Seneca Sustainable Energy LLC,OR,Eugene,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.05247699705720624,256
+54335,1,1,1435649.0,420.747088079,1377667.0,Morton Salt Rittman,OH,Rittman,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.052361634701532295,257
+50121,4,1,1428354.0,418.609135134,0.0,Valero Refinery Corpus Christi West,TX,Corpus Christi,Petroleum Refineries,Industrial NAICS Non-Cogen,2024,0.05209556818726057,258
+63852,1,1,1398600.0,409.8891006,1193948.0,"POET Biorefining - North Manchester, LLC",IN,North Manchester,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.05101036694454081,259
+54965,1,1,1393401.0,408.365424471,1393401.0,Cargill Salt,MI,St. Clair,Food Manufacturing,Industrial NAICS Cogen,2024,0.05082074668303311,260
+10863,1,1,1376209.0,403.326947839,1242628.0,Archer Daniels Midland Mankato,MN,Mankato,Food Manufacturing,Industrial NAICS Cogen,2024,0.05019371234261373,261
+10072,2,1,1370487.0,401.64999557699997,0.0,Engineered Carbons Borger Cogen,TX,Borger,Chemical Manufacturing,Industrial NAICS Non-Cogen,2024,0.04998501699036386,262
+63920,1,1,1354172.0,396.868542212,1122440.0,POET Biorefining - Fostoria,OH,Fostoria,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.04938996898757522,263
+10434,1,1,1351710.0,396.14700141,0.0,Mosaic New Wales Operations,FL,Mulberry,Nitrogenous Fertilizer Manufacturing,Industrial NAICS Cogen,2024,0.049300173818536575,264
+63919,1,1,1340575.0,392.883655825,1181462.0,POET Biorefining LLC - Corning,IA,Corning,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.04889405310072772,265
+63922,1,1,1339093.0,392.449324603,1101764.0,POET Biorefining - Portland,IN,Portland,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.04884000093155011,266
+10866,1,1,1320800.0,387.0881768,1005026.0,Archer Daniels Midland Peoria,IL,Peoria,Food Manufacturing,Industrial NAICS Cogen,2024,0.04817281042496031,267
+50624,2,2,1320748.0,387.07293710799996,961716.0,"Torrance Refining Company, LLC",CA,Torrance,Petroleum Refineries,Industrial NAICS Cogen,2024,0.04817091385762075,268
+63826,1,1,1319900.0,386.8244129,1065513.0,POET Biorefining - Jewell,IA,Jewell,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.0481399852210063,269
+58183,1,1,1319205.0,386.620728555,1319205.0,Prairie Horizon Agri Energy,KS,Phillipsburg,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.04811463686906403,270
+65367,1,1,1318717.0,386.477709907,1090510.0,POET Bioprocessing- Mitchell,SD,Mitchell,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.048096838314031186,271
+58330,1,1,1313314.0,384.894247294,1018745.0,The Andersons Albion Ethanol LLC,MI,Albion,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.04789977767296058,272
+54517,2,1,1304687.0,382.365923777,0.0,Sierra Pacific Sonora,CA,Standard,Wood Product Manufacturing,Industrial NAICS Non-Cogen,2024,0.04758512985683692,273
+63927,1,1,1299882.0,380.957717622,1229005.0,"POET Biorefining - Leipsic, LLC",OH,Leipsic,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.047409879740171315,274
+63918,1,1,1291382.0,378.466614122,1092192.0,POET Biorefining - Hudson,SD,Hudson,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.04709986392505005,275
+63923,1,1,1249496.0,366.191042216,1012362.0,POET Biorefining - Gowrie,IA,Gowrie,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.045572178933030144,276
+58136,1,2,1242185.0,364.048400135,1073858.0,Adkins Energy LLC,IL,Lena,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.045305528859577025,277
+62176,1,1,1233427.0,361.481684317,295171.0,Berry NMW Cogens,CA,Bakersfield,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.04498610315265561,278
+10606,1,1,1227655.0,359.790078505,1220460.0,Georgia-Pacific Crossett LLC,AR,Crossett,Paper Manufacturing,Industrial NAICS Cogen,2024,0.04477558417796385,279
+57916,1,1,1225285.0,359.095500235,1134562.0,Spreckels Sugar Company,CA,Brawley,Food Manufacturing,Industrial NAICS Cogen,2024,0.044689144474218276,280
+58352,1,1,1208251.0,354.103328821,0.0,McKinley Paper Co. - Washington Mill,WA,Port Angeles,Paper Manufacturing,Industrial NAICS Non-Cogen,2024,0.04406787278071527,281
+50903,1,1,1200020.0,351.69106142,742492.0,Sagamore Plant Cogeneration,IN,Lafayette,Food Manufacturing,Industrial NAICS Cogen,2024,0.043767668054331375,282
+10417,1,1,1182825.0,346.651705575,1182825.0,Indian Orchard Plant 1,MA,Springfield,Plastics Material and Resin Manufacturing,Industrial NAICS Cogen,2024,0.04314052429656548,283
+63832,1,1,1182590.0,346.58283389,1043993.0,"POET Biorefining-Hanlontown, LLC",IA,Hanlontown,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.0431319532710886,284
+68066,2,1,1168241.0,342.377558111,956674.0,Poet Bioprocessing Emmetsburg,IA,Emmetsburg,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.04260861010271507,285
+50456,1,1,1150318.0,337.124846578,1134690.0,Procter & Gamble Cincinnati Plant,OH,Cincinnati,Miscellaneous Manufacturing,Industrial NAICS Cogen,2024,0.041954914402195266,286
+55861,1,1,1133710.0,332.25752341,988756.0,Stevens Point Mill,WI,Stevens Point,Paper Manufacturing,Industrial NAICS Cogen,2024,0.04134917997189715,287
+58193,1,1,1129571.0,331.044502541,1101694.0,Bonanza BioEnergy LLC,KS,Garden City,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.04119822050615752,288
+59860,1,1,1114068.0,326.501022828,686559.0,HP Hood CT,VA,Winchester,Food Manufacturing,Industrial NAICS Cogen,2024,0.04063278813182517,289
+58081,1,1,1103330.0,323.35402643,1092849.0,Western Sugar Coop- Ft Morgan,CO,Fort Morgan,Food Manufacturing,Industrial NAICS Cogen,2024,0.04024114697620493,290
+62319,2,1,1073425.0,314.589738175,1013236.0,Western Sugar Cooperative - Billings,MT,Billings,Food Manufacturing,Industrial NAICS Cogen,2024,0.03915043839371066,291
+57949,2,1,1044957.0,306.246592947,1037042.0,MSC Sebewaing,MI,Sebewaing,Food Manufacturing,Industrial NAICS Cogen,2024,0.03811214072019629,292
+56781,1,1,1038547.0,304.368007837,805350.0,Evergreen BioPower LLC,OR,Lyons,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.03787835232314602,293
+55950,1,1,1007368.0,295.230347128,207279.0,Elk Hills Cogen,CA,Tupman,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.03674117784083239,294
+61761,1,1,1005347.0,294.638050637,807600.0,Douglas County Forest Products,OR,Roseburg,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.03666746702173121,295
+63831,1,1,960050.0,281.36281355,792498.0,"POET Biorefining Caro, LLC",MI,Caro,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.03501537450672559,296
+58052,1,1,953278.0,279.378136738,0.0,Battle Creek Mill,MI,Battle Creek,Paperboard Mills,Industrial NAICS Non-Cogen,2024,0.03476838308319603,297
+56076,2,1,937342.0,274.707757282,937295.0,ABC Coke,AL,Tarrant,Petroleum and Coal Products Manufacturing,Industrial NAICS Cogen,2024,0.03418715813851692,298
+10167,3,1,936052.0,274.329695692,674327.0,Seadrift Coke LP,TX,Port Lavaca,Petroleum and Coal Products Manufacturing,Industrial NAICS Cogen,2024,0.03414010867951617,299
+58197,2,2,923822.0,270.745437362,848031.0,POET Biorefining Lake Crystal,MN,Lake Crystal,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.03369405063022993,300
+54449,1,1,918163.0,269.086948573,541190.0,Dome Project,CA,Fellows,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.03348765304225684,301
+52104,1,1,909098.0,266.430259958,641249.0,Cymric 36W Cogen,CA,Mckittrick,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.03315703029354223,302
+10431,1,1,908315.0,266.200785365,613774.0,Anheuser-Busch Jacksonville,FL,Jacksonville,Food Manufacturing,Industrial NAICS Cogen,2024,0.03312847236610223,303
+52085,1,1,899622.0,263.653119162,672342.0,Taft 26C Cogen,CA,Taft,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.03281141736835528,304
+57950,1,1,897065.0,262.903736615,897065.0,MSC Croswell,MI,Croswell,Food Manufacturing,Industrial NAICS Cogen,2024,0.032718157316677036,305
+52147,1,1,882099.0,258.517636029,489422.0,CP Kelco San Diego Plant,CA,San Diego,Food Manufacturing,Industrial NAICS Cogen,2024,0.03217231064737059,306
+54628,1,1,878285.0,257.399863235,599417.0,Phelps Dodge Refining,TX,El Paso,Metal Ore Mining,Industrial NAICS Cogen,2024,0.032033204727503234,307
+54667,1,1,850968.0,249.394042728,0.0,Chino Mines,NM,Hurley,Metal Ore Mining,Industrial NAICS Non-Cogen,2024,0.031036886842601176,308
+52076,1,1,850414.0,249.231681394,41726.0,McKittrick Cogen,CA,Mckittrick,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.031016681105945035,309
+54829,1,1,837995.0,245.592032645,566791.0,Bristol Myers Squibb New Brunswick,NJ,New Brunswick,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.03056372976382845,310
+54225,2,3,811744.0,237.898625824,583274.0,Gillette SBMC,MA,Boston,Fabricated Metal Product Manufacturing,Industrial NAICS Cogen,2024,0.029606291509387483,311
+58476,1,1,795621.0,233.173442091,195812.0,Dart Container Corp,PA,Leola,Plastics and Rubber Products Manufacturing,Industrial NAICS Cogen,2024,0.029018246216775706,312
+54867,2,1,779723.0,228.514199333,779723.0,Neenah Paper Munising Mill,MI,Munising,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.02843840722515243,313
+56163,2,2,777019.0,227.721735349,209519.0,Kennecott Power Plant,UT,Magna,Primary Metal Manufacturing,Industrial NAICS Cogen,2024,0.028339785723495034,314
+54550,1,1,770827.0,225.907039717,517186.0,W&T Onshore Treating Facility (OTF),AL,Theodore,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.028113948320291408,315
+52148,2,2,770635.0,225.85077008500002,693916.0,Elkton,VA,Elkton,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.028106945610114547,316
+50509,1,1,768040.0,225.09025084,0.0,PCS Phosphate,NC,Aurora,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.02801229960538047,317
+61703,2,1,762913.0,223.58767582299998,148367.0,Sikorsky Aircraft CHP,CT,Stratford,Transportation Equipment Manufacturing,Industrial NAICS Cogen,2024,0.02782530536018909,318
+50316,1,1,742738.0,217.674968398,687167.0,Bunge North America East LLC,IN,Decatur,Food Manufacturing,Industrial NAICS Cogen,2024,0.027089473704886565,319
+50141,1,1,705993.0,206.906074503,558047.0,Snider Industries,TX,Marshall,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.02574929357234177,320
+10061,1,1,700179.0,205.202159709,368905.0,"Mars Wrigley Confectionery US, LLC",NJ,Hackettstown,Food Manufacturing,Industrial NAICS Cogen,2024,0.025537242754798826,321
+50751,1,1,674595.0,197.704231245,367414.0,Southeast Kern River Cogen,CA,Bakersfield,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.024604131623732664,322
+10123,1,1,658187.0,192.895522277,453934.0,Hoffmann LaRoche,NJ,Nutley,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.024005691683202116,323
+56090,1,1,658029.0,192.849217059,0.0,Blacksand Generating Facility,CA,Brea,Oil and Gas Extraction,Industrial NAICS Non-Cogen,2024,0.023999929036285745,324
+57969,1,1,636552.0,186.554931192,553452.0,Darrington,WA,Darrington,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.02321661025259641,325
+52086,1,1,632645.0,185.409902795,460641.0,Coalinga 25D Cogen,CA,Coalinga,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.023074112394987144,326
+50389,1,1,616112.0,180.564559952,445786.0,Port Allen (LA),LA,Port Allen,Petroleum Refineries,Industrial NAICS Cogen,2024,0.02247111339835187,327
+55557,1,1,614846.0,180.193532066,0.0,Wilmington Hydrogen Plant,CA,Wilmington,All Other Basic Inorganic Chemical Manufacturing (Legacy NAICS 325188),Industrial NAICS Cogen,2024,0.022424939278123224,328
+57702,1,1,601174.0,176.186665354,0.0,Signal Hill West Unit,CA,Signal Hill,Oil and Gas Extraction,Industrial NAICS Non-Cogen,2024,0.021926287957612884,329
+54447,1,1,589704.0,172.825140984,334470.0,Welport Lease Project,CA,Mckittrick,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.02150794896944337,330
+52184,2,1,578576.0,169.563846896,415987.0,Tesoro Kenai Cogeneration Plant,AK,Kenai,Petroleum Refineries,Industrial NAICS Cogen,2024,0.021102083558776377,331
+10275,1,1,569075.0,166.779379325,377512.0,Florida's Natural Growers,FL,Lake Wales,Food Manufacturing,Industrial NAICS Cogen,2024,0.020755558822368483,332
+50633,1,1,563210.0,165.06051791,0.0,Mosaic Co Bartow Facility,FL,Bartow,Nitrogenous Fertilizer Manufacturing,Industrial NAICS Cogen,2024,0.02054164790993481,333
+50200,1,1,558093.0,163.560873603,389584.0,B Braun Medical,CA,Irvine,Miscellaneous Manufacturing,Industrial NAICS Cogen,2024,0.020355018389231812,334
+10795,2,1,557193.0,163.297109703,557193.0,Camden South Carolina,SC,Lugoff,Plastics Material and Resin Manufacturing,Industrial NAICS Cogen,2024,0.0203221931852778,335
+54228,2,1,556992.0,163.238202432,364397.0,Erving Paper Mills,MA,Erving,Newsprint Mills (Legacy NAICS 322122),Industrial NAICS Cogen,2024,0.0203148622230614,336
+61927,1,1,538310.0,157.76305001,0.0,Georgia-Pacific Taylorsville Plywood,MS,Taylorsville,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.019633483933873704,337
+50750,1,1,537915.0,157.647286965,368066.0,Coalinga Cogeneration Facility,CA,Coalinga,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.019619077316582776,338
+10188,1,1,536888.0,157.346303048,0.0,Cutrale Citrus Juices USA II,FL,Auburndale,Food Manufacturing,Industrial NAICS Non-Cogen,2024,0.01958162011162636,339
+58138,1,1,534844.0,156.747265924,320853.0,Otter Creek Ethanol Poet - Ashton,IA,Ashton,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.019507070426201905,340
+59448,2,1,509761.0,149.396166031,326551.0,Waxdale,WI,Sturtevant,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.01859223199200348,341
+55053,1,1,488369.0,143.126791199,0.0,Bridgeport Gas Processing Plant,TX,Bridgeport,Oil and Gas Extraction,Industrial NAICS Non-Cogen,2024,0.017812013366465356,342
+52082,1,1,481234.0,141.035729614,344265.0,Cymric 6Z Cogen,CA,Mckittrick,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.017551782444007687,343
+58100,1,1,476973.0,139.786954083,0.0,Kern Oil & Refining Co,CA,Bakersfield,Petroleum Refineries,Industrial NAICS Non-Cogen,2024,0.01739637333950984,344
+58523,1,1,476590.0,139.67470789,274781.0,Stoltze CoGen1,MT,Columbia Falls,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.017382404391604964,345
+52127,1,1,468790.0,137.38875409,438977.0,Elk Basin Gasoline Plant,WY,Powell,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.01709791929067016,346
+10661,1,1,462405.0,135.517495755,401928.0,Collins Pine Project,CA,Chester,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.016865042704840835,347
+55184,1,1,449733.0,131.803700043,356066.0,Aera San Ardo Cogen Facility,CA,San Ardo,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.01640286383316829,348
+50275,1,1,440804.0,129.186869084,298535.0,Park 500 Philip Morris USA,VA,Chester,Beverage and Tobacco Product Manufacturing,Industrial NAICS Cogen,2024,0.016077201337495614,349
+54250,2,1,427532.0,125.297230772,391433.0,Newman (PA),PA,Philadelphia,Paperboard Mills,Industrial NAICS Cogen,2024,0.015593138996520392,350
+54338,3,2,426039.0,124.859675769,408730.0,Rio Grande Valley Sugar Growers,TX,Santa Rosa,Food Manufacturing,Industrial NAICS Cogen,2024,0.015538685630405565,351
+54630,2,2,421770.0,123.60855567,8586.0,American Gypsum Cogeneration,CO,Gypsum,Paperboard Mills,Industrial NAICS Cogen,2024,0.015382984746317014,352
+54918,1,1,417436.0,122.338385956,270366.0,Ergon Refining Vicksburg,MS,Vicksburg,Petroleum Refineries,Industrial NAICS Cogen,2024,0.01522491315305401,353
+10004,1,1,410797.0,120.392687587,0.0,Mosaic South Pierce Operations,FL,Mulberry,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.014982772565219883,354
+52096,1,1,405521.0,118.846444991,212796.0,Berry Placerita Cogen,CA,Santa Clarita,Petroleum and Coal Products Manufacturing,Industrial NAICS Cogen,2024,0.014790343925151677,355
+58664,1,1,385932.0,113.105477172,0.0,Frito Lay Incorporated,CT,Dayville,Food Manufacturing,Industrial NAICS Non-Cogen,2024,0.0140758851248681,356
+50488,1,1,372973.0,109.307570083,0.0,PPG Riverside,LA,Lake Charles,Chemical Manufacturing,Industrial NAICS Non-Cogen,2024,0.013603238660379107,357
+58484,2,1,366427.0,107.389127317,0.0,MAS ASB Cogen Plant,GA,Atlanta,Beverage and Tobacco Product Manufacturing,Industrial NAICS Cogen,2024,0.013364490010286898,358
+59774,1,1,365708.0,107.178409268,18651.0,BioTown Ag,IN,Reynolds,Animal Production and Aquaculture,Industrial NAICS Cogen,2024,0.013338266319572523,359
+58146,1,1,360102.0,105.535453242,0.0,Twin Rivers Paper Co LLC,ME,Madawaska,Paper Manufacturing,Industrial NAICS Cogen,2024,0.01313380177138784,360
+54850,1,1,353960.0,103.73541116,306636.0,Cox Waste to Energy,KY,Campbellsville,Wood Product Manufacturing,Industrial NAICS Cogen,2024,0.0129097879906261,361
+60130,1,1,352818.0,103.400724078,0.0,Big Sand Draw Plant,WY,Riverton,Oil and Gas Extraction,Industrial NAICS Non-Cogen,2024,0.012868136454053337,362
+10204,1,1,344157.0,100.862436147,0.0,Mosaic Co Tampa Facility,FL,Riverview,All Other Basic Inorganic Chemical Manufacturing (Legacy NAICS 325188),Industrial NAICS Cogen,2024,0.012552248574669191,363
+60276,1,1,340703.0,99.850168913,231738.0,West Groton CHP,MA,Groton,Paper Manufacturing,Industrial NAICS Cogen,2024,0.012426272736383446,364
+57938,1,1,338514.0,99.208636494,0.0,ADA Carbon Solutions Red River,LA,Coushatta,All Other Basic Inorganic Chemical Manufacturing (Legacy NAICS 325188),Industrial NAICS Cogen,2024,0.012346434545877511,365
+52081,1,1,338294.0,99.144160874,252828.0,Cymric 31X Cogen,CA,Mckittrick,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.012338410607133195,366
+54422,2,1,325470.0,95.38581837000001,0.0,Unisea G 2,AK,Dutch Harbor,Food Manufacturing,Industrial NAICS Non-Cogen,2024,0.011870687923237306,367
+54410,1,1,305353.0,89.490109063,101149.0,Western Power & Steam Inc,CA,Bakersfield,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.011136971669967374,368
+66018,1,1,300806.0,88.157515226,0.0,Norton Powerhouse 2,MA,Worcester,Miscellaneous Manufacturing,Industrial NAICS Cogen,2024,0.010971131445101917,369
+10108,1,1,294739.0,86.379453469,142409.0,Hampton Facility,NH,Hampton,Textile Mills,Industrial NAICS Cogen,2024,0.010749853098003012,370
+58192,1,1,284981.0,83.519666651,231575.0,Arkalon Ethanol LLC,KS,Liberal,Ethyl Alcohol Manufacturing,Industrial NAICS Cogen,2024,0.010393954942243804,371
+63492,1,1,265414.0,77.785146394,51289.0,DCO Burlington,NJ,Burlington,Nonmetallic Mineral Product Manufacturing,Industrial NAICS Cogen,2024,0.00968029853583466,372
+56294,1,1,248203.0,72.741101413,0.0,Bayway Refinery,NJ,Linden,Petroleum Refineries,Industrial NAICS Non-Cogen,2024,0.00905257121888736,373
+50274,1,1,239714.0,70.253221694,0.0,Simplot Leasing Don Plant,ID,Pocatello,Nitrogenous Fertilizer Manufacturing,Industrial NAICS Cogen,2024,0.008742956600703315,374
+50935,2,1,228268.0,66.898731028,0.0,Caterpillar,IN,Lafayette,Miscellaneous Manufacturing,Industrial NAICS Non-Cogen,2024,0.008325492951305906,375
+54330,1,1,223569.0,65.521590399,33971.0,Westhollow Technology Center,TX,Houston,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.008154108914217107,376
+66472,1,1,220826.0,64.717696646,0.0,San Manuel Central Plant Cogens,CA,Highland,Animal Production and Aquaculture,Industrial NAICS Cogen,2024,0.008054064987055033,377
+59557,1,1,213495.0,62.569193145,0.0,Apple Campus 2 Fuel Cell,CA,Cupertino,Computer and Electronic Product Manufacturing,Industrial NAICS Non-Cogen,2024,0.007786685464625153,378
+10058,1,1,204078.0,59.809343538,0.0,"Wabtec U.S Rail, Grove City Engine Plant",PA,Grove City,Transportation Equipment Manufacturing,Industrial NAICS Non-Cogen,2024,0.007443224413919634,379
+10020,1,1,203714.0,59.702665694,0.0,Cutrale Citrus Juices USA I,FL,Leesburg,Food Manufacturing,Industrial NAICS Non-Cogen,2024,0.007429948442542677,380
+63603,1,1,200807.0,58.850708297,0.0,Illumina Way SD,CA,San Diego,Miscellaneous Manufacturing,Industrial NAICS Non-Cogen,2024,0.007323923033771205,381
+54305,1,1,188375.0,55.207249625,106348.0,Westward Seafoods,AK,Dutch Harbor,Food Manufacturing,Industrial NAICS Cogen,2024,0.00687049754981973,382
+50170,1,1,184204.0,53.984850484,116607.0,Berry Cogen,CA,Taft,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.006718370965717285,383
+66175,1,1,181486.0,53.188283506,0.0,Ivanhoe Generation Facility,LA,Franklin,Chemical Manufacturing,Industrial NAICS Non-Cogen,2024,0.006619238849776157,384
+52065,1,1,179968.0,52.743401728,0.0,Houston Plant,TX,Houston,All Other Basic Inorganic Chemical Manufacturing (Legacy NAICS 325188),Industrial NAICS Cogen,2024,0.006563873672440384,385
+50153,1,1,170938.0,50.096970598,0.0,Texas City Plant Union Carbide,TX,Texas City,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.006234527459435089,386
+60721,1,1,169325.0,49.624247075,0.0,Green Cow Power,IN,Goshen,Animal Production and Aquaculture,Industrial NAICS Non-Cogen,2024,0.006175697399459725,387
+59782,1,1,169292.0,49.614575732,0.0,Waynoka Gas Processing Plant,OK,Alva,Oil and Gas Extraction,Industrial NAICS Non-Cogen,2024,0.006174493808648078,388
+52077,1,1,169270.0,49.60812817,94270.0,Lost Hills Cogeneration Plant,CA,Lost Hills,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.006173691414773646,389
+50205,1,1,164193.0,48.120206703,0.0,Williams Ignacio Natural Gas Plant,CO,Durango,Petroleum and Coal Products Manufacturing,Industrial NAICS Non-Cogen,2024,0.005988520792024159,390
+59783,1,1,146890.0,43.04919919,76145.0,Croda Atlas Point CHP,DE,New Castle,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.005357438009783783,391
+54540,1,1,140254.0,41.104380034,0.0,Charter Dura-Bar,IL,Woodstock,Primary Metal Manufacturing,Industrial NAICS Non-Cogen,2024,0.005115406839296172,392
+54790,1,1,136370.0,39.96609227,1419.0,CSL Behring LLC,IL,Bradley,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.004973747848010175,393
+10862,1,1,134678.0,39.470216138,69012.0,Archer Daniels Midland Lincoln,NE,Lincoln,Food Manufacturing,Industrial NAICS Cogen,2024,0.004912036464576624,394
+10720,1,1,130952.0,38.378233592,19062.0,Kyocera International Inc.(San Diego),CA,San Diego,Computer and Electronic Product Manufacturing,Industrial NAICS Cogen,2024,0.004776140120206999,395
+58116,1,1,130689.0,38.301155919,0.0,Cellu Tissue,CT,East Hartford,Paper Manufacturing,Industrial NAICS Non-Cogen,2024,0.004766547866162658,396
+58251,1,1,123395.0,36.163496045,0.0,C&H Sugar Plant,CA,Crockett,Food Manufacturing,Industrial NAICS Cogen,2024,0.004500517824339778,397
+59967,1,1,122353.0,35.858116063,46948.0,Pepperidge Farm Bloomfield,CT,Bloomfield,Food Manufacturing,Industrial NAICS Cogen,2024,0.0044625135326507945,398
+58173,2,1,118888.0,34.842625048,0.0,BMW Manufacturing Co,SC,Greer,Transportation Equipment Manufacturing,Industrial NAICS Cogen,2024,0.004336136497427833,399
+58585,2,1,106794.0,31.298224374,61683.0,Sierra Nevada Brewing Co Hybrid,CA,Chico,Beverage and Tobacco Product Manufacturing,Industrial NAICS Cogen,2024,0.0038950387011835344,400
+10861,1,1,106194.0,31.122381774,78530.0,Archer Daniels Midland Des Moines,IA,Des Moines,Food Manufacturing,Industrial NAICS Cogen,2024,0.0038731552318808566,401
+66393,1,1,99926.0,29.285412746,0.0,Towanda Facility,PA,Wyalusing,Natural Gas Distribution,Industrial NAICS Non-Cogen,2024,0.003644545922565555,402
+65494,1,1,84270.0,24.69709317,0.0,Herrema Dairy,IN,Fair Oaks,Animal Production and Aquaculture,Industrial NAICS Non-Cogen,2024,0.0030735332635610283,403
+58310,1,1,79173.0,23.203310283,0.0,Lake Charles Plant,LA,Sulphur,Petroleum and Coal Products Manufacturing,Industrial NAICS Non-Cogen,2024,0.0028876331918347843,404
+59260,1,1,73062.0,21.412353402,0.0,"Hidden View Dairy, LLC",IN,Rensselaer,Animal Production and Aquaculture,Industrial NAICS Non-Cogen,2024,0.002664750056987016,405
+57715,1,1,68166.0,19.977477786,0.0,Watkins Manufacturing Co.,CA,San Diego,Miscellaneous Manufacturing,Industrial NAICS Non-Cogen,2024,0.0024861809474771694,406
+62901,1,1,63079.0,18.486625609,8156.0,Phoenix Contact - CCHP Plant,PA,Middletown,Miscellaneous Manufacturing,Industrial NAICS Cogen,2024,0.0023006456002393036,407
+62418,1,1,59141.0,17.332512011,0.0,Verwey-Hanford Dairy Digester #2,CA,Hanford,Animal Production and Aquaculture,Industrial NAICS Non-Cogen,2024,0.0021570170967160646,408
+52063,1,1,58935.0,17.272139385,0.0,Martinez Sulfuric Acid Regeneration Plt,CA,Martinez,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.0021495037722554784,409
+50490,1,1,57639.0,16.892319369,0.0,PPG Plant C Caustic,LA,Lake Charles,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.002102235478561696,410
+62419,1,1,57343.0,16.805570353,0.0,Verwey-Hanford Dairy Digester #3,CA,Hanford,Animal Production and Aquaculture,Industrial NAICS Non-Cogen,2024,0.002091439633705708,411
+57625,1,1,55470.0,16.25664837,0.0,"Bos Dairy, LLC",IN,Fair Oaks,Animal Production and Aquaculture,Industrial NAICS Non-Cogen,2024,0.002023126737032517,412
+55278,1,1,54947.0,16.103372237,24314.0,Beaver Creek Gas Plant,WY,Riverton,Oil and Gas Extraction,Industrial NAICS Cogen,2024,0.00200405164629035,413
+60102,1,1,51670.0,15.14297857,24528.0,Lorin Industries,MI,Muskegon,Fabricated Metal Product Manufacturing,Industrial NAICS Cogen,2024,0.0018845314314488942,414
+58057,1,1,49295.0,14.446934945,0.0,Molson Coors Shenandoah Brewery,VA,Elkton,Beverage and Tobacco Product Manufacturing,Industrial NAICS Non-Cogen,2024,0.00179790936545913,415
+64241,1,1,46610.0,13.66003931,0.0,Maryland Bioenergy Center (Jessup),MD,Jessup,Natural Gas Distribution,Industrial NAICS Cogen,2024,0.001699980840329649,416
+58191,1,1,46039.0,13.492695769,45926.0,US Magnesium,UT,Rowley,Primary Metal Manufacturing,Industrial NAICS Cogen,2024,0.0016791550720432675,417
+58439,1,1,35988.0,10.547039148,0.0,Collinwood BioEnergy Facility,OH,Cleveland,Support Activities for Agriculture and Forestry,Industrial NAICS Non-Cogen,2024,0.001312570488774585,418
+57597,1,1,26288.0,7.704250448,0.0,Cana Gas Processing Plant,OK,Calumet,Oil and Gas Extraction,Industrial NAICS Non-Cogen,2024,0.0009587877350479685,419
+59373,1,1,24215.0,7.096714265,50.0,Broshco Fabricated Products,OH,Mansfield,Fabricated Metal Product Manufacturing,Industrial NAICS Cogen,2024,0.0008831803486072183,420
+50203,1,1,22246.0,6.519657466,15209.0,US Gypsum Oakfield,NY,Oakfield,Paper Manufacturing,Industrial NAICS Cogen,2024,0.000811366096845599,421
+54523,1,1,18157.0,5.321290147,0.0,Hoffer Plastics,IL,South Elgin,Plastics and Rubber Products Manufacturing,Industrial NAICS Non-Cogen,2024,0.0006622302535478532,422
+54677,1,1,18056.0,5.291689976,0.0,CII Carbon LLC,LA,Chalmette,Chemical Manufacturing,Industrial NAICS Cogen,2024,0.0006585465362152358,423
+54908,1,1,17956.0,5.262382876,17956.0,Enderlin,ND,Enderlin,Food Manufacturing,Industrial NAICS Cogen,2024,0.0006548992913314563,424
+62736,1,1,17126.0,5.019133946,10505.0,Harbec Energy,NY,Ontario,Plastics and Rubber Products Manufacturing,Industrial NAICS Cogen,2024,0.000624627158796086,425
+59383,1,1,17024.0,4.989240704,0.0,"East Kansas Agri-Energy, LLC",KS,Garnett,Chemical Manufacturing,Industrial NAICS Non-Cogen,2024,0.0006209069690146309,426
+50404,1,1,15590.0,4.56897689,0.0,BP Chemicals Green Lake Plant,TX,Port Lavaca,Industrial Gas Manufacturing,Industrial NAICS Non-Cogen,2024,0.000568605477381232,427
+58575,1,1,13300.0,3.8978443,4337.0,Smithfield Packaged Meats Corp (Kinston),NC,Kinston,Food Manufacturing,Industrial NAICS Cogen,2024,0.00048508356954268036,428
+60918,1,1,9867.0,2.891731557,0.0,Verwey-Hanford Dairy Digester #1,CA,Hanford,Animal Production and Aquaculture,Industrial NAICS Non-Cogen,2024,0.00035987365268252833,429
+54477,1,1,7299.0,2.139125229,3805.0,Oroville Cogeneration LP,CA,Oroville,Petroleum and Coal Products Manufacturing,Industrial NAICS Cogen,2024,0.00026621240406706945,430
+62741,1,1,6761.0,1.981453031,0.0,Mount Joy Wire,PA,Mount Joy,Iron and Steel Mills and Ferroalloy Manufacturing,Industrial NAICS Cogen,2024,0.0002465902265923355,431
+61414,1,1,4612.0,1.351643452,0.0,NY Times Daily Production Facility,NY,Flushing,Printing and Related Support Activities,Industrial NAICS Non-Cogen,2024,0.0001682109340399129,432
+56035,1,1,2751.0,0.806238321,0.0,Smithfield Packaged Meats Corp (Wilson),NC,Wilson,Food Manufacturing,Industrial NAICS Non-Cogen,2024,0.00010033570675277547,433
+50955,2,1,1466.0,0.429642086,1466.0,Rousselot Inc,MA,City Unavailable,Chemical Manufacturing,Industrial NAICS Cogen,2024,5.3468609996208226e-05,434
+58056,1,1,1436.0,0.420849956,0.0,"Irwindale Brew Yard, LLC",CA,Irwindale,Beverage and Tobacco Product Manufacturing,Industrial NAICS Non-Cogen,2024,5.237443653107436e-05,435
+54823,1,1,1154.0,0.338203934,0.0,Smithfield Farmland Corp Bladen,NC,Tar Heel,Food Manufacturing,Industrial NAICS Non-Cogen,2024,4.2089205958816025e-05,436
+54414,1,1,986.0,0.288968006,0.0,John Deere Dubuque Works,IA,Dubuque,Machinery Manufacturing,Industrial NAICS Non-Cogen,2024,3.596183455406638e-05,437
+61694,1,1,882.0,0.258488622,0.0,Lockheed Martin Solar,FL,Orlando,Miscellaneous Manufacturing,Industrial NAICS Non-Cogen,2024,3.216869987493564e-05,438
+55133,1,1,880.0,0.25790248,0.0,Thomson Reuters Campus Bldg A-D,MN,Eagan,Printing and Related Support Activities,Industrial NAICS Non-Cogen,2024,3.2095754977260054e-05,439
+54364,1,1,796.0,0.233284516,0.0,Works 4,TX,Wichita Falls,Nonmetallic Mineral Product Manufacturing,Industrial NAICS Non-Cogen,2024,2.903206927488523e-05,440
+58051,1,1,713.0,0.208959623,0.0,Vitro Architectural Glass (PA),PA,Carlisle,Nonmetallic Mineral Product Manufacturing,Industrial NAICS Non-Cogen,2024,2.6004856021348204e-05,441
+54887,1,1,509.0,0.149173139,136.0,DSM Pharmaceuticals,NC,Greenville,Chemical Manufacturing,Industrial NAICS Cogen,2024,1.8564476458437917e-05,442
+54363,1,1,508.0,0.148880068,0.0,"Shelby, NC",NC,Shelby,Nonmetallic Mineral Product Manufacturing,Industrial NAICS Non-Cogen,2024,1.8528004009600123e-05,443
+50230,1,1,403.0,0.118107613,0.0,Robbins Lumber,ME,Searsmont,Wood Product Manufacturing,Industrial NAICS Cogen,2024,1.4698396881631594e-05,444
+56138,1,1,245.0,0.071802395,0.0,Anderson Erickson,IA,Des Moines,Food Manufacturing,Industrial NAICS Non-Cogen,2024,8.935749965259902e-06,445
+58222,2,1,160.0,0.04689136,160.0,E.B. Eddy Paper Inc,MI,Port Huron,Paper Manufacturing,Industrial NAICS Cogen,2024,5.835591814047283e-06,446
+64382,2,1,155.0,0.045426005000000005,0.0,IXYS - Beverly,MA,Beverly,Computer and Electronic Product Manufacturing,Industrial NAICS Non-Cogen,2024,5.653229569858305e-06,447
+58043,1,1,110.0,0.03223781,0.0,Lilly Technical Center,IN,Indianapolis,Chemical Manufacturing,Industrial NAICS Non-Cogen,2024,4.011969372157507e-06,448
+54835,1,1,84.0,0.024617964,0.0,Evonik Industries AG,IN,Lafayette,Chemical Manufacturing,Industrial NAICS Non-Cogen,2024,3.063685702374823e-06,449
+55002,1,1,71.0,0.020808041,0.0,Murphy-Brown LLC,NC,Warsaw,Animal Production and Aquaculture,Industrial NAICS Non-Cogen,2024,2.5895438674834817e-06,450
+58047,1,1,6.0,0.001758426,0.0,PPG Monroeville Chemicals Center,PA,Monroeville,Chemical Manufacturing,Industrial NAICS Non-Cogen,2024,2.188346930267731e-07,451

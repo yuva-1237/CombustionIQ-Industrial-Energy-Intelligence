@@ -1,0 +1,8 @@
+application_id,application_code,application_name,application_group
+1,CA,Combined-Cycle Steam / HRSG (CA),Combined-Cycle Systems
+2,CT,Combined-Cycle Combustion Turbine (CT),Combined-Cycle Systems
+3,FC,Fuel Cell System (FC),Fuel Cells
+4,GT,Combustion Gas Turbine (GT),Gas Turbines
+5,IC,Internal Combustion Engine (IC),Reciprocating Engines
+6,OT,Other Thermal Combustion Unit (OT),Other Thermal Systems
+7,ST,Steam Turbine / Boiler System (ST),Steam & Boiler Systems

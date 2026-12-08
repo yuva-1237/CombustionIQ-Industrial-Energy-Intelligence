@@ -1,0 +1,25 @@
+fuel_id,fuel_code,fuel_name,fuel_category
+1,AB,Agricultural By-Products,Biomass
+2,BFG,Blast Furnace Gas,Process & Other Gases
+3,BIT,Bituminous Coal,Coal
+4,BLQ,Black Liquor,Biomass
+5,DFO,"Distillate Fuel Oil (No. 1, 2 & 4)",Petroleum & Fuel Oil
+6,LFG,Landfill Gas,Biomass
+7,LIG,Lignite Coal,Coal
+8,NG,Natural Gas,Natural Gas
+9,OBG,Other Biomass Gas,Biomass
+10,OBL,Other Biomass Liquids,Biomass
+11,OBS,Other Biomass Solids,Biomass
+12,OG,Other Process Gas,Process & Other Gases
+13,OTH,Other Fuel,Other Thermal Fuels
+14,PC,Petroleum Coke,Petroleum & Fuel Oil
+15,PG,Gaseous Propane,Process & Other Gases
+16,PUR,Purchased Steam,Other Thermal Fuels
+17,RFO,Residual Fuel Oil (No. 5 & 6),Petroleum & Fuel Oil
+18,SLW,Sludge Waste,Biomass
+19,SUB,Subbituminous Coal,Coal
+20,TDF,Tire-Derived Fuels,Other Thermal Fuels
+21,WDL,Wood Waste Liquids (excl. Black Liquor),Biomass
+22,WDS,Wood / Wood Waste Solids,Biomass
+23,WH,Waste Heat (Non-Fuel Thermal Recovery),Other Thermal Fuels
+24,WO,Waste / Other Oil,Petroleum & Fuel Oil

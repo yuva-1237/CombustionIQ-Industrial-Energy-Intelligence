@@ -1,0 +1,452 @@
+facility_id,facility_name,fuel_count,dominant_fuel_share_pct,fuel_hhi,facility_total_mmbtu,dominant_fuel
+55419,Plaquemine Cogeneration Plant,2,85.05796075414162,0.7458121224477867,59764319.0,Natural Gas
+50625,ExxonMobil Beaumont Refinery,2,89.91946485340175,0.8187127348363956,47006185.0,Natural Gas
+55470,Green Power 2,2,90.10525659984118,0.821686321387821,46130504.0,Natural Gas
+50481,Tennessee Eastman Operations,5,56.39224485627199,0.4939158328420258,41866716.0,Natural Gas
+10554,Formosa Utility Venture Ltd,2,99.12568850347688,0.9826666541881282,38629253.0,Natural Gas
+1391,Louisiana 1,2,62.654148620724534,0.532025495463077,38288617.0,Natural Gas
+55089,Taft Cogeneration Facility,2,97.27987727145624,0.9470773589607928,37574959.0,Natural Gas
+10298,Bayou Cogen Plant,2,90.71248122651592,0.8315012255238823,35015477.0,Natural Gas
+50973,Motiva Enterprises Port Arthur Refinery,2,51.47568314953554,0.5004355281515647,34384346.0,Natural Gas
+10692,ExxonMobil Baytown Turbine,1,100.0,1.0,32946075.0,Natural Gas
+50216,Watson Cogeneration,3,82.13537320820346,0.7054321411912261,31699330.0,Natural Gas
+10865,Archer Daniels Midland Decatur,3,58.41696391986848,0.5120673335225188,28834845.0,Bituminous Coal
+50900,Covington Facility,6,42.50669145689846,0.2973279106825236,28178841.0,Black Liquor
+10789,Sabine River Operations,2,96.67776006048568,0.9357626568528545,27119143.0,Natural Gas
+50152,Dow St Charles Operations,2,94.26870104944784,0.891943578521077,26772936.0,Natural Gas
+55313,Ingleside Cogeneration,2,93.06814706063452,0.8709730582472883,26001547.0,Natural Gas
+50489,PPG Powerhouse C,2,97.95131005760504,0.959865627248115,25598798.0,Natural Gas
+10864,Archer Daniels Midland Cedar Rapids,3,70.69316726459182,0.5429047097281422,25090654.0,Subbituminous Coal
+50296,Packaging Corp of America,4,61.670903230716014,0.4555001850331273,24757484.0,Black Liquor
+54562,Longview Fibre,3,89.40808498797081,0.8085786796070208,24264328.0,Black Liquor
+52175,CITGO Refinery Powerhouse,1,100.0,1.0,23509360.0,Other Process Gas
+54104,Ashdown,5,66.47417486209619,0.481284263496649,23282896.0,Black Liquor
+10245,ArcelorMittal Burns Harbor,3,42.278466166554736,0.34894643060804315,22611738.0,Blast Furnace Gas
+54802,Mead Coated Board,3,43.99782986484911,0.374106243832547,22525786.0,Black Liquor
+50733,Gary Works,3,51.50218554774087,0.5001197498341989,22290522.0,Natural Gas
+55117,RS Cogen,1,100.0,1.0,22252442.0,Natural Gas
+10560,Jesup Plant,4,76.36642685684855,0.6088160439785557,21897074.0,Black Liquor
+50398,International Paper Savanna Mill,3,62.69991498756012,0.48906087769751183,21122791.0,Black Liquor
+50192,International Paper Valliant OK,3,57.02191144638944,0.42664580543118347,20874067.0,Black Liquor
+52193,Delaware City Plant,2,64.38293416609231,0.5413737590452291,20331453.0,Natural Gas
+52151,Sylvamo Corporation Eastover Facility,4,73.06115821163992,0.5698131132387216,20316356.0,Black Liquor
+50101,WestRock (TX),3,58.65612107789349,0.4299736781463005,20229754.0,Black Liquor
+50189,Domtar Paper Co LLC Plymouth NC,4,51.55568438910761,0.4173954804522477,19915447.0,Black Liquor
+52140,International Paper Prattville Mill,3,59.191624239082955,0.43761758321933886,19868953.0,Black Liquor
+50810,Westrock Hodge (LA),3,50.39612480511937,0.39951608085975443,19627400.0,Black Liquor
+10488,DeRidder Mill,3,46.65017492247652,0.3720597958172392,19571813.0,Black Liquor
+50406,Somerset Plant,8,46.26229778082924,0.36191073161165666,19388864.0,Black Liquor
+50043,Houston Chemical Complex Battleground,2,95.78003574837699,0.919162334624535,19278078.0,Natural Gas
+54096,International Paper Riverdale Mill,2,66.75455345324434,0.5561430122835243,19211079.0,Natural Gas
+50028,Plant 31 Paper Mill,3,41.96145621049207,0.3623424926204597,19085565.0,Black Liquor
+55051,Westlake Plaquemine,2,97.19720078970948,0.9455151524768306,19030796.0,Natural Gas
+54087,International Paper Georgetown Mill,6,60.88743224783785,0.42682170634322086,19006589.0,Black Liquor
+54101,Georgia-Pacific Cedar Springs,6,47.95073092229464,0.31227581140935073,18919453.0,Black Liquor
+10202,Fernandina Beach Mill,5,51.15185118485345,0.36682764127197853,18835072.0,Black Liquor
+10860,Archer Daniels Midland Clinton,3,89.73026500233414,0.8147193351441879,18640666.0,Subbituminous Coal
+50637,Clearwater Paper IPP Lewiston,3,54.99833835748564,0.4037396265226193,17251003.0,Black Liquor
+10233,Leaf River Cellulose LLC,3,80.70423813592264,0.6794325421815658,17231302.0,Black Liquor
+50304,Shell Deer Park,3,86.42360609673958,0.7596589994793149,17145164.0,Natural Gas
+50482,Clewiston Sugar House,3,99.7884911282215,0.9957765334964509,17051767.0,Agricultural By-Products
+52120,Freeport Energy,1,100.0,1.0,16935210.0,Natural Gas
+10436,ExxonMobil Baytown Refinery,1,100.0,1.0,16665380.0,Natural Gas
+10426,Inland Paperboard Packaging Rome,6,56.67358440892081,0.42859001651012896,16659578.0,Black Liquor
+10699,Georgia-Pacific Consr Prods LP-Naheola,4,59.884709121535565,0.44045274688992936,16543026.0,Black Liquor
+54097,International Paper Texarkana Mill,3,52.950496237748915,0.3950563449666016,16531592.0,Black Liquor
+50187,Nippon Dynawave Packaging Longview WA,6,47.34295351821963,0.3180744560937652,16504811.0,Black Liquor
+10017,WestRock-West Point Mill,7,43.829372176389576,0.35407856976703217,16430427.0,Black Liquor
+54358,Clearwater Paper Corporation - Augusta,4,53.60122289415219,0.41592553462320686,16318665.0,Black Liquor
+54464,Riverwood International Macon Mill,5,46.25287607757859,0.41299844223901633,16274335.0,Black Liquor
+54789,Georgia-Pacific Brewton Mill,2,55.274910292141634,0.5055649357180284,15642721.0,Black Liquor
+10208,Escanaba Mill,6,44.281616720930906,0.3470736150518456,15548608.0,Black Liquor
+54427,Gaylord Container Bogalusa,3,57.37606531608622,0.45422104734079927,15507604.0,Black Liquor
+10213,El Segundo Cogen,2,95.9167166560225,0.921668973693891,15318261.0,Natural Gas
+10216,Alabama River Pulp,4,64.15672210747154,0.4745759848911879,14795360.0,Black Liquor
+50250,International Paper Pensacola,3,43.42370922099013,0.3486333778625519,14522974.0,Black Liquor
+50639,Sappi Cloquet Mill,5,69.58397925169835,0.530039115635057,14496801.0,Black Liquor
+54752,International Paper Pine Hill Mill,4,54.284453183134396,0.4065831526695465,14352520.0,Black Liquor
+50806,Florence Mill,5,53.103857443074276,0.4245008015818692,14202102.0,Black Liquor
+10605,Brunswick Cellulose,5,42.57199601723783,0.3430725246507205,14095745.0,Natural Gas
+58933,Shell Chemical Appalachia LLC,1,100.0,1.0,13986539.0,Natural Gas
+50229,Texas Petrochemicals,2,86.036831575151,0.75973064599516,13877495.0,Natural Gas
+54995,Indiana Harbor E 5 AC Station,2,92.6329909185885,0.8635143829328901,13841791.0,Blast Furnace Gas
+57915,Genesis Alkali,2,68.8023743386007,0.570705856153774,13711271.0,Subbituminous Coal
+54763,WestRock Demopolis Mill,4,64.41912486017524,0.500931631515387,13457918.0,Black Liquor
+50804,Port Wentworth Mill,5,63.01870829208463,0.468619386423144,13410524.0,Black Liquor
+55429,Kentucky Mills,3,77.59417859280764,0.6522307948721155,13095253.0,Black Liquor
+50397,Pixelle Specialty Solutions LLC - Spring,6,49.32157038281254,0.3479317504213141,13071437.0,Black Liquor
+10684,Argus Cogen Plant,2,93.25236300369775,0.8741533810807283,12985168.0,Bituminous Coal
+56708,CFB Power Plant,1,100.0,1.0,12980100.0,Natural Gas
+60084,PCA-Valdosta Mill,4,67.79980364542627,0.541208635338789,12847167.0,Black Liquor
+10611,Georgia-Pacific Palatka Operations,2,58.3201973137682,0.513845136668007,12816541.0,Black Liquor
+54429,Alabama Pine Pulp,3,93.26224525111492,0.8732298231577028,12641125.0,Black Liquor
+50184,Columbus MS,4,83.05565766936733,0.7033918778723782,12328292.0,Black Liquor
+55044,Packaging Corp. of America Jackson Mill,5,45.12505560691872,0.36112301366526267,12174744.0,Black Liquor
+52109,Richmond Cogen,2,77.52881003633652,0.6515670764033406,12140127.0,Natural Gas
+54268,HF Sinclair Puget Sound Refining,2,77.48672062392286,0.6511039621315173,11729655.0,Natural Gas
+54318,General Chemical,2,75.24843329878638,0.627496676808653,11416344.0,Bituminous Coal
+50846,"Atlantic Alumina, Gramercy Operations",1,100.0,1.0,11400281.0,Natural Gas
+10244,Pixelle Specialty Solutions LLC - Chilli,5,41.83665942675544,0.35836402623686736,11252440.0,Natural Gas
+52130,Whiting Refinery,2,80.48581153789733,0.6858769410248389,11050211.0,Other Process Gas
+10416,Pensacola Florida Plant,3,99.9100795618719,0.9982032051216748,11035311.0,Natural Gas
+50254,KapStone Kraft Paper Corp,6,64.930052152851,0.46404143244420415,10915990.0,Black Liquor
+50465,Flint River Operations,4,78.48680997889973,0.6425558551030793,10724509.0,Black Liquor
+50732,Mon Valley Works,2,83.74687716195129,0.727770343636766,10671783.0,Blast Furnace Gas
+55309,Air Products Port Arthur,2,87.28394984588188,0.7780185832220472,10402735.0,Natural Gas
+50251,Billerud Quinnesec Mill,4,67.91494956680076,0.5515376985662478,10386214.0,Black Liquor
+54912,Martinez Refining,2,77.66236527100013,0.6530412904772467,10329903.0,Natural Gas
+57046,Archer Daniels Midland Columbus,1,100.0,1.0,10217113.0,Subbituminous Coal
+56312,Shute Creek Facility,2,62.14247787072505,0.5294879537682096,10196222.0,Natural Gas
+10613,"Woodland Pulp, LLC",3,57.21391102991221,0.44687434263187037,10146826.0,Black Liquor
+10486,Boise Cascade International Falls,4,63.54182164518335,0.4710179383950189,10108928.0,Black Liquor
+54216,U S Alliance Coosa Pines,2,69.64836544098995,0.5772116529005376,9740823.0,Black Liquor
+50628,Paulsboro Refinery,2,71.71752061129936,0.5943301403004426,9733496.0,Other Process Gas
+54100,International Paper Vicksburg Mill,4,49.81832988108012,0.384406603754859,9693669.0,Black Liquor
+52006,LaO Energy Systems,2,75.103960734936,0.6260417689162416,9626471.0,Natural Gas
+56152,Freeport Energy Center,1,100.0,1.0,9558404.0,Natural Gas
+10154,Power Island,1,100.0,1.0,9348118.0,Natural Gas
+54656,International Paper Riegelwood Mill,2,87.67871775002588,0.7839371542572231,9303147.0,Black Liquor
+57470,Marlboro Mill,3,82.19247226264889,0.7072624708298821,9168864.0,Black Liquor
+50305,Alpena Cement Plant,2,79.89977666381823,0.678799328909242,9084511.0,Petroleum Coke
+50638,Clearwater Paper APP CB,3,61.65749795371108,0.5262884336716158,8914919.0,Black Liquor
+56787,Geismar Cogen,1,100.0,1.0,8864949.0,Natural Gas
+54321,Goodyear Beaumont Chemical Plant,2,97.51502548898827,0.951535529443841,8855785.0,Natural Gas
+50813,Hopewell Mill,5,44.26819752358798,0.3525299487786635,8809358.0,Black Liquor
+56248,Shell Chemical,1,100.0,1.0,8778621.0,Natural Gas
+50188,International Paper Co. - New Bern Mill,2,83.89075657793687,0.7297166762849941,8756811.0,Black Liquor
+56192,Georgia-Pacific Wauna Mill,3,55.393292072869535,0.4394913965851879,8575764.0,Black Liquor
+50491,Axiall Natrium Plant,2,94.4532085929086,0.8952175508409286,8546815.0,Natural Gas
+52089,Celanese Acetate LLC,1,100.0,1.0,8407530.0,Natural Gas
+54556,Ingredion Incorporated,1,100.0,1.0,8281884.0,Natural Gas
+58109,Georgia-Pacific Toledo Mill,2,53.66522819894457,0.5026867795500677,7715154.0,Black Liquor
+55122,NAFTA Region Olefins Complex Cogen Fac,1,100.0,1.0,7703036.0,Natural Gas
+10562,Fernandina Plant,7,37.52117640698778,0.327862183678011,7565613.0,Wood / Wood Waste Solids
+54091,Mansfield Mill,4,59.023299469443394,0.4362899303989079,7414289.0,Natural Gas
+50150,Union Carbide Seadrift Cogen,2,93.48246177471732,0.8781448963979506,7321921.0,Natural Gas
+10362,Georgia-Pacific Muskogee,3,86.8006877505602,0.7701414961903899,7318351.0,Natural Gas
+54637,JCO Oxides Olefins Plant,1,100.0,1.0,7307893.0,Natural Gas
+10025,"RED-Rochester, LLC",1,100.0,1.0,7256577.0,Natural Gas
+10319,Geismar,2,63.777366356195664,0.5379631647425664,7244799.0,Natural Gas
+10690,ExxonMobil Baton Rouge Turbine Generator,1,100.0,1.0,7201931.0,Natural Gas
+10398,Cleveland Works,2,63.980335482736905,0.5390899560419745,7008766.0,Blast Furnace Gas
+55311,BASF Freeport Works,1,100.0,1.0,6977690.0,Natural Gas
+52152,International Paper Franklin Mill,2,91.54080577660861,0.8451277089139837,6793744.0,Black Liquor
+50729,Clairton Works,2,92.01498701554964,0.8530518267833609,6780803.0,Other Process Gas
+50965,Toledo Ref Power Recovery Train,1,100.0,1.0,6725437.0,Petroleum Coke
+50463,Procter & Gamble Mehoopany Mill,1,100.0,1.0,6703641.0,Natural Gas
+54638,Johnsonburg Mill,2,61.52943624492661,0.5265855800251655,6675257.0,Black Liquor
+50627,ExxonMobil Oil Joliet Refinery,1,100.0,1.0,6661702.0,Other Process Gas
+54281,Interstate Paper LLC Riceboro,4,53.6402005309316,0.40256168835417483,6580132.0,Black Liquor
+50191,IP Springfield Oregon,2,78.18562896120304,0.6588859359877215,6462052.0,Black Liquor
+10697,St Francisville Mill,2,58.57115499603561,0.5146929395932133,6401996.0,Black Liquor
+10867,Primient Decatur Plant Cogen,1,100.0,1.0,6238681.0,Natural Gas
+52133,Tesoro Mandan Cogeneration Plant,2,66.79978619929658,0.5564465632684151,6061720.0,Other Process Gas
+10397,Indiana Harbor West,1,100.0,1.0,5947794.0,Natural Gas
+10790,Victoria Texas Plant,1,100.0,1.0,5793160.0,Natural Gas
+52132,Power Station 4,1,100.0,1.0,5786630.0,Natural Gas
+56233,EG178 Facility,1,100.0,1.0,5762090.0,Natural Gas
+59145,Freeport LP Pretreatment Facility,1,100.0,1.0,5750621.0,Natural Gas
+50752,South Belridge Cogeneration Facility,1,100.0,1.0,5687177.0,Natural Gas
+50544,Port Townsend Paper,5,49.88859318379373,0.3870761807810585,5669312.0,Black Liquor
+54004,"WestRock Southeast, LLC.",4,46.59504820391894,0.369040451268406,5658876.0,Wood / Wood Waste Solids
+10511,Finch Paper,3,46.97978247736916,0.39660064680033497,5656331.0,Wood Waste Liquids (excl. Black Liquor)
+10610,Georgia-Pacific Monticello Paper,3,47.32914082643573,0.40368451080907997,5579478.0,Black Liquor
+50476,Packaging of America Tomahawk Mill,4,40.42958790725974,0.3560658972381953,5542102.0,Wood / Wood Waste Solids
+50530,Equilon Los Angeles Refining,2,94.62455092841094,0.8982701091124685,5510814.0,Other Process Gas
+54098,Kaukauna Paper Mill,2,53.44150306436718,0.5023687886684098,5431464.0,Black Liquor
+10855,Cargill Corn Milling Division,1,100.0,1.0,5348194.0,Natural Gas
+58063,SABIC Innovative Plastics Mt. Vernon,1,100.0,1.0,5277618.0,Natural Gas
+63632,Primient Loudon Plant,1,100.0,1.0,5249061.0,Natural Gas
+50479,Georgia-Pacific Big Island,4,60.67819758045366,0.4472312339406865,5222136.0,Natural Gas
+10418,Ascend Performance Materials Texas Inc.,1,100.0,1.0,5033223.0,Natural Gas
+54451,Los Angeles Refinery Wilmington,2,54.67094522726805,0.5043635458632276,5002617.0,Other Process Gas
+50464,Oxnard,1,100.0,1.0,4935349.0,Natural Gas
+10360,Consumer Operations LLC,1,100.0,1.0,4863759.0,Natural Gas
+10568,Port Arthur Texas Refinery,2,74.96034200675881,0.6246037346188738,4662364.0,Natural Gas
+54099,Ticonderoga Mill,4,58.48437289614425,0.4711123074251672,4641775.0,Natural Gas
+10361,Savannah River Mill,4,63.56887326825055,0.46254778708389327,4619245.0,Petroleum Coke
+10252,Domtar Kingsport Mill,4,70.46252115376649,0.563028919911852,4610881.0,Natural Gas
+64854,Primient,1,100.0,1.0,4532460.0,Natural Gas
+50112,Sierra Pacific Quincy Facility,1,100.0,1.0,4429332.0,Wood / Wood Waste Solids
+54533,Southern Minnesota Beet Sugar,3,70.66467806251589,0.5809267354149076,4427226.0,Subbituminous Coal
+54518,Formosa Plastics,1,100.0,1.0,4290841.0,Natural Gas
+56500,Western 102 Power Plant,1,100.0,1.0,4096372.0,Natural Gas
+51008,Enterprise Sugar Factory,2,97.87662003189396,0.9584341491356703,4045908.0,Agricultural By-Products
+10003,Colorado Energy Nations Company,1,100.0,1.0,4038978.0,Natural Gas
+54374,Sinclair Oil Refinery,3,97.82661226138026,0.9574767617470779,4001817.0,Other Process Gas
+10243,Ticona Polymers Inc,1,100.0,1.0,3964463.0,Natural Gas
+50614,Mosinee Mill,6,42.92055088458825,0.37384289297793305,3937086.0,Black Liquor
+55308,Calvert City,1,100.0,1.0,3923566.0,Natural Gas
+57072,Granite City Works,2,79.12763694984992,0.6696838468564523,3899913.0,Natural Gas
+50115,US Borax,1,100.0,1.0,3896862.0,Natural Gas
+54214,American Crystal Sugar East Grand Forks,1,100.0,1.0,3847306.0,Subbituminous Coal
+62449,Kimberly Clark Mobile - CHP Plant,1,100.0,1.0,3760388.0,Natural Gas
+54690,Amalgamated Sugar LLC Nampa,1,100.0,1.0,3728573.0,Natural Gas
+56051,THUMS,1,100.0,1.0,3724427.0,Natural Gas
+52149,West Point (PA),2,99.98821143200418,0.9997642564341507,3715464.0,Natural Gas
+50803,Seminole Mill,1,100.0,1.0,3580704.0,Natural Gas
+50626,Chalmette Refining LLC,1,100.0,1.0,3554271.0,Other Fuel
+50026,Corpus Refinery,1,100.0,1.0,3461120.0,Natural Gas
+65405,"Flint Hills Resources Pine Bend, LLC",1,100.0,1.0,3437689.0,Natural Gas
+50119,Phillips 66 Rodeo Refinery,2,76.84209277111697,0.6440995888666499,3286303.0,Other Process Gas
+54472,Simplot Phosphates,2,86.5718590267527,0.7675001745345347,3278920.0,Other Fuel
+57919,Sonoco Products Co,2,88.29567613801873,0.7933117621736034,3233822.0,Wood / Wood Waste Solids
+54207,Clevelandcliffs Warren,2,61.560178850361204,0.5267275470104676,3221464.0,Other Process Gas
+56406,Sierra Pacific Burlington Facility,1,100.0,1.0,3166938.0,Wood / Wood Waste Solids
+57953,Roquette America,3,85.74789487865272,0.7457853587879936,3124998.0,Natural Gas
+58075,El Dorado Refinery,1,100.0,1.0,3114980.0,Natural Gas
+50474,Swift Creek Chemical Complex,2,93.34269318761874,0.8757178105512102,3093353.0,Other Fuel
+10504,Amalgamated Sugar Twin Falls,1,100.0,1.0,3017662.0,Natural Gas
+52072,Radford Army Ammunition Plant,1,100.0,1.0,3016287.0,Natural Gas
+54210,American Crystal Sugar Hillsboro,1,100.0,1.0,3004797.0,Subbituminous Coal
+55558,Combined Locks Energy Center,1,100.0,1.0,2874858.0,Natural Gas
+10234,Biron Mill,3,81.70924761367473,0.7008401676282965,2869789.0,Natural Gas
+58066,"PCA, Filer City Mill",1,100.0,1.0,2853393.0,Natural Gas
+10427,New-Indy Ontario Mill,1,100.0,1.0,2822290.0,Natural Gas
+52107,Kern River Eastridge Cogen,1,100.0,1.0,2627169.0,Natural Gas
+50146,Imperial Savannah LP,2,98.47775068506938,0.9700184622967489,2623092.0,Natural Gas
+50049,Humboldt Sawmill Company,2,99.71540103826703,0.9943242200791447,2590663.0,Wood / Wood Waste Solids
+50110,Sierra Pacific Burney Facility,1,100.0,1.0,2510802.0,Wood / Wood Waste Solids
+58084,"Kimberly Clark-Unit 1,2,3",1,100.0,1.0,2495944.0,Natural Gas
+59658,SPI Anderson 2,2,98.6717799867032,0.9737884334148084,2466760.0,Wood / Wood Waste Solids
+10144,Sierra Pacific Lincoln Facility,1,100.0,1.0,2414880.0,Wood / Wood Waste Solids
+10261,Enterprise Products Operating,1,100.0,1.0,2383202.0,Natural Gas
+50410,Chester Operations,1,100.0,1.0,2347109.0,Natural Gas
+55882,Sierra Pacific Aberdeen,1,100.0,1.0,2338776.0,Wood / Wood Waste Solids
+66615,Eunice LA Plant,1,100.0,1.0,2334739.0,Natural Gas
+10301,Louisiana Sugar Refining,1,100.0,1.0,2316946.0,Natural Gas
+55857,Oak Point Cogen,1,100.0,1.0,2316067.0,Natural Gas
+57937,Western Sugar Coop - Scottsbluff,1,100.0,1.0,2288514.0,Natural Gas
+63829,"POET Biorefining - Marion, LLC",1,100.0,1.0,2270842.0,Natural Gas
+50475,Corpus Christi,1,100.0,1.0,2265537.0,Natural Gas
+56139,Neptune Gas Processing Plant,1,100.0,1.0,2223518.0,Other Fuel
+50395,Georgia-Pacific Corp - Nekoosa Mill,2,50.64456077423648,0.500083091718337,2200258.0,Black Liquor
+63285,Valero Wilmington Cogeneration Plant,1,100.0,1.0,2199135.0,Natural Gas
+54212,American Crystal Sugar Crookston,1,100.0,1.0,2164751.0,Subbituminous Coal
+57585,Oxnard Paper Mill,1,100.0,1.0,2158195.0,Natural Gas
+50933,Rhinelander Mill,1,100.0,1.0,2156323.0,Natural Gas
+56509,Tesoro SLC Cogeneration Plant,2,99.25874439991962,0.9852847799713225,2114925.0,Natural Gas
+57884,Lake Charles Polymers,1,100.0,1.0,2111007.0,Natural Gas
+10521,Lederle Laboratories,2,98.81555045475594,0.9765915932401645,2096839.0,Natural Gas
+57322,Mont Belvieu Cogeneration Unit,1,100.0,1.0,2073036.0,Natural Gas
+54795,Domino Sugar Baltimore,2,99.85528313951166,0.997109851384175,2001840.0,Natural Gas
+55799,Otsego Mill Power Plant,1,100.0,1.0,1988221.0,Natural Gas
+54618,Ingredion Winston Salem,3,85.53037794250639,0.7421981062325218,1988186.0,Wood / Wood Waste Solids
+65512,"Kansas Ethanol, LLC",1,100.0,1.0,1982148.0,Natural Gas
+54213,American Crystal Sugar Drayton,1,100.0,1.0,1975342.0,Subbituminous Coal
+10093,Tesoro Hawaii,2,99.78585619638513,0.9957262954414279,1900592.0,Waste / Other Oil
+50067,Borger Plant,2,81.29103830058324,0.6958258155857135,1820860.0,Blast Furnace Gas
+63853,POET Biorefining - Chancellor,3,69.32998785520195,0.5608150230016489,1796654.0,Wood / Wood Waste Solids
+54236,Pfizer Groton Plant,2,94.51723569667668,0.896356854814693,1796156.0,Natural Gas
+10195,CF Industries Yazoo City Complex,1,100.0,1.0,1789291.0,Natural Gas
+55851,Valero Refinery Cogeneration Unit 1,2,96.67866190000679,0.9357794953550291,1781541.0,Natural Gas
+50622,Berry Cogen Tanne Hills 18,1,100.0,1.0,1751832.0,Natural Gas
+63924,"POET Biorefining- Alexandria, LLC",1,100.0,1.0,1749058.0,Natural Gas
+58184,Rand Whitney CHP Plant,1,100.0,1.0,1746361.0,Natural Gas
+52122,Wasson CO2 Removal Plant,1,100.0,1.0,1724680.0,Natural Gas
+54211,American Crystal Sugar Moorhead,1,100.0,1.0,1714664.0,Subbituminous Coal
+50971,Tropicana Products Bradenton,1,100.0,1.0,1645191.0,Natural Gas
+54605,Pratt & Whitney,2,99.76001152243977,0.9952117493426678,1603827.0,Natural Gas
+63921,POET Biorefining - Shelbyville,1,100.0,1.0,1543207.0,Natural Gas
+10430,Anheuser-Busch St Louis,2,92.02776999090074,0.8532666900816113,1537487.0,Natural Gas
+10224,Merck Rahway Power Plant,2,99.86369790392301,0.9972776737307392,1532625.0,Natural Gas
+61857,Toray Plastic America's CHP Plant,1,100.0,1.0,1501808.0,Natural Gas
+63638,Tracy 210,1,100.0,1.0,1482787.0,Natural Gas
+55066,Heat Recovery Coke Facility,1,100.0,1.0,1479889.0,Waste Heat (Non-Fuel Thermal Recovery)
+56469,Roseburg Forest Products Biomass,1,100.0,1.0,1474127.0,Wood / Wood Waste Solids
+57457,Seneca Sustainable Energy LLC,1,100.0,1.0,1438812.0,Wood / Wood Waste Solids
+54335,Morton Salt Rittman,1,100.0,1.0,1435649.0,Natural Gas
+50121,Valero Refinery Corpus Christi West,4,42.01087405503118,0.37014554055144167,1428354.0,Petroleum Coke
+63852,"POET Biorefining - North Manchester, LLC",1,100.0,1.0,1398600.0,Natural Gas
+54965,Cargill Salt,1,100.0,1.0,1393401.0,Natural Gas
+10863,Archer Daniels Midland Mankato,1,100.0,1.0,1376209.0,Natural Gas
+10072,Engineered Carbons Borger Cogen,2,99.51083082145253,0.9902644737260988,1370487.0,Other Process Gas
+63920,POET Biorefining - Fostoria,1,100.0,1.0,1354172.0,Natural Gas
+10434,Mosaic New Wales Operations,1,100.0,1.0,1351710.0,Waste Heat (Non-Fuel Thermal Recovery)
+63919,POET Biorefining LLC - Corning,1,100.0,1.0,1340575.0,Natural Gas
+63922,POET Biorefining - Portland,1,100.0,1.0,1339093.0,Natural Gas
+10866,Archer Daniels Midland Peoria,1,100.0,1.0,1320800.0,Natural Gas
+50624,"Torrance Refining Company, LLC",2,96.96104025900475,0.941067860441573,1320748.0,Other Process Gas
+63826,POET Biorefining - Jewell,1,100.0,1.0,1319900.0,Natural Gas
+58183,Prairie Horizon Agri Energy,1,100.0,1.0,1319205.0,Natural Gas
+65367,POET Bioprocessing- Mitchell,1,100.0,1.0,1318717.0,Natural Gas
+58330,The Andersons Albion Ethanol LLC,1,100.0,1.0,1313314.0,Natural Gas
+54517,Sierra Pacific Sonora,2,99.99777724465714,0.9999555458812712,1304687.0,Wood / Wood Waste Solids
+63927,"POET Biorefining - Leipsic, LLC",1,100.0,1.0,1299882.0,Natural Gas
+63918,POET Biorefining - Hudson,1,100.0,1.0,1291382.0,Natural Gas
+63923,POET Biorefining - Gowrie,1,100.0,1.0,1249496.0,Natural Gas
+58136,Adkins Energy LLC,1,100.0,1.0,1242185.0,Natural Gas
+62176,Berry NMW Cogens,1,100.0,1.0,1233427.0,Natural Gas
+10606,Georgia-Pacific Crossett LLC,1,100.0,1.0,1227655.0,Natural Gas
+57916,Spreckels Sugar Company,1,100.0,1.0,1225285.0,Natural Gas
+58352,McKinley Paper Co. - Washington Mill,1,100.0,1.0,1208251.0,Wood / Wood Waste Solids
+50903,Sagamore Plant Cogeneration,1,100.0,1.0,1200020.0,Natural Gas
+10417,Indian Orchard Plant 1,1,100.0,1.0,1182825.0,Natural Gas
+63832,"POET Biorefining-Hanlontown, LLC",1,100.0,1.0,1182590.0,Natural Gas
+68066,Poet Bioprocessing Emmetsburg,2,83.14346098108182,0.7196978011608985,1168241.0,Natural Gas
+50456,Procter & Gamble Cincinnati Plant,1,100.0,1.0,1150318.0,Natural Gas
+55861,Stevens Point Mill,1,100.0,1.0,1133710.0,Natural Gas
+58193,Bonanza BioEnergy LLC,1,100.0,1.0,1129571.0,Natural Gas
+59860,HP Hood CT,1,100.0,1.0,1114068.0,Natural Gas
+58081,Western Sugar Coop- Ft Morgan,1,100.0,1.0,1103330.0,Natural Gas
+62319,Western Sugar Cooperative - Billings,2,85.2971562987633,0.7491778485558651,1073425.0,Subbituminous Coal
+57949,MSC Sebewaing,2,71.20446104480854,0.5899258336401605,1044957.0,Bituminous Coal
+56781,Evergreen BioPower LLC,1,100.0,1.0,1038547.0,Wood / Wood Waste Solids
+55950,Elk Hills Cogen,1,100.0,1.0,1007368.0,Natural Gas
+61761,Douglas County Forest Products,1,100.0,1.0,1005347.0,Wood / Wood Waste Solids
+63831,"POET Biorefining Caro, LLC",1,100.0,1.0,960050.0,Natural Gas
+58052,Battle Creek Mill,1,100.0,1.0,953278.0,Natural Gas
+56076,ABC Coke,2,55.41328565240862,0.5058607323109146,937342.0,Other Process Gas
+10167,Seadrift Coke LP,3,68.99039796934359,0.5504388345862776,936052.0,Petroleum Coke
+58197,POET Biorefining Lake Crystal,2,99.05706943545401,0.9813192123189913,923822.0,Natural Gas
+54449,Dome Project,1,100.0,1.0,918163.0,Natural Gas
+52104,Cymric 36W Cogen,1,100.0,1.0,909098.0,Natural Gas
+10431,Anheuser-Busch Jacksonville,1,100.0,1.0,908315.0,Natural Gas
+52085,Taft 26C Cogen,1,100.0,1.0,899622.0,Natural Gas
+57950,MSC Croswell,1,100.0,1.0,897065.0,Natural Gas
+52147,CP Kelco San Diego Plant,1,100.0,1.0,882099.0,Natural Gas
+54628,Phelps Dodge Refining,1,100.0,1.0,878285.0,Natural Gas
+54667,Chino Mines,1,100.0,1.0,850968.0,Natural Gas
+52076,McKittrick Cogen,1,100.0,1.0,850414.0,Natural Gas
+54829,Bristol Myers Squibb New Brunswick,1,100.0,1.0,837995.0,Natural Gas
+54225,Gillette SBMC,2,99.9066208065597,0.9981341600659475,811744.0,Natural Gas
+58476,Dart Container Corp,1,100.0,1.0,795621.0,Landfill Gas
+54867,Neenah Paper Munising Mill,2,65.18494388391774,0.546116504151546,779723.0,Bituminous Coal
+56163,Kennecott Power Plant,2,50.026962017659805,0.5000001453900793,777019.0,Natural Gas
+54550,W&T Onshore Treating Facility (OTF),1,100.0,1.0,770827.0,Natural Gas
+52148,Elkton,2,99.30317205940555,0.9861605550238697,770635.0,Natural Gas
+50509,PCS Phosphate,1,100.0,1.0,768040.0,Waste Heat (Non-Fuel Thermal Recovery)
+61703,Sikorsky Aircraft CHP,2,99.83943123265693,0.996793781118948,762913.0,Natural Gas
+50316,Bunge North America East LLC,1,100.0,1.0,742738.0,Natural Gas
+50141,Snider Industries,1,100.0,1.0,705993.0,Wood / Wood Waste Solids
+10061,"Mars Wrigley Confectionery US, LLC",1,100.0,1.0,700179.0,Natural Gas
+50751,Southeast Kern River Cogen,1,100.0,1.0,674595.0,Natural Gas
+10123,Hoffmann LaRoche,1,100.0,1.0,658187.0,Natural Gas
+56090,Blacksand Generating Facility,1,100.0,1.0,658029.0,Natural Gas
+57969,Darrington,1,100.0,1.0,636552.0,Wood / Wood Waste Solids
+52086,Coalinga 25D Cogen,1,100.0,1.0,632645.0,Natural Gas
+50389,Port Allen (LA),1,100.0,1.0,616112.0,Natural Gas
+55557,Wilmington Hydrogen Plant,1,100.0,1.0,614846.0,Waste Heat (Non-Fuel Thermal Recovery)
+57702,Signal Hill West Unit,1,100.0,1.0,601174.0,Other Process Gas
+54447,Welport Lease Project,1,100.0,1.0,589704.0,Natural Gas
+52184,Tesoro Kenai Cogeneration Plant,2,99.9949876939244,0.9998997589031304,578576.0,Natural Gas
+10275,Florida's Natural Growers,1,100.0,1.0,569075.0,Natural Gas
+50633,Mosaic Co Bartow Facility,1,100.0,1.0,563210.0,Waste Heat (Non-Fuel Thermal Recovery)
+50200,B Braun Medical,1,100.0,1.0,558093.0,Natural Gas
+10795,Camden South Carolina,2,98.539464781503,0.971215928254954,557193.0,Natural Gas
+54228,Erving Paper Mills,2,98.0324672526715,0.9614235820757919,556992.0,Natural Gas
+61927,Georgia-Pacific Taylorsville Plywood,1,100.0,1.0,538310.0,Natural Gas
+50750,Coalinga Cogeneration Facility,1,100.0,1.0,537915.0,Natural Gas
+10188,Cutrale Citrus Juices USA II,1,100.0,1.0,536888.0,Natural Gas
+58138,Otter Creek Ethanol Poet - Ashton,1,100.0,1.0,534844.0,Natural Gas
+59448,Waxdale,2,53.31890827270035,0.5022030304245199,509761.0,Natural Gas
+55053,Bridgeport Gas Processing Plant,1,100.0,1.0,488369.0,Natural Gas
+52082,Cymric 6Z Cogen,1,100.0,1.0,481234.0,Natural Gas
+58100,Kern Oil & Refining Co,1,100.0,1.0,476973.0,Natural Gas
+58523,Stoltze CoGen1,1,100.0,1.0,476590.0,Wood / Wood Waste Solids
+52127,Elk Basin Gasoline Plant,1,100.0,1.0,468790.0,Other Process Gas
+10661,Collins Pine Project,1,100.0,1.0,462405.0,Wood / Wood Waste Solids
+55184,Aera San Ardo Cogen Facility,1,100.0,1.0,449733.0,Natural Gas
+50275,Park 500 Philip Morris USA,1,100.0,1.0,440804.0,Natural Gas
+54250,Newman (PA),2,99.989240571466,0.9997848345823805,427532.0,Natural Gas
+54338,Rio Grande Valley Sugar Growers,3,81.69369470870038,0.698604536296207,426039.0,Agricultural By-Products
+54630,American Gypsum Cogeneration,2,99.52485952059179,0.9905423421068702,421770.0,Natural Gas
+54918,Ergon Refining Vicksburg,1,100.0,1.0,417436.0,Natural Gas
+10004,Mosaic South Pierce Operations,1,100.0,1.0,410797.0,Waste Heat (Non-Fuel Thermal Recovery)
+52096,Berry Placerita Cogen,1,100.0,1.0,405521.0,Natural Gas
+58664,Frito Lay Incorporated,1,100.0,1.0,385932.0,Natural Gas
+50488,PPG Riverside,1,100.0,1.0,372973.0,Purchased Steam
+58484,MAS ASB Cogen Plant,2,99.31364228072714,0.9863670629983037,366427.0,Natural Gas
+59774,BioTown Ag,1,100.0,1.0,365708.0,Other Biomass Gas
+58146,Twin Rivers Paper Co LLC,1,100.0,1.0,360102.0,Purchased Steam
+54850,Cox Waste to Energy,1,100.0,1.0,353960.0,Wood / Wood Waste Solids
+60130,Big Sand Draw Plant,1,100.0,1.0,352818.0,Natural Gas
+10204,Mosaic Co Tampa Facility,1,100.0,1.0,344157.0,Other Fuel
+60276,West Groton CHP,1,100.0,1.0,340703.0,Natural Gas
+57938,ADA Carbon Solutions Red River,1,100.0,1.0,338514.0,Waste Heat (Non-Fuel Thermal Recovery)
+52081,Cymric 31X Cogen,1,100.0,1.0,338294.0,Natural Gas
+54422,Unisea G 2,2,99.26137585645375,0.9853366302541609,325470.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+54410,Western Power & Steam Inc,1,100.0,1.0,305353.0,Natural Gas
+66018,Norton Powerhouse 2,1,100.0,1.0,300806.0,Natural Gas
+10108,Hampton Facility,1,100.0,1.0,294739.0,Natural Gas
+58192,Arkalon Ethanol LLC,1,100.0,1.0,284981.0,Natural Gas
+63492,DCO Burlington,1,100.0,1.0,265414.0,Natural Gas
+56294,Bayway Refinery,1,100.0,1.0,248203.0,Waste Heat (Non-Fuel Thermal Recovery)
+50274,Simplot Leasing Don Plant,1,100.0,1.0,239714.0,Waste Heat (Non-Fuel Thermal Recovery)
+50935,Caterpillar,2,99.78884469132774,0.9957858111394309,228268.0,Natural Gas
+54330,Westhollow Technology Center,1,100.0,1.0,223569.0,Natural Gas
+66472,San Manuel Central Plant Cogens,1,100.0,1.0,220826.0,Natural Gas
+59557,Apple Campus 2 Fuel Cell,1,100.0,1.0,213495.0,Landfill Gas
+10058,"Wabtec U.S Rail, Grove City Engine Plant",1,100.0,1.0,204078.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+10020,Cutrale Citrus Juices USA I,1,100.0,1.0,203714.0,Natural Gas
+63603,Illumina Way SD,1,100.0,1.0,200807.0,Natural Gas
+54305,Westward Seafoods,1,100.0,1.0,188375.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+50170,Berry Cogen,1,100.0,1.0,184204.0,Natural Gas
+66175,Ivanhoe Generation Facility,1,100.0,1.0,181486.0,Waste Heat (Non-Fuel Thermal Recovery)
+52065,Houston Plant,1,100.0,1.0,179968.0,Waste Heat (Non-Fuel Thermal Recovery)
+50153,Texas City Plant Union Carbide,1,100.0,1.0,170938.0,Purchased Steam
+60721,Green Cow Power,1,100.0,1.0,169325.0,Other Biomass Gas
+59782,Waynoka Gas Processing Plant,1,100.0,1.0,169292.0,Natural Gas
+52077,Lost Hills Cogeneration Plant,1,100.0,1.0,169270.0,Natural Gas
+50205,Williams Ignacio Natural Gas Plant,1,100.0,1.0,164193.0,Waste Heat (Non-Fuel Thermal Recovery)
+59783,Croda Atlas Point CHP,1,100.0,1.0,146890.0,Landfill Gas
+54540,Charter Dura-Bar,1,100.0,1.0,140254.0,Natural Gas
+54790,CSL Behring LLC,1,100.0,1.0,136370.0,Natural Gas
+10862,Archer Daniels Midland Lincoln,1,100.0,1.0,134678.0,Natural Gas
+10720,Kyocera International Inc.(San Diego),1,100.0,1.0,130952.0,Natural Gas
+58116,Cellu Tissue,1,100.0,1.0,130689.0,Natural Gas
+58251,C&H Sugar Plant,1,100.0,1.0,123395.0,Purchased Steam
+59967,Pepperidge Farm Bloomfield,1,100.0,1.0,122353.0,Natural Gas
+58173,BMW Manufacturing Co,2,90.21852499831773,0.8235059506080615,118888.0,Landfill Gas
+58585,Sierra Nevada Brewing Co Hybrid,2,97.99801486974924,0.9607618862873337,106794.0,Natural Gas
+10861,Archer Daniels Midland Des Moines,1,100.0,1.0,106194.0,Natural Gas
+66393,Towanda Facility,1,100.0,1.0,99926.0,Natural Gas
+65494,Herrema Dairy,1,100.0,1.0,84270.0,Natural Gas
+58310,Lake Charles Plant,1,100.0,1.0,79173.0,Waste Heat (Non-Fuel Thermal Recovery)
+59260,"Hidden View Dairy, LLC",1,100.0,1.0,73062.0,Natural Gas
+57715,Watkins Manufacturing Co.,1,100.0,1.0,68166.0,Natural Gas
+62901,Phoenix Contact - CCHP Plant,1,100.0,1.0,63079.0,Natural Gas
+62418,Verwey-Hanford Dairy Digester #2,1,100.0,1.0,59141.0,Other Biomass Gas
+52063,Martinez Sulfuric Acid Regeneration Plt,1,100.0,1.0,58935.0,Waste Heat (Non-Fuel Thermal Recovery)
+50490,PPG Plant C Caustic,1,100.0,1.0,57639.0,Natural Gas
+62419,Verwey-Hanford Dairy Digester #3,1,100.0,1.0,57343.0,Other Biomass Gas
+57625,"Bos Dairy, LLC",1,100.0,1.0,55470.0,Natural Gas
+55278,Beaver Creek Gas Plant,1,100.0,1.0,54947.0,Natural Gas
+60102,Lorin Industries,1,100.0,1.0,51670.0,Natural Gas
+58057,Molson Coors Shenandoah Brewery,1,100.0,1.0,49295.0,Other Biomass Gas
+64241,Maryland Bioenergy Center (Jessup),1,100.0,1.0,46610.0,Natural Gas
+58191,US Magnesium,1,100.0,1.0,46039.0,Natural Gas
+58439,Collinwood BioEnergy Facility,1,100.0,1.0,35988.0,Other Biomass Gas
+57597,Cana Gas Processing Plant,1,100.0,1.0,26288.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+59373,Broshco Fabricated Products,1,100.0,1.0,24215.0,Natural Gas
+50203,US Gypsum Oakfield,1,100.0,1.0,22246.0,Natural Gas
+54523,Hoffer Plastics,1,100.0,1.0,18157.0,Natural Gas
+54677,CII Carbon LLC,1,100.0,1.0,18056.0,Waste Heat (Non-Fuel Thermal Recovery)
+54908,Enderlin,1,100.0,1.0,17956.0,Agricultural By-Products
+62736,Harbec Energy,1,100.0,1.0,17126.0,Natural Gas
+59383,"East Kansas Agri-Energy, LLC",1,100.0,1.0,17024.0,Waste Heat (Non-Fuel Thermal Recovery)
+50404,BP Chemicals Green Lake Plant,1,100.0,1.0,15590.0,Waste Heat (Non-Fuel Thermal Recovery)
+58575,Smithfield Packaged Meats Corp (Kinston),1,100.0,1.0,13300.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+60918,Verwey-Hanford Dairy Digester #1,1,100.0,1.0,9867.0,Other Biomass Gas
+54477,Oroville Cogeneration LP,1,100.0,1.0,7299.0,Natural Gas
+62741,Mount Joy Wire,1,100.0,1.0,6761.0,Natural Gas
+61414,NY Times Daily Production Facility,1,100.0,1.0,4612.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+56035,Smithfield Packaged Meats Corp (Wilson),1,100.0,1.0,2751.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+50955,Rousselot Inc,2,99.79536152796726,0.9959156059401923,1466.0,Natural Gas
+58056,"Irwindale Brew Yard, LLC",1,100.0,1.0,1436.0,Other Biomass Gas
+54823,Smithfield Farmland Corp Bladen,1,100.0,1.0,1154.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+54414,John Deere Dubuque Works,1,100.0,1.0,986.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+61694,Lockheed Martin Solar,1,100.0,1.0,882.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+55133,Thomson Reuters Campus Bldg A-D,1,100.0,1.0,880.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+54364,Works 4,1,100.0,1.0,796.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+58051,Vitro Architectural Glass (PA),1,100.0,1.0,713.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+54887,DSM Pharmaceuticals,1,100.0,1.0,509.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+54363,"Shelby, NC",1,100.0,1.0,508.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+50230,Robbins Lumber,1,100.0,1.0,403.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+56138,Anderson Erickson,1,100.0,1.0,245.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+58222,E.B. Eddy Paper Inc,2,84.375,0.736328125,160.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+64382,IXYS - Beverly,2,81.29032258064515,0.6958168574401664,155.0,Natural Gas
+58043,Lilly Technical Center,1,100.0,1.0,110.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+54835,Evonik Industries AG,1,100.0,1.0,84.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+55002,Murphy-Brown LLC,1,100.0,1.0,71.0,"Distillate Fuel Oil (No. 1, 2 & 4)"
+58047,PPG Monroeville Chemicals Center,1,100.0,1.0,6.0,"Distillate Fuel Oil (No. 1, 2 & 4)"

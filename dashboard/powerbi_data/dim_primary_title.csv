@@ -1,0 +1,36 @@
+primary_title_id,naics_code,primary_title,industry_sector_group
+1,111,Crop Production,111 - Crop Production
+2,112,Animal Production and Aquaculture,112 - Animal Production and Aquaculture
+3,115,Support Activities for Agriculture and Forestry,115 - Support Activities for Agriculture and Forestry
+4,211,Oil and Gas Extraction,211 - Oil and Gas Extraction
+5,2122,Metal Ore Mining,212 - Mining (except Oil and Gas)
+6,2123,Nonmetallic Mineral Mining and Quarrying,212 - Mining (except Oil and Gas)
+7,2212,Natural Gas Distribution,221 - Utilities
+8,311,Food Manufacturing,311 - Food Manufacturing
+9,312,Beverage and Tobacco Product Manufacturing,312 - Beverage and Tobacco Product Manufacturing
+10,313,Textile Mills,313 - Textile Mills
+11,314,Textile Product Mills,314 - Textile Product Mills
+12,321,Wood Product Manufacturing,321 - Wood Product Manufacturing
+13,322,Paper Manufacturing,322 - Paper Manufacturing
+14,322122,Newsprint Mills (Legacy NAICS 322122),322 - Paper Manufacturing
+15,32213,Paperboard Mills,322 - Paper Manufacturing
+16,323,Printing and Related Support Activities,323 - Printing and Related Support Activities
+17,324,Petroleum and Coal Products Manufacturing,324 - Petroleum and Coal Products Manufacturing
+18,32411,Petroleum Refineries,324 - Petroleum and Coal Products Manufacturing
+19,325,Chemical Manufacturing,325 - Chemical Manufacturing
+20,32511,Petrochemical Manufacturing,325 - Chemical Manufacturing
+21,32512,Industrial Gas Manufacturing,325 - Chemical Manufacturing
+22,325188,All Other Basic Inorganic Chemical Manufacturing (Legacy NAICS 325188),325 - Chemical Manufacturing
+23,325193,Ethyl Alcohol Manufacturing,325 - Chemical Manufacturing
+24,325211,Plastics Material and Resin Manufacturing,325 - Chemical Manufacturing
+25,325311,Nitrogenous Fertilizer Manufacturing,325 - Chemical Manufacturing
+26,326,Plastics and Rubber Products Manufacturing,326 - Plastics and Rubber Products Manufacturing
+27,327,Nonmetallic Mineral Product Manufacturing,327 - Nonmetallic Mineral Product Manufacturing
+28,32731,Cement Manufacturing,327 - Nonmetallic Mineral Product Manufacturing
+29,331,Primary Metal Manufacturing,331 - Primary Metal Manufacturing
+30,3311,Iron and Steel Mills and Ferroalloy Manufacturing,331 - Primary Metal Manufacturing
+31,332,Fabricated Metal Product Manufacturing,332 - Fabricated Metal Product Manufacturing
+32,333,Machinery Manufacturing,333 - Machinery Manufacturing
+33,334,Computer and Electronic Product Manufacturing,334 - Computer and Electronic Product Manufacturing
+34,336,Transportation Equipment Manufacturing,336 - Transportation Equipment Manufacturing
+35,339,Miscellaneous Manufacturing,339 - Miscellaneous Manufacturing

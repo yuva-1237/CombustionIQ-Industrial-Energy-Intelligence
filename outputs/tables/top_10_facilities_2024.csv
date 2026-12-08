@@ -1,0 +1,11 @@
+facility_id,distinct_fuels,distinct_applications,total_mmbtu,total_gwh_t,thermal_process_mmbtu,facility_name,state_code,city_display,primary_title,sector_name,reporting_year_scope,share_pct,rank
+55419,2,2,59764319.0,17515.188733649,21574952.0,Plaquemine Cogeneration Plant,LA,Plaquemine,Chemical Manufacturing,Industrial NAICS Cogen,2024,2.1797510670531905,1
+50625,2,2,47006185.0,13776.149644135001,14740596.0,ExxonMobil Beaumont Refinery,TX,Beaumont,Petroleum Refineries,Industrial NAICS Cogen,2024,1.714430677472451,2
+55470,2,2,46130504.0,13519.512937784,26855996.0,Green Power 2,TX,Texas City,Petroleum Refineries,Industrial NAICS Cogen,2024,1.6824924470017215,3
+50481,5,1,41866716.0,12269.920324835999,35643662.0,Tennessee Eastman Operations,TN,Kingsport,Chemical Manufacturing,Industrial NAICS Cogen,2024,1.526981657316515,4
+10554,2,2,38629253.0,11321.113805963,16521167.0,Formosa Utility Venture Ltd,TX,Point Comfort,Plastics Material and Resin Manufacturing,Industrial NAICS Cogen,2024,1.4089034536847589,5
+1391,2,2,38288617.0,11221.283272807,26413418.0,Louisiana 1,LA,Baton Rouge,Petroleum Refineries,Industrial NAICS Cogen,2024,1.3964796246024476,6
+55089,2,2,37574959.0,11012.130809089,4533696.0,Taft Cogeneration Facility,LA,Hahnville,Chemical Manufacturing,Industrial NAICS Cogen,2024,1.370450769709764,7
+10298,2,1,35015477.0,10262.020859867,26023344.0,Bayou Cogen Plant,TX,Pasadena,Chemical Manufacturing,Industrial NAICS Cogen,2024,1.2771001934135056,8
+50973,2,3,34384346.0,10077.054666566,27269563.0,Motiva Enterprises Port Arthur Refinery,TX,Port Arthur,Petroleum Refineries,Industrial NAICS Cogen,2024,1.254081300306059,9
+10692,1,1,32946075.0,9655.539146325,20352020.0,ExxonMobil Baytown Turbine,TX,Baytown,Industrial Gas Manufacturing,Industrial NAICS Cogen,2024,1.201624034843674,10

@@ -1,0 +1,482 @@
+facility_id,facility_name,operator_name,sector_name,is_chp_facility
+1391,Louisiana 1,Entergy Louisiana LLC,Industrial NAICS Cogen,True
+10003,Colorado Energy Nations Company,Molson Coors USA LLC,Industrial NAICS Cogen,True
+10004,Mosaic South Pierce Operations,Mosaic Fertilizer LLC,Industrial NAICS Cogen,True
+10017,WestRock-West Point Mill,WestRock-West Point Mill,Industrial NAICS Cogen,True
+10020,Cutrale Citrus Juices USA I,Cutrale Citrus Juices USA Inc,Industrial NAICS Non-Cogen,False
+10025,"RED-Rochester, LLC","RED-Rochester, LLC",Industrial NAICS Cogen,True
+10058,"Wabtec U.S Rail, Grove City Engine Plant",General Electric Co,Industrial NAICS Non-Cogen,False
+10061,"Mars Wrigley Confectionery US, LLC","Mars Wrigley Confectionery US, LLC",Industrial NAICS Cogen,True
+10072,Engineered Carbons Borger Cogen,Orion Engineered Carbons,Industrial NAICS Non-Cogen,False
+10093,Tesoro Hawaii,PAR Petroleum,Industrial NAICS Cogen,True
+10108,Hampton Facility,Foss Manufacturing Company LLC,Industrial NAICS Cogen,True
+10120,Pinova Inc.,Pinova Inc.,Industrial NAICS Cogen,True
+10123,Hoffmann LaRoche,"PB Nutclif Master, LLC",Industrial NAICS Cogen,True
+10144,Sierra Pacific Lincoln Facility,Sierra Pacific Industries,Industrial NAICS Cogen,True
+10149,Decorative Panels Intl,"Decorative Panels International, Inc.",Industrial NAICS Cogen,True
+10154,Power Island,INEOS USA LLC,Industrial NAICS Cogen,True
+10167,Seadrift Coke LP,Seadrift Coke L P,Industrial NAICS Cogen,True
+10188,Cutrale Citrus Juices USA II,Cutrale Citrus Juices USA Inc,Industrial NAICS Non-Cogen,False
+10195,CF Industries Yazoo City Complex,CF Industries Nitrogen LLC,Industrial NAICS Cogen,True
+10202,Fernandina Beach Mill,"WestRock, Fernandina Beach",Industrial NAICS Cogen,True
+10204,Mosaic Co Tampa Facility,Mosaic Company,Industrial NAICS Cogen,True
+10208,Escanaba Mill,Billerud Escanaba LLC,Industrial NAICS Cogen,True
+10213,El Segundo Cogen,Chevron USA Inc-El Segundo,Industrial NAICS Cogen,True
+10216,Alabama River Pulp,Alabama River Cellulose LLC,Industrial NAICS Cogen,True
+10224,Merck Rahway Power Plant,Merck & Co Inc,Industrial NAICS Cogen,True
+10233,Leaf River Cellulose LLC,Leaf River Cellulose LLC,Industrial NAICS Cogen,True
+10234,Biron Mill,"ND Paper, Inc.",Industrial NAICS Cogen,True
+10243,Ticona Polymers Inc,Ticona Polymers Inc,Industrial NAICS Cogen,True
+10244,Pixelle Specialty Solutions LLC - Chilli,"Pixelle Specialty Solution, LLC",Industrial NAICS Cogen,True
+10245,ArcelorMittal Burns Harbor,Cleveland-Cliffs Burns Harbor LLC,Industrial NAICS Cogen,True
+10252,Domtar Kingsport Mill,Domtar Paper Co LLC Kingsport Mill,Industrial NAICS Cogen,True
+10261,Enterprise Products Operating,Enterprise Products Optg LP,Industrial NAICS Cogen,True
+10275,Florida's Natural Growers,Citrus World Inc,Industrial NAICS Cogen,True
+10298,Bayou Cogen Plant,Air Liquide Large Industries U S LP,Industrial NAICS Cogen,True
+10301,Louisiana Sugar Refining,Louisiana Sugar Refining LLC,Industrial NAICS Cogen,True
+10319,Geismar,BASF Corporation,Industrial NAICS Cogen,True
+10360,Consumer Operations LLC,Georgia-Pacific Consumer Oper. Green Bay LLC,Industrial NAICS Cogen,True
+10361,Savannah River Mill,Georgia-Pacific Consr Prods LP-Savannah,Industrial NAICS Cogen,True
+10362,Georgia-Pacific Muskogee,Georgia-Pacific Muskogee LLC,Industrial NAICS Cogen,True
+10397,Indiana Harbor West,Cleveland Cliffs,Industrial NAICS Cogen,True
+10398,Cleveland Works,Cleveland Cliffs,Industrial NAICS Cogen,True
+10416,Pensacola Florida Plant,Ascend Performance Materials LLC,Industrial NAICS Cogen,True
+10417,Indian Orchard Plant 1,Solutia Inc-Indian,Industrial NAICS Cogen,True
+10418,Ascend Performance Materials Texas Inc.,Ascend Performance Materials,Industrial NAICS Cogen,True
+10425,International Paper - Orange,International Paper - Orange,Industrial NAICS Cogen,True
+10426,Inland Paperboard Packaging Rome,Inland Paperboard - Rome Mill,Industrial NAICS Cogen,True
+10427,New-Indy Ontario Mill,New-Indy Ontario LLC,Industrial NAICS Non-Cogen,False
+10430,Anheuser-Busch St Louis,Anheuser-Busch Inc,Industrial NAICS Cogen,True
+10431,Anheuser-Busch Jacksonville,Anheuser-Busch Inc,Industrial NAICS Cogen,True
+10434,Mosaic New Wales Operations,Mosaic Fertilizer LLC,Industrial NAICS Cogen,True
+10436,ExxonMobil Baytown Refinery,Exxon Mobil Refining and Supply Co.,Industrial NAICS Cogen,True
+10486,Boise Cascade International Falls,Boise White Paper LLC,Industrial NAICS Cogen,True
+10488,DeRidder Mill,Packaging Corporation of America,Industrial NAICS Cogen,True
+10491,Mead Rumford Cogen,"ND Paper, Inc.",Industrial NAICS Cogen,True
+10504,Amalgamated Sugar Twin Falls,The Amalgamated Sugar Co,Industrial NAICS Cogen,True
+10511,Finch Paper,Finch Paper LLC,Industrial NAICS Cogen,True
+10521,Lederle Laboratories,Veolia NA - Municipal & Commercial Business,Industrial NAICS Cogen,True
+10554,Formosa Utility Venture Ltd,Formosa Plastics Corp,Industrial NAICS Cogen,True
+10560,Jesup Plant,Rayonier Advanced Materials,Industrial NAICS Cogen,True
+10562,Fernandina Plant,Rayonier Advanced Materials,Industrial NAICS Cogen,True
+10568,Port Arthur Texas Refinery,Total Petrochemicals USA Inc,Industrial NAICS Cogen,True
+10601,Tesoro Wilmington Calciner,Tesoro Refining & Marketing Company LLC,Industrial NAICS Cogen,True
+10605,Brunswick Cellulose,Brunswick Cellulose LLC,Industrial NAICS Cogen,True
+10606,Georgia-Pacific Crossett LLC,Georgia-Pacific Crossett LLC,Industrial NAICS Cogen,True
+10610,Georgia-Pacific Monticello Paper,Georgia-Pacific Monticello LLC,Industrial NAICS Cogen,True
+10611,Georgia-Pacific Palatka Operations,Georgia-Pacific Consr Ops LLC-Palatka,Industrial NAICS Cogen,True
+10613,"Woodland Pulp, LLC",Woodland Pulp LLC,Industrial NAICS Cogen,True
+10627,Pine Bluff Mill,Evergreen Packaging Inc,Industrial NAICS Cogen,True
+10661,Collins Pine Project,Collins Pine Co,Industrial NAICS Cogen,True
+10684,Argus Cogen Plant,Searles Valley Minerals Operations Inc.,Industrial NAICS Cogen,True
+10690,ExxonMobil Baton Rouge Turbine Generator,Exxon Mobil Corp,Industrial NAICS Cogen,True
+10692,ExxonMobil Baytown Turbine,Exxon Mobil Refining and Supply Co.,Industrial NAICS Cogen,True
+10697,St Francisville Mill,"Hood Container of Louisiana, LLC",Industrial NAICS Cogen,True
+10699,Georgia-Pacific Consr Prods LP-Naheola,Georgia-Pacific Consr Prods LP-Naheola,Industrial NAICS Cogen,True
+10700,Red Shield Envir Old Town Facility,"ND Paper, Inc.",Industrial NAICS Cogen,True
+10720,Kyocera International Inc.(San Diego),"Kyocera International, Inc",Industrial NAICS Cogen,True
+10789,Sabine River Operations,The Dow Chemical Company,Industrial NAICS Cogen,True
+10790,Victoria Texas Plant,Invista,Industrial NAICS Cogen,True
+10795,Camden South Carolina,Invista,Industrial NAICS Cogen,True
+10855,Cargill Corn Milling Division,Cargill Inc North America Sweetners,Industrial NAICS Cogen,True
+10860,Archer Daniels Midland Clinton,Archer Daniels Midland Co,Industrial NAICS Cogen,True
+10861,Archer Daniels Midland Des Moines,Archer Daniels Midland Co,Industrial NAICS Cogen,True
+10862,Archer Daniels Midland Lincoln,Archer Daniels Midland Co,Industrial NAICS Cogen,True
+10863,Archer Daniels Midland Mankato,Archer Daniels Midland Co,Industrial NAICS Cogen,True
+10864,Archer Daniels Midland Cedar Rapids,Archer Daniels Midland Co,Industrial NAICS Cogen,True
+10865,Archer Daniels Midland Decatur,Archer Daniels Midland Co,Industrial NAICS Cogen,True
+10866,Archer Daniels Midland Peoria,BioUrja Renewables LLC,Industrial NAICS Cogen,True
+10867,Primient Decatur Plant Cogen,"Primary Products Ingredients Americas, LLC",Industrial NAICS Cogen,True
+50026,Corpus Refinery,Flint Hills Resources Corpus Christi LLC,Industrial NAICS Cogen,True
+50028,Plant 31 Paper Mill,Graphic Packaging International,Industrial NAICS Cogen,True
+50041,Norton Powerhouse,Saint - Gobain Abrasives Inc,Industrial NAICS Cogen,True
+50043,Houston Chemical Complex Battleground,Oxy Vinyls LP,Industrial NAICS Cogen,True
+50049,Humboldt Sawmill Company,Mendocino Forest Products,Industrial NAICS Cogen,True
+50067,Borger Plant,Sid Richardson Carbon Ltd,Industrial NAICS Cogen,True
+50101,WestRock (TX),WestRock (TX),Industrial NAICS Cogen,True
+50110,Sierra Pacific Burney Facility,Sierra Pacific Industries,Industrial NAICS Cogen,True
+50112,Sierra Pacific Quincy Facility,Sierra Pacific Industries,Industrial NAICS Non-Cogen,False
+50115,US Borax,U S Borax Inc,Industrial NAICS Cogen,True
+50119,Phillips 66 Rodeo Refinery,Phillips 66 Company,Industrial NAICS Cogen,True
+50121,Valero Refinery Corpus Christi West,Valero Refining Co,Industrial NAICS Non-Cogen,False
+50141,Snider Industries,Snider Industries Inc,Industrial NAICS Cogen,True
+50146,Imperial Savannah LP,"US Sugar Savannah Refinery, LLC",Industrial NAICS Cogen,True
+50150,Union Carbide Seadrift Cogen,Union Carbide Corp-Seadrift,Industrial NAICS Cogen,True
+50152,Dow St Charles Operations,Dow Chemical Co - St Charles,Industrial NAICS Cogen,True
+50153,Texas City Plant Union Carbide,Union Carbide Corp-Texas City,Industrial NAICS Cogen,True
+50169,Wichita Plant,Occidental Chemical Corporation,Industrial NAICS Cogen,True
+50170,Berry Cogen,Berry Petroleum Co,Industrial NAICS Cogen,True
+50184,Columbus MS,International Paper Columbus Mill,Industrial NAICS Cogen,True
+50185,Cosmo Specialty Fibers Plant,Cosmo Specialty Fibers,Industrial NAICS Cogen,True
+50187,Nippon Dynawave Packaging Longview WA,Nippon Dynawave Packaging Co.,Industrial NAICS Cogen,True
+50188,International Paper Co. - New Bern Mill,International Paper Co. - New Bern Mill,Industrial NAICS Cogen,True
+50189,Domtar Paper Co LLC Plymouth NC,Domtar Paper Company LLC,Industrial NAICS Cogen,True
+50191,IP Springfield Oregon,International Paper Corporation - Springfield,Industrial NAICS Cogen,True
+50192,International Paper Valliant OK,International Paper - Valliant,Industrial NAICS Cogen,True
+50200,B Braun Medical,B Braun Medical Inc,Industrial NAICS Cogen,True
+50203,US Gypsum Oakfield,U S Gypsum Co,Industrial NAICS Cogen,True
+50205,Williams Ignacio Natural Gas Plant,Harvest Midstream Co,Industrial NAICS Non-Cogen,False
+50216,Watson Cogeneration,ARCO Products Co-Watson,Industrial NAICS Cogen,True
+50229,Texas Petrochemicals,"TPC Group, LLC",Industrial NAICS Cogen,True
+50230,Robbins Lumber,Robbins Lumber Inc,Industrial NAICS Cogen,True
+50244,Canton North Carolina,Blue Ridge Paper Products Inc,Industrial NAICS Cogen,True
+50250,International Paper Pensacola,International Paper Co-Pensacola,Industrial NAICS Cogen,True
+50251,Billerud Quinnesec Mill,Billerud Quinnesec Mill,Industrial NAICS Cogen,True
+50254,KapStone Kraft Paper Corp,"Westrock Kraft Paper, LLC",Industrial NAICS Cogen,True
+50274,Simplot Leasing Don Plant,Simplot Leasing Corp,Industrial NAICS Cogen,True
+50275,Park 500 Philip Morris USA,Philip Morris USA - Park 500,Industrial NAICS Cogen,True
+50296,Packaging Corp of America,Packaging Corp of America,Industrial NAICS Cogen,True
+50304,Shell Deer Park,Deer Park Refinery Limited Partnership (DPRLP),Industrial NAICS Cogen,True
+50305,Alpena Cement Plant,Lafarge Corp,Industrial NAICS Cogen,True
+50316,Bunge North America East LLC,Bunge North America East LLC,Industrial NAICS Cogen,True
+50388,Phillips 66 Carbon Plant,Phillips 66 Company,Industrial NAICS Cogen,True
+50389,Port Allen (LA),Placid Refining Co LLC,Industrial NAICS Cogen,True
+50395,Georgia-Pacific Corp - Nekoosa Mill,Domtar Industries Inc,Industrial NAICS Cogen,True
+50396,Dillard Complex,Roseburg Forest Products Co,Industrial NAICS Cogen,True
+50397,Pixelle Specialty Solutions LLC - Spring,Pixelle Specialty Solutions LLC - (PA),Industrial NAICS Cogen,True
+50398,International Paper Savanna Mill,International Paper Co,Industrial NAICS Cogen,True
+50404,BP Chemicals Green Lake Plant,INEOS Nitriles Greenlake,Industrial NAICS Non-Cogen,False
+50406,Somerset Plant,Sappi Fine Paper North America-Somerset,Industrial NAICS Cogen,True
+50410,Chester Operations,Kimberly-Clark Corp,Industrial NAICS Cogen,True
+50456,Procter & Gamble Cincinnati Plant,Procter & Gamble Co,Industrial NAICS Cogen,True
+50463,Procter & Gamble Mehoopany Mill,Procter & Gamble Ppr Prdts Co,Industrial NAICS Cogen,True
+50464,Oxnard,Procter&Gamble Paper Products Co-Oxnard,Industrial NAICS Cogen,True
+50465,Flint River Operations,International Paper - Flint River Mill,Industrial NAICS Cogen,True
+50466,Buckeye Florida LP,Buckeye Florida Ltd Partners,Industrial NAICS Cogen,True
+50474,Swift Creek Chemical Complex,White Springs Agrici Chem Inc,Industrial NAICS Cogen,True
+50475,Corpus Christi,Equistar Chemicals LP,Industrial NAICS Cogen,True
+50476,Packaging of America Tomahawk Mill,PCA-Tomahawk Mill,Industrial NAICS Cogen,True
+50479,Georgia-Pacific Big Island,GP Big Island LLC,Industrial NAICS Cogen,True
+50481,Tennessee Eastman Operations,Eastman Chemical Co-TN Ops,Industrial NAICS Cogen,True
+50482,Clewiston Sugar House,United States Sugar Corp,Industrial NAICS Cogen,True
+50488,PPG Riverside,Westlake 2 US LLC,Industrial NAICS Non-Cogen,False
+50489,PPG Powerhouse C,Westlake 2 US LLC,Industrial NAICS Cogen,True
+50490,PPG Plant C Caustic,Westlake 2 US LLC,Industrial NAICS Cogen,True
+50491,Axiall Natrium Plant,Westlake Chemical Natrium Plant,Industrial NAICS Cogen,True
+50509,PCS Phosphate,PCS Phosphate,Industrial NAICS Cogen,True
+50530,Equilon Los Angeles Refining,Tesoro Refining and Marketing Company,Industrial NAICS Cogen,True
+50544,Port Townsend Paper,Port Townsend Paper Co,Industrial NAICS Cogen,True
+50614,Mosinee Mill,"Ahlstrom-Munksjo NA Specialty Solutions, LLC",Industrial NAICS Cogen,True
+50622,Berry Cogen Tanne Hills 18,Berry Petroleum Co,Industrial NAICS Cogen,True
+50624,"Torrance Refining Company, LLC","Torrance Refining Company, LLC",Industrial NAICS Cogen,True
+50625,ExxonMobil Beaumont Refinery,ExxonMobil Oil Corp,Industrial NAICS Cogen,True
+50626,Chalmette Refining LLC,Chalmette Refining LLC,Industrial NAICS Non-Cogen,False
+50627,ExxonMobil Oil Joliet Refinery,ExxonMobil Oil Corp,Industrial NAICS Cogen,True
+50628,Paulsboro Refinery,Paulsboro Refining Company - LLC,Industrial NAICS Cogen,True
+50633,Mosaic Co Bartow Facility,Mosaic Company,Industrial NAICS Cogen,True
+50637,Clearwater Paper IPP Lewiston,Clearwater Paper Corporation,Industrial NAICS Cogen,True
+50638,Clearwater Paper APP CB,Clearwater Paper Corporation,Industrial NAICS Cogen,True
+50639,Sappi Cloquet Mill,Sappi Cloquet LLC,Industrial NAICS Cogen,True
+50729,Clairton Works,United States Steel- Clairton,Industrial NAICS Cogen,True
+50732,Mon Valley Works,United States Steel-Mon Valley,Industrial NAICS Cogen,True
+50733,Gary Works,United States Steel-Gary,Industrial NAICS Cogen,True
+50750,Coalinga Cogeneration Facility,Aera Energy LLC-Coalinga,Industrial NAICS Cogen,True
+50751,Southeast Kern River Cogen,Chevron USA Inc,Industrial NAICS Cogen,True
+50752,South Belridge Cogeneration Facility,AERA Energy LLC,Industrial NAICS Cogen,True
+50803,Seminole Mill,WestRock Seminole,Industrial NAICS Cogen,True
+50804,Port Wentworth Mill,International Paper Port Wentworth Mill,Industrial NAICS Cogen,True
+50806,Florence Mill,WestRock-Florence,Industrial NAICS Cogen,True
+50810,Westrock Hodge (LA),Westrock (LA),Industrial NAICS Cogen,True
+50813,Hopewell Mill,RockTenn-Hopewell,Industrial NAICS Cogen,True
+50846,"Atlantic Alumina, Gramercy Operations",Atalco Gramercy LLC,Industrial NAICS Cogen,True
+50900,Covington Facility,WestRock Corp,Industrial NAICS Cogen,True
+50903,Sagamore Plant Cogeneration,Tate & Lyle Ingredients Americas Inc,Industrial NAICS Cogen,True
+50933,Rhinelander Mill,Ahlstrom-Munksjo,Industrial NAICS Cogen,True
+50935,Caterpillar,Caterpillar Inc,Industrial NAICS Non-Cogen,False
+50955,Rousselot Inc,Rousselot Inc,Industrial NAICS Cogen,True
+50956,Bowater Newsprint Calhoun Operation,Resolute Forest Products,Industrial NAICS Cogen,True
+50965,Toledo Ref Power Recovery Train,Toledo Refining Company,Industrial NAICS Cogen,True
+50971,Tropicana Products Bradenton,Tropicana Products Inc,Industrial NAICS Cogen,True
+50973,Motiva Enterprises Port Arthur Refinery,Motiva Enterprises LLC,Industrial NAICS Cogen,True
+51008,Enterprise Sugar Factory,"M.A. Patout & Son Limited, LLC",Industrial NAICS Cogen,True
+52006,LaO Energy Systems,Dow Chemical Co,Industrial NAICS Cogen,True
+52063,Martinez Sulfuric Acid Regeneration Plt,Eco Services Corp.,Industrial NAICS Cogen,True
+52064,Dominguez Plant,Eco Services Corp.,Industrial NAICS Cogen,True
+52065,Houston Plant,Eco Services Corp.,Industrial NAICS Cogen,True
+52072,Radford Army Ammunition Plant,U.S. Army - Radford,Industrial NAICS Cogen,True
+52076,McKittrick Cogen,Chevron USA Inc,Industrial NAICS Cogen,True
+52077,Lost Hills Cogeneration Plant,AERA Energy LLC,Industrial NAICS Cogen,True
+52081,Cymric 31X Cogen,Chevron USA Inc,Industrial NAICS Cogen,True
+52082,Cymric 6Z Cogen,Chevron USA Inc,Industrial NAICS Cogen,True
+52085,Taft 26C Cogen,Chevron USA Inc,Industrial NAICS Cogen,True
+52086,Coalinga 25D Cogen,Chevron USA Inc,Industrial NAICS Cogen,True
+52089,Celanese Acetate LLC,Celanese Acetate LLC,Industrial NAICS Cogen,True
+52096,Berry Placerita Cogen,Shadow Wolf Energy,Industrial NAICS Cogen,True
+52104,Cymric 36W Cogen,Chevron USA Inc,Industrial NAICS Cogen,True
+52107,Kern River Eastridge Cogen,Chevron USA Inc,Industrial NAICS Cogen,True
+52109,Richmond Cogen,Chevron Products Company-Richmond,Industrial NAICS Cogen,True
+52120,Freeport Energy,Olin Blue Cube Operations,Industrial NAICS Cogen,True
+52122,Wasson CO2 Removal Plant,Occidental Permian Ltd,Industrial NAICS Cogen,True
+52127,Elk Basin Gasoline Plant,Contango Oil and Gas,Industrial NAICS Cogen,True
+52130,Whiting Refinery,BP PLC,Industrial NAICS Cogen,True
+52132,Power Station 4,South Houston Green Power LLC,Industrial NAICS Cogen,True
+52133,Tesoro Mandan Cogeneration Plant,Tesoro Refining and Marketing Co LLC,Industrial NAICS Cogen,True
+52140,International Paper Prattville Mill,International Paper Co,Industrial NAICS Cogen,True
+52147,CP Kelco San Diego Plant,CP Kelco US Inc.,Industrial NAICS Cogen,True
+52148,Elkton,Merck & Co Inc,Industrial NAICS Cogen,True
+52149,West Point (PA),Merck & Co Inc-West Point,Industrial NAICS Cogen,True
+52151,Sylvamo Corporation Eastover Facility,Sylvamo Corporation - Eastover,Industrial NAICS Cogen,True
+52152,International Paper Franklin Mill,International Paper,Industrial NAICS Cogen,True
+52175,CITGO Refinery Powerhouse,CITGO Petroleum Corp,Industrial NAICS Cogen,True
+52184,Tesoro Kenai Cogeneration Plant,Tesoro Alaska Company LLC,Industrial NAICS Cogen,True
+52193,Delaware City Plant,Delaware City Refining Company LLC,Industrial NAICS Cogen,True
+54004,"WestRock Southeast, LLC.","WestRock Southeast, LLC",Industrial NAICS Cogen,True
+54087,International Paper Georgetown Mill,International Paper Co-GT Mill,Industrial NAICS Cogen,True
+54091,Mansfield Mill,IPC-Mansfield Mill,Industrial NAICS Cogen,True
+54096,International Paper Riverdale Mill,International Paper Co-Riverdl,Industrial NAICS Cogen,True
+54097,International Paper Texarkana Mill,Graphic Packaging International - Texarkana,Industrial NAICS Cogen,True
+54098,Kaukauna Paper Mill,Thilmany LLC,Industrial NAICS Cogen,True
+54099,Ticonderoga Mill,Sylvamo North America LLC,Industrial NAICS Cogen,True
+54100,International Paper Vicksburg Mill,International Paper Co-Vicksbg,Industrial NAICS Cogen,True
+54101,Georgia-Pacific Cedar Springs,Georgia-Pacific Cedar Springs LLC,Industrial NAICS Cogen,True
+54104,Ashdown,Domtar Industries Inc,Industrial NAICS Cogen,True
+54207,Clevelandcliffs Warren,Clevelandcliffs Warren,Industrial NAICS Cogen,True
+54210,American Crystal Sugar Hillsboro,American Crystal Sugar Co,Industrial NAICS Cogen,True
+54211,American Crystal Sugar Moorhead,American Crystal Sugar Co,Industrial NAICS Cogen,True
+54212,American Crystal Sugar Crookston,American Crystal Sugar Co,Industrial NAICS Cogen,True
+54213,American Crystal Sugar Drayton,American Crystal Sugar Co,Industrial NAICS Cogen,True
+54214,American Crystal Sugar East Grand Forks,American Crystal Sugar Co,Industrial NAICS Cogen,True
+54216,U S Alliance Coosa Pines,Bowater Newport Coosa Pines Op,Industrial NAICS Cogen,True
+54225,Gillette SBMC,The Gillette Company,Industrial NAICS Cogen,True
+54228,Erving Paper Mills,Erving Paper Mills Inc,Industrial NAICS Cogen,True
+54236,Pfizer Groton Plant,Pfizer Inc,Industrial NAICS Cogen,True
+54250,Newman (PA),Newman & Co Inc,Industrial NAICS Cogen,True
+54268,HF Sinclair Puget Sound Refining,HF Sinclair Corporation,Industrial NAICS Cogen,True
+54281,Interstate Paper LLC Riceboro,Interstate Paper LLC,Industrial NAICS Cogen,True
+54305,Westward Seafoods,Westward Seafoods Inc,Industrial NAICS Cogen,True
+54316,Archer Daniels Midland Southport,Archer Daniels Midland Co,Industrial NAICS Cogen,True
+54318,General Chemical,Tata Chemicals Partners,Industrial NAICS Cogen,True
+54321,Goodyear Beaumont Chemical Plant,Goodyear Tire & Rubber Co,Industrial NAICS Cogen,True
+54330,Westhollow Technology Center,Shell Chemical LP,Industrial NAICS Cogen,True
+54335,Morton Salt Rittman,Morton Salt Inc,Industrial NAICS Cogen,True
+54338,Rio Grande Valley Sugar Growers,"Rio Grande Valley Sugar Growers, Inc.",Industrial NAICS Cogen,True
+54358,Clearwater Paper Corporation - Augusta,Clearwater Paper Corporation - Augusta,Industrial NAICS Cogen,True
+54363,"Shelby, NC","Electric Glass Fiber America, LLC.",Industrial NAICS Non-Cogen,False
+54364,Works 4,Vitro Architectural Glass,Industrial NAICS Non-Cogen,False
+54374,Sinclair Oil Refinery,HF Sinclair Parco Refining LLC,Industrial NAICS Cogen,True
+54410,Western Power & Steam Inc,Western Power and Steam II LLC,Industrial NAICS Cogen,True
+54414,John Deere Dubuque Works,John Deere Dubuque Works,Industrial NAICS Non-Cogen,False
+54422,Unisea G 2,Unisea Inc,Industrial NAICS Non-Cogen,False
+54427,Gaylord Container Bogalusa,Temple-Inland Corp,Industrial NAICS Cogen,True
+54429,Alabama Pine Pulp,Alabama River Cellulose LLC,Industrial NAICS Cogen,True
+54447,Welport Lease Project,"Sentinel Peak Resources California, LLC",Industrial NAICS Cogen,True
+54449,Dome Project,"Sentinel Peak Resources California, LLC",Industrial NAICS Cogen,True
+54451,Los Angeles Refinery Wilmington,Phillips 66 - Los Angeles,Industrial NAICS Cogen,True
+54464,Riverwood International Macon Mill,Riverwood Intl USA Inc,Industrial NAICS Cogen,True
+54472,Simplot Phosphates,Simplot Phosphates LLC,Industrial NAICS Cogen,True
+54477,Oroville Cogeneration LP,Apex Power Generation Corp.,Industrial NAICS Cogen,True
+54513,WestRock (IL),WestRock (IL),Industrial NAICS Non-Cogen,False
+54517,Sierra Pacific Sonora,Sierra Pacific Industries,Industrial NAICS Non-Cogen,False
+54518,Formosa Plastics,Formosa Plastics Corp,Industrial NAICS Cogen,True
+54523,Hoffer Plastics,Hoffer Plastics,Industrial NAICS Non-Cogen,False
+54533,Southern Minnesota Beet Sugar,Southern Minnesota Beet Sugar,Industrial NAICS Cogen,True
+54540,Charter Dura-Bar,Wells Manufacturing Co,Industrial NAICS Non-Cogen,False
+54550,W&T Onshore Treating Facility (OTF),W&T Offshore Inc,Industrial NAICS Cogen,True
+54556,Ingredion Incorporated,Ingredion Inc - Illinois,Industrial NAICS Cogen,True
+54562,Longview Fibre,Longview Fibre Co,Industrial NAICS Cogen,True
+54605,Pratt & Whitney,United Technologies,Industrial NAICS Cogen,True
+54618,Ingredion Winston Salem,Ingredion Inc - Winston Salem,Industrial NAICS Cogen,True
+54628,Phelps Dodge Refining,Phelps Dodge Refining Corp,Industrial NAICS Cogen,True
+54630,American Gypsum Cogeneration,Eagle Materials Co LLC,Industrial NAICS Cogen,True
+54637,JCO Oxides Olefins Plant,Indorama Ventures,Industrial NAICS Cogen,True
+54638,Johnsonburg Mill,Domtar LLC,Industrial NAICS Cogen,True
+54656,International Paper Riegelwood Mill,International Paper Co-Riegelwood,Industrial NAICS Cogen,True
+54667,Chino Mines,FreePort-McMoRan-Corp-Chino Mines,Industrial NAICS Non-Cogen,False
+54677,CII Carbon LLC,CII Carbon LLC,Industrial NAICS Cogen,True
+54690,Amalgamated Sugar LLC Nampa,Amalgamated Sugar Co-Nampa,Industrial NAICS Cogen,True
+54752,International Paper Pine Hill Mill,International Paper Co.,Industrial NAICS Cogen,True
+54763,WestRock Demopolis Mill,"WestRock Mill Company, LLC",Industrial NAICS Cogen,True
+54789,Georgia-Pacific Brewton Mill,Georgia-Pacific Brewton LLC,Industrial NAICS Cogen,True
+54790,CSL Behring LLC,CSL Behring LLC,Industrial NAICS Cogen,True
+54795,Domino Sugar Baltimore,"American Sugar Refining, Inc.",Industrial NAICS Cogen,True
+54802,Mead Coated Board,Mead Coated Board Inc,Industrial NAICS Cogen,True
+54823,Smithfield Farmland Corp Bladen,Smithfield Fresh Meats Corp.,Industrial NAICS Non-Cogen,False
+54829,Bristol Myers Squibb New Brunswick,Bristol-Myers Squibb Co,Industrial NAICS Cogen,True
+54835,Evonik Industries AG,Evonik Degussa Corporation,Industrial NAICS Non-Cogen,False
+54850,Cox Waste to Energy,"Cox Companies, LLC",Industrial NAICS Cogen,True
+54867,Neenah Paper Munising Mill,Neenah Paper Michigan Inc.,Industrial NAICS Cogen,True
+54887,DSM Pharmaceuticals,Patheon Manufacturing Service LLC,Industrial NAICS Cogen,True
+54908,Enderlin,Archer Daniels Midland Co,Industrial NAICS Cogen,True
+54912,Martinez Refining,Martinez Refining Co,Industrial NAICS Cogen,True
+54918,Ergon Refining Vicksburg,Ergon Refining Inc,Industrial NAICS Cogen,True
+54927,Grand Isle Gas Plant / Treating Station,Cox Operating LLC,Industrial NAICS Non-Cogen,False
+54933,Mondelez Global LLC,"Mondelez Global, LLC",Industrial NAICS Cogen,True
+54965,Cargill Salt,Cargill Inc,Industrial NAICS Cogen,True
+54995,Indiana Harbor E 5 AC Station,Northlake Energy,Industrial NAICS Cogen,True
+55002,Murphy-Brown LLC,Murphy - Brown LLC,Industrial NAICS Non-Cogen,False
+55031,Androscoggin Energy Center,JGT2 Energy LLC,Industrial NAICS Cogen,True
+55044,Packaging Corp. of America Jackson Mill,Boise White Paper LLC,Industrial NAICS Cogen,True
+55051,Westlake Plaquemine,Westlake Chemicals & Vinyls LLC,Industrial NAICS Cogen,True
+55052,Jameson Gas Processing Plant,"WTG Jameson, L.P.",Industrial NAICS Non-Cogen,False
+55053,Bridgeport Gas Processing Plant,"EnLink Midstream Services, LLC",Industrial NAICS Non-Cogen,False
+55066,Heat Recovery Coke Facility,Cokenergy Inc,Industrial NAICS Non-Cogen,False
+55089,Taft Cogeneration Facility,Occidental Chemical Corporation,Industrial NAICS Cogen,True
+55117,RS Cogen,Westlake 2 US LLC,Industrial NAICS Cogen,True
+55122,NAFTA Region Olefins Complex Cogen Fac,BASF Corp,Industrial NAICS Cogen,True
+55133,Thomson Reuters Campus Bldg A-D,Thomson Corp,Industrial NAICS Non-Cogen,False
+55184,Aera San Ardo Cogen Facility,Aera Energy LLC-San Ardo,Industrial NAICS Cogen,True
+55278,Beaver Creek Gas Plant,Denbury Inc,Industrial NAICS Cogen,True
+55308,Calvert City,DTE Calvert City LLC,Industrial NAICS Cogen,True
+55309,Air Products Port Arthur,Air Products LLC,Industrial NAICS Cogen,True
+55311,BASF Freeport Works,BASF Corporation,Industrial NAICS Cogen,True
+55313,Ingleside Cogeneration,Ingleside Cogeneration LP,Industrial NAICS Cogen,True
+55419,Plaquemine Cogeneration Plant,Dow Chemical Co,Industrial NAICS Cogen,True
+55429,Kentucky Mills,Domtar Paper Company LLC,Industrial NAICS Cogen,True
+55470,Green Power 2,South Houston Green Power LLC,Industrial NAICS Cogen,True
+55557,Wilmington Hydrogen Plant,Air Products & Chemicals Inc,Industrial NAICS Cogen,True
+55558,Combined Locks Energy Center,McKinley Paper,Industrial NAICS Cogen,True
+55799,Otsego Mill Power Plant,Otsego Paper Inc,Industrial NAICS Cogen,True
+55851,Valero Refinery Cogeneration Unit 1,Valero Refining Co California,Industrial NAICS Cogen,True
+55857,Oak Point Cogen,Chevron Oronite Co LLC,Industrial NAICS Cogen,True
+55861,Stevens Point Mill,"Pixelle Specialty Solution, LLC",Industrial NAICS Cogen,True
+55882,Sierra Pacific Aberdeen,Sierra Pacific Industries,Industrial NAICS Cogen,True
+55950,Elk Hills Cogen,California Resources Elk Hills LLC,Industrial NAICS Cogen,True
+56035,Smithfield Packaged Meats Corp (Wilson),Smithfield Packaged Meats Corp (Wilson),Industrial NAICS Non-Cogen,False
+56051,THUMS,THUMS Long Beach Company,Industrial NAICS Non-Cogen,False
+56076,ABC Coke,"ABC Coke - Drummond Co, Inc",Industrial NAICS Cogen,True
+56090,Blacksand Generating Facility,Bridge Energy LLC,Industrial NAICS Non-Cogen,False
+56138,Anderson Erickson,Anderson Erickson Dairy,Industrial NAICS Non-Cogen,False
+56139,Neptune Gas Processing Plant,Enterprise Products Optg LP,Industrial NAICS Cogen,True
+56152,Freeport Energy Center,Dow Chemical Co,Industrial NAICS Cogen,True
+56163,Kennecott Power Plant,Kennecott Utah Copper,Industrial NAICS Cogen,True
+56192,Georgia-Pacific Wauna Mill,Georgia-Pacific Wauna LLC,Industrial NAICS Cogen,True
+56233,EG178 Facility,Kinder Morgan Production Company LP,Industrial NAICS Non-Cogen,False
+56248,Shell Chemical,Shell Chemical LP - Geismar,Industrial NAICS Cogen,True
+56294,Bayway Refinery,Phillips 66,Industrial NAICS Non-Cogen,False
+56312,Shute Creek Facility,Exxon Mobil Production Co,Industrial NAICS Cogen,True
+56406,Sierra Pacific Burlington Facility,Sierra Pacific Industries,Industrial NAICS Cogen,True
+56469,Roseburg Forest Products Biomass,Roseburg Forest Products,Industrial NAICS Cogen,True
+56500,Western 102 Power Plant,Nevada Gold Mines,Industrial NAICS Non-Cogen,False
+56509,Tesoro SLC Cogeneration Plant,Tesoro Refng Marketing Co Mntn Region,Industrial NAICS Cogen,True
+56708,CFB Power Plant,Formosa Plastics Corp,Industrial NAICS Non-Cogen,False
+56781,Evergreen BioPower LLC,Evergreen BioPower LLC,Industrial NAICS Cogen,True
+56787,Geismar Cogen,Air Liquide Large Industries U S LP,Industrial NAICS Cogen,True
+57046,Archer Daniels Midland Columbus,Archer Daniels Midland Co,Industrial NAICS Cogen,True
+57072,Granite City Works,United States Steel Granite City Works,Industrial NAICS Cogen,True
+57099,WestRock (WA),WestRock (WA),Industrial NAICS Cogen,True
+57322,Mont Belvieu Cogeneration Unit,Targa Co-Generation LLC,Industrial NAICS Cogen,True
+57457,Seneca Sustainable Energy LLC,Seneca Sustainable Energy LLC,Industrial NAICS Cogen,True
+57467,Westervelt Moundville Cogen,The Westervelt Co,Industrial NAICS Cogen,True
+57470,Marlboro Mill,Domtar Paper Company Bennettsville,Industrial NAICS Cogen,True
+57585,Oxnard Paper Mill,"New-Indy, Oxnard LLC",Industrial NAICS Cogen,True
+57597,Cana Gas Processing Plant,"EnLink Midstream Services, LLC",Industrial NAICS Non-Cogen,False
+57625,"Bos Dairy, LLC","Bos Dairy, LLC",Industrial NAICS Non-Cogen,False
+57702,Signal Hill West Unit,"Signal Hill Petroleum, Inc",Industrial NAICS Non-Cogen,False
+57715,Watkins Manufacturing Co.,Watkins Manufacturing Corporation,Industrial NAICS Non-Cogen,False
+57884,Lake Charles Polymers,Equistar Chemicals LP,Industrial NAICS Non-Cogen,False
+57914,Sidney MT Plant,Sidney Sugars Incorporated,Industrial NAICS Cogen,True
+57915,Genesis Alkali,"Genesis Alkali, LLC",Industrial NAICS Cogen,True
+57916,Spreckels Sugar Company,Spreckels Sugar Company,Industrial NAICS Cogen,True
+57919,Sonoco Products Co,Sonoco Products Co,Industrial NAICS Cogen,True
+57937,Western Sugar Coop - Scottsbluff,Western Sugar Cooperative,Industrial NAICS Cogen,True
+57938,ADA Carbon Solutions Red River,"ADA Carbon Solutions (Red River), LLC",Industrial NAICS Cogen,True
+57949,MSC Sebewaing,Michigan Sugar Company,Industrial NAICS Cogen,True
+57950,MSC Croswell,Michigan Sugar Company,Industrial NAICS Cogen,True
+57953,Roquette America,Roquette America,Industrial NAICS Cogen,True
+57969,Darrington,Hampton Lumber Mills - Washington Inc,Industrial NAICS Cogen,True
+58043,Lilly Technical Center,Eli Lilly and Company,Industrial NAICS Non-Cogen,False
+58047,PPG Monroeville Chemicals Center,PPG Monroeville Chemicals Center,Industrial NAICS Non-Cogen,False
+58051,Vitro Architectural Glass (PA),Vitro Architectural Glass (PA),Industrial NAICS Non-Cogen,False
+58052,Battle Creek Mill,RockTenn-Battle Creek Mill,Industrial NAICS Non-Cogen,False
+58056,"Irwindale Brew Yard, LLC","Irwindale Brew Yard, LLC",Industrial NAICS Non-Cogen,False
+58057,Molson Coors Shenandoah Brewery,Molson Coors Shenandoah Brewery,Industrial NAICS Non-Cogen,False
+58063,SABIC Innovative Plastics Mt. Vernon,"SABIC IP Mt. Vernon, LLC",Industrial NAICS Cogen,True
+58066,"PCA, Filer City Mill","PCA, Filer City Mill",Industrial NAICS Cogen,True
+58075,El Dorado Refinery,Frontier El Dorado Refinery LLC,Industrial NAICS Cogen,True
+58081,Western Sugar Coop- Ft Morgan,Western Sugar Cooperative,Industrial NAICS Cogen,True
+58084,"Kimberly Clark-Unit 1,2,3",Kimberly-Clark Corporation,Industrial NAICS Cogen,True
+58100,Kern Oil & Refining Co,Kern Oil & Refining Co,Industrial NAICS Non-Cogen,False
+58108,International Paper Red River Mill,Red River Mill Intl Paper Company,Industrial NAICS Cogen,True
+58109,Georgia-Pacific Toledo Mill,Georgia-Pacific Toledo LLC,Industrial NAICS Cogen,True
+58116,Cellu Tissue,"Dunn Paper East Hartford, LLC",Industrial NAICS Non-Cogen,False
+58136,Adkins Energy LLC,Adkins Energy LLC,Industrial NAICS Cogen,True
+58138,Otter Creek Ethanol Poet - Ashton,Otter Creek Ethanol LLC - Poet Ashton,Industrial NAICS Cogen,True
+58146,Twin Rivers Paper Co LLC,Twin Rivers Paper Co LLC,Industrial NAICS Cogen,True
+58173,BMW Manufacturing Co,BMW Manufacturing Co LLC,Industrial NAICS Cogen,True
+58183,Prairie Horizon Agri Energy,Prairie Horizon Agri Energy LLC,Industrial NAICS Cogen,True
+58184,Rand Whitney CHP Plant,Rand Whitney Containerboard L.P.,Industrial NAICS Cogen,True
+58191,US Magnesium,US Magnesium,Industrial NAICS Cogen,True
+58192,Arkalon Ethanol LLC,Arkalon Ethanol LLC,Industrial NAICS Cogen,True
+58193,Bonanza BioEnergy LLC,Bonanza BioEnergy LLC,Industrial NAICS Cogen,True
+58196,Cargill Salt Hersey,Cargill Salt Hersey,Industrial NAICS Cogen,True
+58197,POET Biorefining Lake Crystal,POET Biorefining Lake Crystal,Industrial NAICS Cogen,True
+58216,J.R. Simplot Company,J.R. Simplot Company,Industrial NAICS Non-Cogen,False
+58222,E.B. Eddy Paper Inc,"Port Huron Multimodal Hub, LLC",Industrial NAICS Cogen,True
+58251,C&H Sugar Plant,C&H Sugar Company Inc,Industrial NAICS Cogen,True
+58310,Lake Charles Plant,Rain CII Carbon LLC,Industrial NAICS Non-Cogen,False
+58330,The Andersons Albion Ethanol LLC,The Andersons Albion Ethanol LLC,Industrial NAICS Cogen,True
+58352,McKinley Paper Co. - Washington Mill,McKinley Paper Co. - Washington Mill,Industrial NAICS Non-Cogen,False
+58439,Collinwood BioEnergy Facility,Collinwood BioEnergy,Industrial NAICS Non-Cogen,False
+58476,Dart Container Corp,Dart Container Corp,Industrial NAICS Cogen,True
+58484,MAS ASB Cogen Plant,"Cube District Energy, LLC",Industrial NAICS Cogen,True
+58523,Stoltze CoGen1,F H Stoltze Land & Lumber Co,Industrial NAICS Cogen,True
+58575,Smithfield Packaged Meats Corp (Kinston),Smithfield Packaged Meats Corp (Kinston),Industrial NAICS Cogen,True
+58585,Sierra Nevada Brewing Co Hybrid,Sierra Nevada Brewing Co,Industrial NAICS Cogen,True
+58664,Frito Lay Incorporated,Frito Lay Incorporated Dayville,Industrial NAICS Non-Cogen,False
+58933,Shell Chemical Appalachia LLC,Shell Chemical Appalachia LLC,Industrial NAICS Cogen,True
+59145,Freeport LP Pretreatment Facility,Freeport LNG Development L.P,Industrial NAICS Cogen,True
+59260,"Hidden View Dairy, LLC","Hidden View Dairy, LLC",Industrial NAICS Non-Cogen,False
+59373,Broshco Fabricated Products,Broshco Fabricated Products,Industrial NAICS Cogen,True
+59383,"East Kansas Agri-Energy, LLC","East Kansas Agri-Energy, LLC",Industrial NAICS Non-Cogen,False
+59448,Waxdale,"S.C. Johnson & Son, Inc.",Industrial NAICS Cogen,True
+59557,Apple Campus 2 Fuel Cell,"Apple, Inc",Industrial NAICS Non-Cogen,False
+59658,SPI Anderson 2,Sierra Pacific Industries,Industrial NAICS Cogen,True
+59774,BioTown Ag,"Bio Town Biogas, LLC",Industrial NAICS Cogen,True
+59782,Waynoka Gas Processing Plant,Targa Pipeline Mid-Continent West OK LLC,Industrial NAICS Non-Cogen,False
+59783,Croda Atlas Point CHP,Croda Inc.,Industrial NAICS Cogen,True
+59860,HP Hood CT,HP Hood LLC,Industrial NAICS Cogen,True
+59967,Pepperidge Farm Bloomfield,"Pepperidge Farm, Inc.- Bloomfield",Industrial NAICS Cogen,True
+60084,PCA-Valdosta Mill,PCA-Valdosta Mill,Industrial NAICS Cogen,True
+60102,Lorin Industries,Lorin Industries,Industrial NAICS Cogen,True
+60130,Big Sand Draw Plant,Denbury Inc,Industrial NAICS Non-Cogen,False
+60276,West Groton CHP,Hollingsworth & Vose Co West Groton,Industrial NAICS Cogen,True
+60721,Green Cow Power,Green Cow Power LLC,Industrial NAICS Non-Cogen,False
+60918,Verwey-Hanford Dairy Digester #1,AlsoEnergy,Industrial NAICS Non-Cogen,False
+61414,NY Times Daily Production Facility,The NY Times Production Facility,Industrial NAICS Non-Cogen,False
+61694,Lockheed Martin Solar,Lockheed Martin RMS,Industrial NAICS Non-Cogen,False
+61703,Sikorsky Aircraft CHP,Sikorsky Aircraft Corporation,Industrial NAICS Cogen,True
+61761,Douglas County Forest Products,Douglas County Forest Products,Industrial NAICS Cogen,True
+61857,Toray Plastic America's CHP Plant,Toray Plastics America,Industrial NAICS Cogen,True
+61927,Georgia-Pacific Taylorsville Plywood,Georgia-Pacific Wood Products LLC,Industrial NAICS Cogen,True
+62176,Berry NMW Cogens,Berry Petroleum Co,Industrial NAICS Cogen,True
+62319,Western Sugar Cooperative - Billings,Western Sugar Cooperative - Billings,Industrial NAICS Cogen,True
+62418,Verwey-Hanford Dairy Digester #2,Hanford Renewable Energy LLC,Industrial NAICS Non-Cogen,False
+62419,Verwey-Hanford Dairy Digester #3,Hanford Renewable Energy LLC,Industrial NAICS Non-Cogen,False
+62449,Kimberly Clark Mobile - CHP Plant,Kimberly Clark - Mobile Alabama,Industrial NAICS Cogen,True
+62736,Harbec Energy,Harbec Energy,Industrial NAICS Cogen,True
+62741,Mount Joy Wire,Mount Joy Wire Corp,Industrial NAICS Cogen,True
+62901,Phoenix Contact - CCHP Plant,"Phoenix Contact Services, Inc",Industrial NAICS Cogen,True
+63285,Valero Wilmington Cogeneration Plant,Valero Wilmington,Industrial NAICS Cogen,True
+63492,DCO Burlington,"Cartier Energy, LLC",Industrial NAICS Cogen,True
+63603,Illumina Way SD,Bloom Energy,Industrial NAICS Non-Cogen,False
+63632,Primient Loudon Plant,"PRIMIENT, LLC",Industrial NAICS Cogen,True
+63638,Tracy 210,Costco Wholesale,Industrial NAICS Non-Cogen,False
+63826,POET Biorefining - Jewell,POET Biorefining - Jewell,Industrial NAICS Cogen,True
+63829,"POET Biorefining - Marion, LLC","POET Biorefining - Marion, LLC",Industrial NAICS Cogen,True
+63831,"POET Biorefining Caro, LLC","POET Biorefining Caro, LLC",Industrial NAICS Cogen,True
+63832,"POET Biorefining-Hanlontown, LLC","POET Biorefining-Hanlontown, LLC",Industrial NAICS Cogen,True
+63852,"POET Biorefining - North Manchester, LLC","POET Biorefining - North Manchester, LLC",Industrial NAICS Cogen,True
+63853,POET Biorefining - Chancellor,POET Biorefining- Chancellor,Industrial NAICS Cogen,True
+63918,POET Biorefining - Hudson,POET Biorefining - Hudson,Industrial NAICS Cogen,True
+63919,POET Biorefining LLC - Corning,POET Biorefining LLC - Corning,Industrial NAICS Cogen,True
+63920,POET Biorefining - Fostoria,Fostoria Ethanol,Industrial NAICS Cogen,True
+63921,POET Biorefining - Shelbyville,POET Biorefing- Shelbyville,Industrial NAICS Cogen,True
+63922,POET Biorefining - Portland,POET Biorefining - Portland,Industrial NAICS Cogen,True
+63923,POET Biorefining - Gowrie,POET Biorefining - Gowrie,Industrial NAICS Cogen,True
+63924,"POET Biorefining- Alexandria, LLC","POET Biorefining - Alexandria, LLC.",Industrial NAICS Cogen,True
+63927,"POET Biorefining - Leipsic, LLC","POET Biorefining - Leipsic, LLC",Industrial NAICS Cogen,True
+64241,Maryland Bioenergy Center (Jessup),Bioenergy DevCo,Industrial NAICS Cogen,True
+64378,Signature Breads Chelsea,"JDC 65R Owner, LLC",Industrial NAICS Non-Cogen,False
+64382,IXYS - Beverly,"IXYS Integrated Circuits Division, LLC",Industrial NAICS Non-Cogen,False
+64592,3 MW LLC,3 MW LLC,Industrial NAICS Non-Cogen,False
+64854,Primient,"Primary Products Ingredients Americas, LLC d/b/a Primient",Industrial NAICS Cogen,True
+65367,POET Bioprocessing- Mitchell,POET Bioprocessing- Mitchell,Industrial NAICS Cogen,True
+65405,"Flint Hills Resources Pine Bend, LLC","Flint Hills Resources Pine Bend, LLC",Industrial NAICS Cogen,True
+65494,Herrema Dairy,"Herrema Dairy, LLC",Industrial NAICS Non-Cogen,False
+65512,"Kansas Ethanol, LLC","Kansas Ethanol, LLC",Industrial NAICS Cogen,True
+66018,Norton Powerhouse 2,Norton Powerhouse 2,Industrial NAICS Cogen,True
+66175,Ivanhoe Generation Facility,Orion Engineered Carbons,Industrial NAICS Non-Cogen,False
+66393,Towanda Facility,"REV LNG SSL BC, LLC",Industrial NAICS Non-Cogen,False
+66472,San Manuel Central Plant Cogens,Yuhaaviatam of San Manuel Nation,Industrial NAICS Cogen,True
+66615,Eunice LA Plant,"EnLink Processing Services, LLC",Industrial NAICS Cogen,True
+68066,Poet Bioprocessing Emmetsburg,Poet Bioprocessing Emmetsburg,Industrial NAICS Cogen,True

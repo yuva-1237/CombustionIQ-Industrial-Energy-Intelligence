@@ -1,0 +1,69 @@
+project:
+  name: "CombustionIQ – Industrial Energy Intelligence Platform"
+  version: "1.0.0"
+  scope: "U.S. Industrial Facilities (EIA Sectors 6 & 7: Industrial Non-Cogen & Industrial Cogen)"
+  reporting_years: [2022, 2023, 2024]
+
+data_sources:
+  eia923:
+    publisher: "U.S. Energy Information Administration (EIA)"
+    dataset_name: "Form EIA-923 Power Plant Operations Report (Schedules 2, 3, 4, 5)"
+    portal_url: "https://www.eia.gov/electricity/data/eia923/"
+    urls:
+      2022: "https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2022.zip"
+      2023: "https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2023.zip"
+      2024: "https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2024.zip"
+    sheet_name: "Page 1 Generation and Fuel Data"
+    header_row: 5
+  eia860:
+    publisher: "U.S. Energy Information Administration (EIA)"
+    dataset_name: "Form EIA-860 Annual Electric Generator Report (Schedule 2 Plant Data)"
+    portal_url: "https://www.eia.gov/electricity/data/eia860/"
+    url_2024: "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip"
+    plant_sheet: "Plant"
+    plant_header_row: 1
+  naics:
+    publisher: "U.S. Census Bureau"
+    dataset_name: "2022 NAICS United States Codes and Titles"
+    url: "https://www.census.gov/naics/2022NAICS/2-6%20digit_2022_Codes.xlsx"
+    local_path: "data/external/naics_2022_codes.xlsx"
+
+paths:
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  sample_dir: "data/sample"
+  external_dir: "data/external"
+  outputs_dir: "outputs"
+  charts_dir: "outputs/charts"
+  tables_dir: "outputs/tables"
+  interactive_dir: "outputs/interactive"
+  reports_dir: "reports"
+  dashboard_dir: "dashboard"
+  powerbi_data_dir: "dashboard/powerbi_data"
+
+energy:
+  primary_unit: "MMBtu"
+  secondary_unit: "GWh_t"
+  mmbtu_to_gwh_t_factor: 0.000293071
+  gwh_t_to_mmbtu_factor: 3412.142
+  exclude_non_combustion_fuels: ["SUN", "WND", "WAT", "GEO", "MWH"]
+
+cleaning:
+  industrial_sectors:
+    - "Industrial NAICS Cogen"
+    - "Industrial NAICS Non-Cogen"
+  allow_negative_energy: false
+
+visualization:
+  theme:
+    background: "#0B132B"
+    primary: "#1C2541"
+    secondary: "#3A506B"
+    accent: "#00E5FF"
+    positive: "#2ECC71"
+    warning: "#F39C12"
+    critical: "#E74C3C"
+    text: "#FFFFFF"
+    muted_text: "#B8C4D9"
+  dpi: 300

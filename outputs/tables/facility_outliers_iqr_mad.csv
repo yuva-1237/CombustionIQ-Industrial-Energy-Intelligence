@@ -1,0 +1,26 @@
+facility_id,facility_name,state_code,primary_title,total_mmbtu,energy_gwh_t,log10_modified_z,is_iqr_upper_outlier,is_mad_log_outlier
+55419,Plaquemine Cogeneration Plant,LA,Chemical Manufacturing,179381986.0,52571.658019006,1.6770738392801452,True,False
+50625,ExxonMobil Beaumont Refinery,TX,Petroleum Refineries,139597131.0,40911.870779301,1.555156039363396,True,False
+55470,Green Power 2,TX,Petroleum Refineries,135851073.0,39814.009815183,1.541930738484301,True,False
+55089,Taft Cogeneration Facility,LA,Chemical Manufacturing,125462575.0,36769.442317825,1.5032527526543047,True,False
+1391,Louisiana 1,LA,Petroleum Refineries,118787744.0,34813.242921824,1.4766725974128885,True,False
+50481,Tennessee Eastman Operations,TN,Chemical Manufacturing,117952076.0,34568.332865396,1.4732401136265862,True,False
+10298,Bayou Cogen Plant,TX,Chemical Manufacturing,106871827.0,31321.033210717,1.4252774534872665,True,False
+10554,Formosa Utility Venture Ltd,TX,Plastics Material and Resin Manufacturing,104860993.0,30731.716079503,1.416042274285499,True,False
+10692,ExxonMobil Baytown Turbine,TX,Industrial Gas Manufacturing,100219508.0,29371.431429067998,1.3940307061966009,True,False
+50973,Motiva Enterprises Port Arthur Refinery,TX,Petroleum Refineries,97522882.0,28581.128550622,1.3807692231568411,True,False
+10865,Archer Daniels Midland Decatur,IL,Food Manufacturing,96187670.0,28189.81663457,1.3740665497621896,True,False
+50216,Watson Cogeneration,CA,Petroleum Refineries,93951059.0,27534.330812189,1.3626276531754993,True,False
+50900,Covington Facility,VA,Paperboard Mills,87855187.0,25747.807509276998,1.330011397772776,True,False
+10789,Sabine River Operations,TX,Plastics Material and Resin Manufacturing,83677719.0,24523.512785049,1.3063251754701566,True,False
+55313,Ingleside Cogeneration,TX,Chemical Manufacturing,79915941.0,23421.044744811,1.2839612782578227,True,False
+50152,Dow St Charles Operations,LA,Chemical Manufacturing,79515112.0,23303.573388951998,1.2815165456379345,True,False
+50489,PPG Powerhouse C,LA,Chemical Manufacturing,78670808.0,23056.132371368,1.2763264019924692,True,False
+50733,Gary Works,IN,Iron and Steel Mills and Ferroalloy Manufacturing,73502821.0,21541.545253291002,1.2432899578953418,True,False
+10864,Archer Daniels Midland Cedar Rapids,IA,Food Manufacturing,72793374.0,21333.626911554,1.2385743839246723,True,False
+55117,RS Cogen,LA,Chemical Manufacturing,72343705.0,21201.841968055,1.235561654068145,True,False
+50296,Packaging Corp of America,TN,Paperboard Mills,69176719.0,20273.690214049002,1.2137974010412624,True,False
+54802,Mead Coated Board,AL,Paperboard Mills,68429304.0,20054.644552584,1.2085157115128988,True,False
+54104,Ashdown,AR,Newsprint Mills (Legacy NAICS 322122),66897451.0,19605.702862021,1.1975080211317306,True,False
+10426,Inland Paperboard Packaging Rome,GA,Paperboard Mills,66323200.0,19437.4065472,1.1933164472070137,True,False
+52120,Freeport Energy,TX,Chemical Manufacturing,66046443.0,19356.297096453,1.1912833643373386,True,False

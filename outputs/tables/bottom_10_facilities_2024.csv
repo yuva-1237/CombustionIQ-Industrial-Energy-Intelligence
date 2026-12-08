@@ -1,0 +1,11 @@
+facility_id,distinct_fuels,distinct_applications,total_mmbtu,total_gwh_t,thermal_process_mmbtu,facility_name,state_code,city_display,primary_title,sector_name,reporting_year_scope,share_pct,rank
+58047,1,1,6.0,0.001758426,0.0,PPG Monroeville Chemicals Center,PA,Monroeville,Chemical Manufacturing,Industrial NAICS Non-Cogen,2024,2.188346930267731e-07,451
+55002,1,1,71.0,0.020808041,0.0,Murphy-Brown LLC,NC,Warsaw,Animal Production and Aquaculture,Industrial NAICS Non-Cogen,2024,2.5895438674834817e-06,450
+54835,1,1,84.0,0.024617964,0.0,Evonik Industries AG,IN,Lafayette,Chemical Manufacturing,Industrial NAICS Non-Cogen,2024,3.063685702374823e-06,449
+58043,1,1,110.0,0.03223781,0.0,Lilly Technical Center,IN,Indianapolis,Chemical Manufacturing,Industrial NAICS Non-Cogen,2024,4.011969372157507e-06,448
+64382,2,1,155.0,0.045426005000000005,0.0,IXYS - Beverly,MA,Beverly,Computer and Electronic Product Manufacturing,Industrial NAICS Non-Cogen,2024,5.653229569858305e-06,447
+58222,2,1,160.0,0.04689136,160.0,E.B. Eddy Paper Inc,MI,Port Huron,Paper Manufacturing,Industrial NAICS Cogen,2024,5.835591814047283e-06,446
+56138,1,1,245.0,0.071802395,0.0,Anderson Erickson,IA,Des Moines,Food Manufacturing,Industrial NAICS Non-Cogen,2024,8.935749965259902e-06,445
+50230,1,1,403.0,0.118107613,0.0,Robbins Lumber,ME,Searsmont,Wood Product Manufacturing,Industrial NAICS Cogen,2024,1.4698396881631594e-05,444
+54363,1,1,508.0,0.148880068,0.0,"Shelby, NC",NC,Shelby,Nonmetallic Mineral Product Manufacturing,Industrial NAICS Non-Cogen,2024,1.8528004009600123e-05,443
+54887,1,1,509.0,0.149173139,136.0,DSM Pharmaceuticals,NC,Greenville,Chemical Manufacturing,Industrial NAICS Cogen,2024,1.8564476458437917e-05,442

@@ -1,0 +1,401 @@
+geography_id,country,census_region_code,census_region_name,nerc_region_code,state_code,state_name,county,city,city_display,zip_code,latitude,longitude,has_verified_coordinates
+1,United States,PACN,Pacific Non-Contiguous,NAN,AK,Alaska,Aleutians West,Dutch Harbor,Dutch Harbor,99692,53.8796,-166.5532,True
+2,United States,PACN,Pacific Non-Contiguous,NAN,AK,Alaska,Kenai Peninsula,Kenai,Kenai,99611,60.677,-151.3815,True
+3,United States,ESC,East South Central,SERC,AL,Alabama,Escambia,Brewton,Brewton,36426,31.077,-87.1116,True
+4,United States,ESC,East South Central,SERC,AL,Alabama,,,City Unavailable,,,,False
+5,United States,ESC,East South Central,SERC,AL,Alabama,Talladega,Coosa Pines,Coosa Pines,35044,33.328107,-86.356825,True
+6,United States,ESC,East South Central,SERC,AL,Alabama,Marengo,Demopolis,Demopolis,36732,32.4541,-87.9759,True
+7,United States,ESC,East South Central,SERC,AL,Alabama,Clarke,Jackson,Jackson,36545,31.4894,-87.8989,True
+8,United States,ESC,East South Central,SERC,AL,Alabama,Russell,Mahrt,Mahrt,36851,32.1761,-85.0272,True
+9,United States,ESC,East South Central,SERC,AL,Alabama,Mobile,Mobile,Mobile,36610,30.737741,-88.04977,True
+10,United States,ESC,East South Central,SERC,AL,Alabama,Choctaw,Pennington,Pennington,36916,32.2268,-88.0252,True
+11,United States,ESC,East South Central,SERC,AL,Alabama,Monroe,Perdue Hill,Perdue Hill,36470,31.5825,-87.4889,True
+12,United States,ESC,East South Central,SERC,AL,Alabama,Wilcox,Pine Hill,Pine Hill,36769,31.9698,-87.4806,True
+13,United States,ESC,East South Central,SERC,AL,Alabama,Autauga,Prattville,Prattville,36067,32.4187,-86.4718,True
+14,United States,ESC,East South Central,SERC,AL,Alabama,Dallas,Selma,Selma,36703,32.426016,-86.870912,True
+15,United States,ESC,East South Central,SERC,AL,Alabama,Jefferson,Tarrant,Tarrant,35217,33.582793,-86.779866,True
+16,United States,ESC,East South Central,SERC,AL,Alabama,Mobile,Theodore,Theodore,36582,30.43203,-88.18241,True
+17,United States,WSC,West South Central,SERC,AR,Arkansas,Desha,Arkansas City,Arkansas City,71630,33.7061,-91.2371,True
+18,United States,WSC,West South Central,SERC,AR,Arkansas,Little River,Ashdown,Ashdown,71822,33.6417,-94.1083,True
+19,United States,WSC,West South Central,SERC,AR,Arkansas,Ashley,Crossett,Crossett,71635,33.1421,-91.975,True
+20,United States,WSC,West South Central,SERC,AR,Arkansas,Jefferson,Pine Bluff,Pine Bluff,71601,34.221213,-91.907365,True
+21,United States,PACC,Pacific Contiguous,WECC,CA,California,Shasta,Anderson,Anderson,96007,40.472283,-122.324205,True
+22,United States,PACC,Pacific Contiguous,WECC,CA,California,Kern,Bakersfield,Bakersfield,93308,35.4406,-118.9617,True
+23,United States,PACC,Pacific Contiguous,WECC,CA,California,Solano,Benicia,Benicia,94510,38.0736,-122.1411,True
+24,United States,PACC,Pacific Contiguous,WECC,CA,California,Kern,Boron,Boron,93516,35.0329,-117.701,True
+25,United States,PACC,Pacific Contiguous,WECC,CA,California,Imperial,Brawley,Brawley,92227,32.911111,-115.568056,True
+26,United States,PACC,Pacific Contiguous,WECC,CA,California,Orange,Brea,Brea,92821,33.9328,-117.855,True
+27,United States,PACC,Pacific Contiguous,WECC,CA,California,Shasta,Burney,Burney,96013,40.8767,-121.7016,True
+28,United States,PACC,Pacific Contiguous,WECC,CA,California,Los Angeles,Carson,Carson,90749,33.816647,-118.244841,True
+29,United States,PACC,Pacific Contiguous,WECC,CA,California,Plumas,Chester,Chester,96020,40.303422,-121.244431,True
+30,United States,PACC,Pacific Contiguous,WECC,CA,California,Butte,Chico,Chico,95928,39.724167,-121.815278,True
+31,United States,PACC,Pacific Contiguous,WECC,CA,California,,,City Unavailable,,,,False
+32,United States,PACC,Pacific Contiguous,WECC,CA,California,Fresno,Coalinga,Coalinga,93210,36.1556,-120.3972,True
+33,United States,PACC,Pacific Contiguous,WECC,CA,California,Contra Costa,Crockett,Crockett,94525,38.057222,-122.218889,True
+34,United States,PACC,Pacific Contiguous,WECC,CA,California,Santa Clara,Cupertino,Cupertino,95014,37.33,-122.01,True
+35,United States,PACC,Pacific Contiguous,WECC,CA,California,Los Angeles,El Segundo,El Segundo,90245,33.9058,-118.4031,True
+36,United States,PACC,Pacific Contiguous,WECC,CA,California,Kern,Fellows,Fellows,93224,35.220833,-119.583056,True
+37,United States,PACC,Pacific Contiguous,WECC,CA,California,Kings,Hanford,Hanford,93239,36.18519,-119.681495,True
+38,United States,PACC,Pacific Contiguous,WECC,CA,California,San Bernardino,Highland,Highland,92346,34.151193,-117.23025,True
+39,United States,PACC,Pacific Contiguous,WECC,CA,California,Orange,Irvine,Irvine,92614,33.688721,-117.834793,True
+40,United States,PACC,Pacific Contiguous,WECC,CA,California,Los Angeles,Irwindale,Irwindale,91706,34.121667,-117.938333,True
+41,United States,PACC,Pacific Contiguous,WECC,CA,California,San Joaquin,Lathrop,Lathrop,95330,37.806944,-121.2775,True
+42,United States,PACC,Pacific Contiguous,WECC,CA,California,Placer,Lincoln,Lincoln,95648,38.9032,-121.3097,True
+43,United States,PACC,Pacific Contiguous,WECC,CA,California,Los Angeles,Long Beach,Long Beach,90802,33.7684,-118.2141,True
+44,United States,PACC,Pacific Contiguous,WECC,CA,California,Kern,Lost Hills,Lost Hills,93251,35.666111,-119.766944,True
+45,United States,PACC,Pacific Contiguous,WECC,CA,California,Kern,Maricopa,Maricopa,93252,35.089829,-119.440881,True
+46,United States,PACC,Pacific Contiguous,WECC,CA,California,Contra Costa,Martinez,Martinez,94553,38.0169,-122.1117,True
+47,United States,PACC,Pacific Contiguous,WECC,CA,California,Kern,Mckittrick,Mckittrick,93251,35.438611,-119.7075,True
+48,United States,PACC,Pacific Contiguous,WECC,CA,California,San Bernardino,Ontario,Ontario,91761,34.045361,-117.540193,True
+49,United States,PACC,Pacific Contiguous,WECC,CA,California,Butte,Oroville,Oroville,95965,39.492,-121.5628,True
+50,United States,PACC,Pacific Contiguous,WECC,CA,California,Ventura,Oxnard,Oxnard,93030,34.196,-119.1667,True
+51,United States,PACC,Pacific Contiguous,WECC,CA,California,Plumas,Quincy,Quincy,95971,39.941165,-120.909211,True
+52,United States,PACC,Pacific Contiguous,WECC,CA,California,Contra Costa,Richmond,Richmond,94802,37.9418,-122.3909,True
+53,United States,PACC,Pacific Contiguous,WECC,CA,California,Contra Costa,Rodeo,Rodeo,94572,38.0417,-122.2583,True
+54,United States,PACC,Pacific Contiguous,WECC,CA,California,Monterey,San Ardo,San Ardo,93450,35.953293,-120.859952,True
+55,United States,PACC,Pacific Contiguous,WECC,CA,California,San Diego,San Diego,San Diego,92113,32.6947,-117.1436,True
+56,United States,PACC,Pacific Contiguous,WECC,CA,California,Los Angeles,Santa Clarita,Santa Clarita,91321,34.38407,-118.494882,True
+57,United States,PACC,Pacific Contiguous,WECC,CA,California,Humboldt,Scotia,Scotia,95565,40.4728,-124.1014,True
+58,United States,PACC,Pacific Contiguous,WECC,CA,California,Los Angeles,Signal Hill,Signal Hill,90755,33.811182,-118.175645,True
+59,United States,PACC,Pacific Contiguous,WECC,CA,California,Tuolumne,Standard,Standard,95370,37.966389,-120.317777,True
+60,United States,PACC,Pacific Contiguous,WECC,CA,California,Kern,Taft,Taft,93224,35.1133,-119.4706,True
+61,United States,PACC,Pacific Contiguous,WECC,CA,California,Los Angeles,Torrance,Torrance,90509,33.85336,-118.33,True
+62,United States,PACC,Pacific Contiguous,WECC,CA,California,San Joaquin,Tracy,Tracy,95377,37.72201,-121.53097,True
+63,United States,PACC,Pacific Contiguous,WECC,CA,California,San Bernardino,Trona,Trona,93562,35.765,-117.3833,True
+64,United States,PACC,Pacific Contiguous,WECC,CA,California,Kern,Tupman,Tupman,93276,35.479146,-119.737464,True
+65,United States,PACC,Pacific Contiguous,WECC,CA,California,Siskiyou,Weed,Weed,96094,41.435556,-122.376944,True
+66,United States,PACC,Pacific Contiguous,WECC,CA,California,Los Angeles,Wilmington,Wilmington,90748,33.791667,-118.234722,True
+67,United States,MTN,Mountain,WECC,CO,Colorado,La Plata,Durango,Durango,81303,37.145556,-107.784722,True
+68,United States,MTN,Mountain,WECC,CO,Colorado,Morgan,Fort Morgan,Fort Morgan,80701,40.263,-103.8069,True
+69,United States,MTN,Mountain,WECC,CO,Colorado,Jefferson,Golden,Golden,80401,39.7606,-105.215,True
+70,United States,MTN,Mountain,WECC,CO,Colorado,Eagle,Gypsum,Gypsum,81637,39.648565,-106.949394,True
+71,United States,MTN,Mountain,WECC,CO,Colorado,Gunnison,Somerset,Somerset,81434,38.9,-107.5,True
+72,United States,NEW,New England,NPCC,CT,Connecticut,Hartford,Bloomfield,Bloomfield,06002,41.869302,-72.718315,True
+73,United States,NEW,New England,NPCC,CT,Connecticut,Windham,Dayville,Dayville,06241,41.862778,-71.891667,True
+74,United States,NEW,New England,NPCC,CT,Connecticut,Hartford,East Hartford,East Hartford,06108,41.748327,-72.636693,True
+75,United States,NEW,New England,NPCC,CT,Connecticut,New London,Groton,Groton,06340,41.3315,-72.0786,True
+76,United States,NEW,New England,NPCC,CT,Connecticut,New London,Montville,Montville,06353,41.452778,-72.136111,True
+77,United States,NEW,New England,NPCC,CT,Connecticut,Litchfield,New Milford,New Milford,06776,41.558333,-73.413611,True
+78,United States,NEW,New England,NPCC,CT,Connecticut,Fairfield,Stratford,Stratford,06615,41.250009,-73.09865,True
+79,United States,SAT,South Atlantic,RFC,DE,Delaware,New Castle,Delaware City,Delaware City,19706,39.5871,-75.6343,True
+80,United States,SAT,South Atlantic,RFC,DE,Delaware,New Castle,New Castle,New Castle,19720,39.693333,-75.543056,True
+81,United States,SAT,South Atlantic,SERC,FL,Florida,Polk,Auburndale,Auburndale,33823,28.05485,-81.798166,True
+82,United States,SAT,South Atlantic,SERC,FL,Florida,Polk,Bartow,Bartow,33830,27.908,-81.9185,True
+83,United States,SAT,South Atlantic,SERC,FL,Florida,Manatee,Bradenton,Bradenton,34208,27.483358,-82.548341,True
+84,United States,SAT,South Atlantic,SERC,FL,Florida,Escambia,Cantonment,Cantonment,32533,30.5966,-87.3264,True
+85,United States,SAT,South Atlantic,SERC,FL,Florida,,,City Unavailable,,,,False
+86,United States,SAT,South Atlantic,SERC,FL,Florida,Hendry,Clewiston,Clewiston,33440,26.7351,-80.9377,True
+87,United States,SAT,South Atlantic,SERC,FL,Florida,Nassau,Fernandina Beach,Fernandina Beach,32034,30.681823,-81.455413,True
+88,United States,SAT,South Atlantic,SERC,FL,Florida,Duval,Jacksonville,Jacksonville,32218,30.4178,-81.5978,True
+89,United States,SAT,South Atlantic,SERC,FL,Florida,Polk,Lake Wales,Lake Wales,33859,27.9114,-81.6006,True
+90,United States,SAT,South Atlantic,SERC,FL,Florida,Lake,Leesburg,Leesburg,34748,28.811828,-81.865273,True
+91,United States,SAT,South Atlantic,SERC,FL,Florida,Polk,Mulberry,Mulberry,33860,27.833642,-82.051937,True
+92,United States,SAT,South Atlantic,SERC,FL,Florida,Orange,Orlando,Orlando,32825,28.539415,-81.216368,True
+93,United States,SAT,South Atlantic,SERC,FL,Florida,Putnam,Palatka,Palatka,32177,29.6807,-81.6809,True
+94,United States,SAT,South Atlantic,SERC,FL,Florida,Hillsborough,Riverview,Riverview,33578,27.8605,-82.3903,True
+95,United States,SAT,South Atlantic,SERC,FL,Florida,Hamilton,White Springs,White Springs,32096,30.4522,-82.8644,True
+96,United States,SAT,South Atlantic,SERC,GA,Georgia,Fulton,Atlanta,Atlanta,30354,33.655,-84.394444,True
+97,United States,SAT,South Atlantic,SERC,GA,Georgia,Richmond,Augusta,Augusta,30906,33.328259,-81.953078,True
+98,United States,SAT,South Atlantic,SERC,GA,Georgia,Glynn,Brunswick,Brunswick,31520,31.173147,-81.519249,True
+99,United States,SAT,South Atlantic,SERC,GA,Georgia,Early,Cedar Springs,Cedar Springs,39832,31.166,-85.0951,True
+100,United States,SAT,South Atlantic,SERC,GA,Georgia,,,City Unavailable,,,,False
+101,United States,SAT,South Atlantic,SERC,GA,Georgia,Laurens,Dublin,Dublin,31027,32.5036,-82.8443,True
+102,United States,SAT,South Atlantic,SERC,GA,Georgia,Wayne,Jesup,Jesup,31545,31.6593,-81.8439,True
+103,United States,SAT,South Atlantic,SERC,GA,Georgia,Bibb,Macon,Macon,31206,32.7714,-83.6281,True
+104,United States,SAT,South Atlantic,SERC,GA,Georgia,Macon,Oglethorpe,Oglethorpe,31068,32.2544,-84.0667,True
+105,United States,SAT,South Atlantic,SERC,GA,Georgia,Chatham,Port Wentworth,Port Wentworth,31407,32.1561,-81.1586,True
+106,United States,SAT,South Atlantic,SERC,GA,Georgia,Liberty,Riceboro,Riceboro,31323,31.741629,-81.407856,True
+107,United States,SAT,South Atlantic,SERC,GA,Georgia,Effingham,Rincon,Rincon,31326,32.331274,-81.201496,True
+108,United States,SAT,South Atlantic,SERC,GA,Georgia,Floyd,Rome,Rome,30165,34.2528,-85.3275,True
+109,United States,SAT,South Atlantic,SERC,GA,Georgia,Chatham,Savannah,Savannah,31402,32.100354,-81.124248,True
+110,United States,SAT,South Atlantic,SERC,GA,Georgia,Lowndes,Valdosta,Valdosta,31601,30.694444,-83.303056,True
+111,United States,PACN,Pacific Non-Contiguous,NAN,HI,Hawaii,Honolulu,Kapolei,Kapolei,96707,21.303229,-158.091438,True
+112,United States,WNC,West North Central,MRO,IA,Iowa,Osceola,Ashton,Ashton,51232,43.275,-95.809722,True
+113,United States,WNC,West North Central,MRO,IA,Iowa,Linn,Cedar Rapids,Cedar Rapids,52406,41.9221,-91.6875,True
+114,United States,WNC,West North Central,MRO,IA,Iowa,Clinton,Clinton,Clinton,52732,41.8206,-90.2097,True
+115,United States,WNC,West North Central,MRO,IA,Iowa,Adams,Corning,Corning,50841,40.966198,-94.795751,True
+116,United States,WNC,West North Central,MRO,IA,Iowa,Polk,Des Moines,Des Moines,50316,41.624438,-93.584515,True
+117,United States,WNC,West North Central,MRO,IA,Iowa,Dubuque,Dubuque,Dubuque,52001,42.5734,-90.6926,True
+118,United States,WNC,West North Central,MRO,IA,Iowa,Monroe,Eddyville,Eddyville,52553,41.1386,-92.6467,True
+119,United States,WNC,West North Central,NAN,IA,Iowa,Palo Alto,Emmetsburg,Emmetsburg,50536,43.091625,-94.643056,True
+120,United States,WNC,West North Central,MRO,IA,Iowa,Webster,Gowrie,Gowrie,50543,42.319817,-94.287353,True
+121,United States,WNC,West North Central,MRO,IA,Iowa,Worth,Hanlontown,Hanlontown,50444,43.29236,-93.392798,True
+122,United States,WNC,West North Central,MRO,IA,Iowa,Hamilton,Jewell,Jewell,50130,42.3284,-93.6623,True
+123,United States,WNC,West North Central,MRO,IA,Iowa,Lee,Keokuk,Keokuk,52632,40.389167,-91.394167,True
+124,United States,MTN,Mountain,WECC,ID,Idaho,Nez Perce,Lewiston,Lewiston,83501,46.423056,-116.976389,True
+125,United States,MTN,Mountain,WECC,ID,Idaho,Canyon,Nampa,Nampa,83651,43.6058,-116.5753,True
+126,United States,MTN,Mountain,WECC,ID,Idaho,Bannock,Pocatello,Pocatello,83204,42.908412,-112.52944,True
+127,United States,MTN,Mountain,WECC,ID,Idaho,Twin Falls,Twin Falls,Twin Falls,83301,42.5328,-114.4328,True
+128,United States,ENC,East North Central,RFC,IL,Illinois,Kane,Aurora,Aurora,60505,41.7697,-88.28,True
+129,United States,ENC,East North Central,RFC,IL,Illinois,Cook,Bedford Park,Bedford Park,60501,41.7775,-87.8233,True
+130,United States,ENC,East North Central,RFC,IL,Illinois,Kankakee,Bradley,Bradley,60915,41.1603,-87.8542,True
+131,United States,ENC,East North Central,RFC,IL,Illinois,Will,Channahon,Channahon,60410,41.4167,-88.1833,True
+132,United States,ENC,East North Central,SERC,IL,Illinois,Macon,Decatur,Decatur,62526,39.870074,-88.890756,True
+133,United States,ENC,East North Central,SERC,IL,Illinois,Madison,Granite City,Granite City,62040,38.6972,-90.1283,True
+134,United States,ENC,East North Central,RFC,IL,Illinois,Stephenson,Lena,Lena,61048,42.362222,-89.803611,True
+135,United States,ENC,East North Central,SERC,IL,Illinois,Peoria,Peoria,Peoria,61602,40.677188,-89.604911,True
+136,United States,ENC,East North Central,RFC,IL,Illinois,Winnebago,Rockford,Rockford,61105,42.3156,-89.0356,True
+137,United States,ENC,East North Central,RFC,IL,Illinois,Kane,South Elgin,South Elgin,60177,41.998889,-88.302222,True
+138,United States,ENC,East North Central,RFC,IL,Illinois,Mchenry,Woodstock,Woodstock,60098,42.2891,-88.413,True
+139,United States,ENC,East North Central,RFC,IN,Indiana,Madison,Alexandria,Alexandria,46001,40.294347,-85.654444,True
+140,United States,ENC,East North Central,RFC,IN,Indiana,Porter,Burns Harbor,Burns Harbor,46304,41.635,-87.1387,True
+141,United States,ENC,East North Central,RFC,IN,Indiana,Adams,Decatur,Decatur,46733,40.846525,-84.933264,True
+142,United States,ENC,East North Central,RFC,IN,Indiana,Lake,East Chicago,East Chicago,46312,41.6844,-87.4214,True
+143,United States,ENC,East North Central,RFC,IN,Indiana,Jasper,Fair Oaks,Fair Oaks,47943,41.086356,-87.256801,True
+144,United States,ENC,East North Central,RFC,IN,Indiana,Lake,Gary,Gary,46402,41.622426,-87.328936,True
+145,United States,ENC,East North Central,RFC,IN,Indiana,Elkhart,Goshen,Goshen,46526,41.536735,-85.927204,True
+146,United States,ENC,East North Central,RFC,IN,Indiana,Marion,Indianapolis,Indianapolis,46221,39.7475,-86.183056,True
+147,United States,ENC,East North Central,RFC,IN,Indiana,Tippecanoe,Lafayette,Lafayette,47905,40.376319,-86.843695,True
+148,United States,ENC,East North Central,RFC,IN,Indiana,Posey,Mount Vernon,Mount Vernon,47620,37.910278,-87.926111,True
+149,United States,ENC,East North Central,RFC,IN,Indiana,Wabash,North Manchester,North Manchester,46962,40.941967,-85.803585,True
+150,United States,ENC,East North Central,RFC,IN,Indiana,Jay,Portland,Portland,47371,40.414455,-85.025545,True
+151,United States,ENC,East North Central,RFC,IN,Indiana,Jasper,Rensselaer,Rensselaer,47978,41.032778,-87.0725,True
+152,United States,ENC,East North Central,RFC,IN,Indiana,White,Reynolds,Reynolds,47980,40.765611,-86.879682,True
+153,United States,ENC,East North Central,RFC,IN,Indiana,Shelby,Shelbyville,Shelbyville,46176,39.56,-85.822,True
+154,United States,ENC,East North Central,RFC,IN,Indiana,Lake,Whiting,Whiting,46394,41.6703,-87.4803,True
+155,United States,WNC,West North Central,MRO,KS,Kansas,Butler,El Dorado,El Dorado,67042,37.792778,-96.877222,True
+156,United States,WNC,West North Central,MRO,KS,Kansas,Finney,Garden City,Garden City,67846,37.9586,-100.8361,True
+157,United States,WNC,West North Central,MRO,KS,Kansas,Anderson,Garnett,Garnett,66032,38.2725,-95.240278,True
+158,United States,WNC,West North Central,MRO,KS,Kansas,Seward,Liberal,Liberal,67901,37.110556,-100.803611,True
+159,United States,WNC,West North Central,MRO,KS,Kansas,Rice,Lyons,Lyons,67554,38.286173,-98.192128,True
+160,United States,WNC,West North Central,MRO,KS,Kansas,Phillips,Phillipsburg,Phillipsburg,67611,39.761111,-99.305833,True
+161,United States,WNC,West North Central,MRO,KS,Kansas,Sedgwick,Wichita,Wichita,67215,37.581339,-97.424133,True
+162,United States,ESC,East South Central,SERC,KY,Kentucky,Marshall,Calvert City,Calvert City,42029,37.048333,-88.353889,True
+163,United States,ESC,East South Central,SERC,KY,Kentucky,Taylor,Campbellsville,Campbellsville,42718,37.3208,-85.3611,True
+164,United States,ESC,East South Central,SERC,KY,Kentucky,Hancock,Hawesville,Hawesville,42348,37.8948,-86.6854,True
+165,United States,WSC,West South Central,SERC,LA,Louisiana,East Baton Rouge,Baton Rouge,Baton Rouge,70821,30.4922,-91.1864,True
+166,United States,WSC,West South Central,SERC,LA,Louisiana,Plaquemines,Belle Chasse,Belle Chasse,70037,29.811956,-90.00843,True
+167,United States,WSC,West South Central,SERC,LA,Louisiana,Washington,Bogalusa,Bogalusa,70427,30.7811,-89.8575,True
+168,United States,WSC,West South Central,SERC,LA,Louisiana,Natchitoches,Campti,Campti,71411,31.905833,-93.1725,True
+169,United States,WSC,West South Central,SERC,LA,Louisiana,St Mary,Centerville,Centerville,70522,29.7336,-91.4431,True
+170,United States,WSC,West South Central,SERC,LA,Louisiana,St Bernard,Chalmette,Chalmette,70043,29.9383,-89.97,True
+171,United States,WSC,West South Central,SERC,LA,Louisiana,Red River,Coushatta,Coushatta,71019,32.003889,-93.391111,True
+172,United States,WSC,West South Central,SERC,LA,Louisiana,Beauregard,Deridder,Deridder,70634,30.8606,-93.3756,True
+173,United States,WSC,West South Central,SERC,LA,Louisiana,Acadia,Eunice,Eunice,70535,30.461,-92.532,True
+174,United States,WSC,West South Central,SERC,LA,Louisiana,St Mary,Franklin,Franklin,70538,29.777,-91.736,True
+175,United States,WSC,West South Central,SERC,LA,Louisiana,Ascension,Geismar,Geismar,70734,30.209,-90.9921,True
+176,United States,WSC,West South Central,SERC,LA,Louisiana,St James,Gramercy,Gramercy,70052,30.054,-90.6693,True
+177,United States,WSC,West South Central,SERC,LA,Louisiana,Jefferson,Grand Isle,Grand Isle,70358,29.252062,-89.9721,True
+178,United States,WSC,West South Central,SERC,LA,Louisiana,St Charles,Hahnville,Hahnville,70057,29.9888,-90.4599,True
+179,United States,WSC,West South Central,SERC,LA,Louisiana,Jackson,Hodge,Hodge,71247,32.2752,-92.7277,True
+180,United States,WSC,West South Central,SERC,LA,Louisiana,Iberia,Jeanerette,Jeanerette,70544,29.903611,-91.725556,True
+181,United States,WSC,West South Central,SERC,LA,Louisiana,Calcasieu,Lake Charles,Lake Charles,70602,30.221,-93.2826,True
+182,United States,WSC,West South Central,SERC,LA,Louisiana,Desoto,Mansfield,Mansfield,71052,32.1575,-93.5562,True
+183,United States,WSC,West South Central,SERC,LA,Louisiana,Iberville,Plaquemine,Plaquemine,70765,30.3217,-91.2347,True
+184,United States,WSC,West South Central,SERC,LA,Louisiana,West Baton Rouge,Port Allen,Port Allen,70767,30.477,-91.211,True
+185,United States,WSC,West South Central,SERC,LA,Louisiana,West Feliciana,St. Francisville,St. Francisville,70775,30.7108,-91.3236,True
+186,United States,WSC,West South Central,SERC,LA,Louisiana,Calcasieu,Sulphur,Sulphur,70663,30.1826,-93.3234,True
+187,United States,WSC,West South Central,SERC,LA,Louisiana,St Charles,Taft,Taft,70057,29.9861,-90.4414,True
+188,United States,WSC,West South Central,SERC,LA,Louisiana,Ouachita,West Monroe,West Monroe,71291,32.486787,-92.149597,True
+189,United States,WSC,West South Central,SERC,LA,Louisiana,Calcasieu,Westlake,Westlake,70669,30.196571,-93.32197,True
+190,United States,NEW,New England,NPCC,MA,Massachusetts,Essex,Beverly,Beverly,01915,42.579489,-70.910778,True
+191,United States,NEW,New England,NPCC,MA,Massachusetts,Suffolk,Boston,Boston,02127,42.3436,-71.0559,True
+192,United States,NEW,New England,NPCC,MA,Massachusetts,Suffolk,Chelsea,Chelsea,02150,42.393622,-71.046617,True
+193,United States,NEW,New England,NPCC,MA,Massachusetts,,,City Unavailable,,,,False
+194,United States,NEW,New England,NPCC,MA,Massachusetts,Franklin,Erving,Erving,01344,42.5983,-72.3875,True
+195,United States,NEW,New England,NPCC,MA,Massachusetts,Middlesex,Groton,Groton,01450,42.61343,-71.633767,True
+196,United States,NEW,New England,NPCC,MA,Massachusetts,Hampden,Springfield,Springfield,01151,42.156898,-72.524153,True
+197,United States,NEW,New England,NPCC,MA,Massachusetts,Worcester,Worcester,Worcester,01615,42.299,-71.804,True
+198,United States,SAT,South Atlantic,RFC,MD,Maryland,Baltimore City,Baltimore,Baltimore,21230,39.2744,-76.5956,True
+199,United States,SAT,South Atlantic,RFC,MD,Maryland,Howard,Jessup,Jessup,20794,39.1578,-76.78042,True
+200,United States,NEW,New England,NPCC,ME,Maine,Washington,Baileyville,Baileyville,04694,45.1554,-67.4012,True
+201,United States,NEW,New England,NPCC,ME,Maine,Franklin,Jay,Jay,04239,44.506315,-70.242312,True
+202,United States,NEW,New England,NPCC,ME,Maine,Aroostook,Madawaska,Madawaska,04756,47.358139,-68.330855,True
+203,United States,NEW,New England,NPCC,ME,Maine,Penobscot,Old Town,Old Town,04468,44.918063,-68.63554,True
+204,United States,NEW,New England,NPCC,ME,Maine,Oxford,Rumford,Rumford,04276,44.546503,-70.544286,True
+205,United States,NEW,New England,NPCC,ME,Maine,Waldo,Searsmont,Searsmont,04973,44.3331,-69.2019,True
+206,United States,NEW,New England,NPCC,ME,Maine,Somerset,Skowhegan,Skowhegan,04976,44.703467,-69.647441,True
+207,United States,ENC,East North Central,RFC,MI,Michigan,Calhoun,Albion,Albion,49224,42.256111,-84.788333,True
+208,United States,ENC,East North Central,RFC,MI,Michigan,Alpena,Alpena,Alpena,49707,45.069929,-83.408182,True
+209,United States,ENC,East North Central,RFC,MI,Michigan,Calhoun,Battle Creek,Battle Creek,49037,42.3221,-85.2043,True
+210,United States,ENC,East North Central,RFC,MI,Michigan,Tuscola,Caro,Caro,48723,43.472885,-83.411763,True
+211,United States,ENC,East North Central,RFC,MI,Michigan,Sanilac,Croswell,Croswell,48422,43.266389,-82.619167,True
+212,United States,ENC,East North Central,RFC,MI,Michigan,Delta,Escanaba,Escanaba,49829,45.8044,-87.0891,True
+213,United States,ENC,East North Central,RFC,MI,Michigan,Manistee,Filer City,Filer City,49634,44.213333,-86.286667,True
+214,United States,ENC,East North Central,RFC,MI,Michigan,Osceola,Hersey,Hersey,49639,43.834167,-85.355833,True
+215,United States,ENC,East North Central,RFC,MI,Michigan,Alger,Munising,Munising,49862,46.4094,-86.6443,True
+216,United States,ENC,East North Central,RFC,MI,Michigan,Muskegon,Muskegon,Muskegon,49442,43.216639,-86.214444,True
+217,United States,ENC,East North Central,RFC,MI,Michigan,Dickinson,Norway,Norway,49870,45.7956,-87.9556,True
+218,United States,ENC,East North Central,RFC,MI,Michigan,Allegan,Otsego,Otsego,49078,42.4628,-85.6961,True
+219,United States,ENC,East North Central,RFC,MI,Michigan,St Clair,Port Huron,Port Huron,48060,42.9896,-82.4379,True
+220,United States,ENC,East North Central,RFC,MI,Michigan,Huron,Sebewaing,Sebewaing,48759,43.741111,-83.447222,True
+221,United States,ENC,East North Central,RFC,MI,Michigan,St Clair,St. Clair,St. Clair,48079,42.8183,-82.4856,True
+222,United States,WNC,West North Central,MRO,MN,Minnesota,Carlton,Cloquet,Cloquet,55720,46.7243,-92.4298,True
+223,United States,WNC,West North Central,MRO,MN,Minnesota,Polk,Crookston,Crookston,56716,47.76468,-96.633375,True
+224,United States,WNC,West North Central,MRO,MN,Minnesota,Dakota,Eagan,Eagan,55123,44.8196,-93.1156,True
+225,United States,WNC,West North Central,MRO,MN,Minnesota,Polk,East Grand Forks,East Grand Forks,56721,47.927202,-97.007153,True
+226,United States,WNC,West North Central,MRO,MN,Minnesota,Koochiching,International Falls,International Falls,56649,48.6067,-93.4066,True
+227,United States,WNC,West North Central,MRO,MN,Minnesota,Blue Earth,Lake Crystal,Lake Crystal,56055,44.093333,-94.276667,True
+228,United States,WNC,West North Central,MRO,MN,Minnesota,Blue Earth,Mankato,Mankato,56001,44.187066,-93.99242,True
+229,United States,WNC,West North Central,MRO,MN,Minnesota,Clay,Moorhead,Moorhead,56560,46.9026,-96.76112,True
+230,United States,WNC,West North Central,MRO,MN,Minnesota,Renville,Renville,Renville,56284,44.796405,-95.179787,True
+231,United States,WNC,West North Central,MRO,MN,Minnesota,Dakota,Rosemount,Rosemount,55068,44.45483,-93.02119,True
+232,United States,WNC,West North Central,SERC,MO,Missouri,St Louis City,St. Louis,St. Louis,63118,38.597755,-90.210671,True
+233,United States,ESC,East South Central,SERC,MS,Mississippi,Lowndes,Columbus,Columbus,39703,33.3602,-88.46,True
+234,United States,ESC,East South Central,SERC,MS,Mississippi,Lawrence,Monticello,Monticello,39654,31.6285,-90.0809,True
+235,United States,ESC,East South Central,SERC,MS,Mississippi,Perry,New Augusta,New Augusta,39462,31.2434,-89.0456,True
+236,United States,ESC,East South Central,SERC,MS,Mississippi,Smith,Taylorsville,Taylorsville,39168,31.837173,-89.4635,True
+237,United States,ESC,East South Central,SERC,MS,Mississippi,Warren,Vicksburg,Vicksburg,39181,32.5292,-90.7742,True
+238,United States,ESC,East South Central,SERC,MS,Mississippi,Yazoo,Yazoo City,Yazoo City,39194,32.90411,-90.3781,True
+239,United States,MTN,Mountain,WECC,MT,Montana,Yellowstone,Billings,Billings,59101,45.765346,-108.499232,True
+240,United States,MTN,Mountain,MRO,MT,Montana,,,City Unavailable,,,,False
+241,United States,MTN,Mountain,WECC,MT,Montana,Flathead,Columbia Falls,Columbia Falls,59912,48.3877,-114.2409,True
+242,United States,SAT,South Atlantic,SERC,NC,North Carolina,Beaufort,Aurora,Aurora,27806,35.376266,-76.779864,True
+243,United States,SAT,South Atlantic,SERC,NC,North Carolina,,,City Unavailable,,,,False
+244,United States,SAT,South Atlantic,SERC,NC,North Carolina,Pitt,Greenville,Greenville,27835,35.665961,-77.35744,True
+245,United States,SAT,South Atlantic,SERC,NC,North Carolina,Lenoir,Kinston,Kinston,28504,35.268333,-77.659167,True
+246,United States,SAT,South Atlantic,SERC,NC,North Carolina,Craven,New Bern,New Bern,28563,35.212,-77.1144,True
+247,United States,SAT,South Atlantic,SERC,NC,North Carolina,Martin,Plymouth,Plymouth,27962,35.8628,-76.7831,True
+248,United States,SAT,South Atlantic,SERC,NC,North Carolina,Columbus,Riegelwood,Riegelwood,28456,34.3533,-78.2137,True
+249,United States,SAT,South Atlantic,SERC,NC,North Carolina,Halifax,Roanoke Rapids,Roanoke Rapids,27870,36.4769,-77.6414,True
+250,United States,SAT,South Atlantic,SERC,NC,North Carolina,Cleveland,Shelby,Shelby,28150,35.3264,-81.6292,True
+251,United States,SAT,South Atlantic,SERC,NC,North Carolina,Brunswick,Southport,Southport,28461,33.9397,-77.9905,True
+252,United States,SAT,South Atlantic,SERC,NC,North Carolina,Bladen,Tar Heel,Tar Heel,28392,34.74625,-78.807292,True
+253,United States,SAT,South Atlantic,SERC,NC,North Carolina,Duplin,Warsaw,Warsaw,28398,34.9944,-78.1583,True
+254,United States,SAT,South Atlantic,SERC,NC,North Carolina,Wilson,Wilson,Wilson,27893,35.694344,-77.91919,True
+255,United States,SAT,South Atlantic,SERC,NC,North Carolina,Forsyth,Winston-Salem,Winston-Salem,27107,36.033761,-80.227404,True
+256,United States,WNC,West North Central,MRO,ND,North Dakota,Pembina,Drayton,Drayton,58225,48.593158,-97.17608,True
+257,United States,WNC,West North Central,MRO,ND,North Dakota,Ransom,Enderlin,Enderlin,58027,46.6144,-97.5765,True
+258,United States,WNC,West North Central,MRO,ND,North Dakota,Traill,Hillsboro,Hillsboro,58045,47.437562,-97.06311,True
+259,United States,WNC,West North Central,MRO,ND,North Dakota,Morton,Mandan,Mandan,58554,46.8492,-100.8808,True
+260,United States,WNC,West North Central,MRO,NE,Nebraska,Platte,Columbus,Columbus,68601,41.416442,-97.286328,True
+261,United States,WNC,West North Central,MRO,NE,Nebraska,Lancaster,Lincoln,Lincoln,68507,40.866463,-96.614486,True
+262,United States,WNC,West North Central,MRO,NE,Nebraska,Scotts Bluff,Scottsbluff,Scottsbluff,69361,41.85887,-103.63438,True
+263,United States,NEW,New England,NPCC,NH,New Hampshire,Rockingham,Hampton,Hampton,03842,42.9383,-70.8406,True
+264,United States,MAT,Middle Atlantic,RFC,NJ,New Jersey,Burlington,Burlington,Burlington,08016,40.108316,-74.826404,True
+265,United States,MAT,Middle Atlantic,RFC,NJ,New Jersey,Warren,Hackettstown,Hackettstown,07840,40.8625,-74.825,True
+266,United States,MAT,Middle Atlantic,RFC,NJ,New Jersey,Union,Linden,Linden,07036,40.637554,-74.221219,True
+267,United States,MAT,Middle Atlantic,RFC,NJ,New Jersey,Middlesex,New Brunswick,New Brunswick,08903,40.475724,-74.446199,True
+268,United States,MAT,Middle Atlantic,RFC,NJ,New Jersey,Essex,Nutley,Nutley,07110,40.8359,-74.155,True
+269,United States,MAT,Middle Atlantic,RFC,NJ,New Jersey,Gloucester,Paulsboro,Paulsboro,08066,39.84,-75.2583,True
+270,United States,MAT,Middle Atlantic,RFC,NJ,New Jersey,Union,Rahway,Rahway,07065,40.615616,-74.26529,True
+271,United States,MTN,Mountain,WECC,NM,New Mexico,Grant,Hurley,Hurley,88043,32.6956,-108.1225,True
+272,United States,MTN,Mountain,WECC,NV,Nevada,Storey,Mccarran,Mccarran,89434,39.5603,-119.5108,True
+273,United States,MAT,Middle Atlantic,NPCC,NY,New York,Queens,Flushing,Flushing,11354,40.775397,-73.830918,True
+274,United States,MAT,Middle Atlantic,NPCC,NY,New York,Warren,Glen Falls,Glen Falls,12801,43.3084,-73.6376,True
+275,United States,MAT,Middle Atlantic,NPCC,NY,New York,Genesee,Oakfield,Oakfield,14125,43.0647,-78.2972,True
+276,United States,MAT,Middle Atlantic,NPCC,NY,New York,Wayne,Ontario,Ontario,14519,43.22731,-77.364092,True
+277,United States,MAT,Middle Atlantic,NPCC,NY,New York,Rockland,Pearl River,Pearl River,10965,41.0772,-74.0181,True
+278,United States,MAT,Middle Atlantic,NPCC,NY,New York,Monroe,Rochester,Rochester,14652,43.1989,-77.6319,True
+279,United States,MAT,Middle Atlantic,NPCC,NY,New York,Essex,Ticonderoga,Ticonderoga,12883,43.891437,-73.396998,True
+280,United States,ENC,East North Central,RFC,OH,Ohio,Ross,Chillicothe,Chillicothe,45601,39.324611,-82.974039,True
+281,United States,ENC,East North Central,RFC,OH,Ohio,Hamilton,Cincinnati,Cincinnati,45217,39.175,-84.5042,True
+282,United States,ENC,East North Central,RFC,OH,Ohio,Cuyahoga,Cleveland,Cleveland,44105,41.4739,-81.6728,True
+283,United States,ENC,East North Central,RFC,OH,Ohio,Seneca,Fostoria,Fostoria,44830,41.1718,-83.3777,True
+284,United States,ENC,East North Central,RFC,OH,Ohio,Putnam,Leipsic,Leipsic,45856,41.12055,-83.97062,True
+285,United States,ENC,East North Central,RFC,OH,Ohio,Richland,Mansfield,Mansfield,44906,40.776111,-82.568611,True
+286,United States,ENC,East North Central,RFC,OH,Ohio,Marion,Marion,Marion,43302,40.622,-83.157,True
+287,United States,ENC,East North Central,RFC,OH,Ohio,Lucas,Oregon,Oregon,43616,41.6325,-83.5042,True
+288,United States,ENC,East North Central,RFC,OH,Ohio,Wayne,Rittman,Rittman,44270,40.9692,-81.7756,True
+289,United States,ENC,East North Central,RFC,OH,Ohio,Trumbull,Warren,Warren,44482,41.2119,-80.8176,True
+290,United States,WSC,West South Central,MRO,OK,Oklahoma,Woods,Alva,Alva,73717,36.651,-98.7656,True
+291,United States,WSC,West South Central,MRO,OK,Oklahoma,Canadian,Calumet,Calumet,73014,35.5331,-98.1011,True
+292,United States,WSC,West South Central,MRO,OK,Oklahoma,Muskogee,Muskogee,Muskogee,74403,35.7322,-95.2939,True
+293,United States,WSC,West South Central,MRO,OK,Oklahoma,Mccurtain,Valliant,Valliant,74764,33.9961,-95.1114,True
+294,United States,PACC,Pacific Contiguous,WECC,OR,Oregon,Clatsop,Clatskanie,Clatskanie,97016,46.153955,-123.40658,True
+295,United States,PACC,Pacific Contiguous,WECC,OR,Oregon,Douglas,Dillard,Dillard,97432,43.0895,-123.4156,True
+296,United States,PACC,Pacific Contiguous,WECC,OR,Oregon,Lane,Eugene,Eugene,97440,44.116306,-123.179007,True
+297,United States,PACC,Pacific Contiguous,WECC,OR,Oregon,Linn,Lyons,Lyons,97358,44.770792,-122.611974,True
+298,United States,PACC,Pacific Contiguous,WECC,OR,Oregon,Douglas,Roseburg,Roseburg,97471,43.2898,-123.361638,True
+299,United States,PACC,Pacific Contiguous,WECC,OR,Oregon,Lane,Springfield,Springfield,97478,44.0569,-122.9555,True
+300,United States,PACC,Pacific Contiguous,WECC,OR,Oregon,Lincoln,Toledo,Toledo,97391,44.611944,-123.931944,True
+301,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,Cumberland,Carlisle,Carlisle,17015,40.126389,-77.164444,True
+302,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,Delaware,Chester,Chester,19013,39.843743,-75.358801,True
+303,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,Allegheny,Clairton,Clairton,15025,40.3097,-79.8819,True
+304,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,Allegheny,Dravosburg,Dravosburg,15034,40.3925,-79.8564,True
+305,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,Mercer,Grove City,Grove City,16127,41.1694,-80.1055,True
+306,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,Elk,Johnsonburg,Johnsonburg,15845,41.491466,-78.675759,True
+307,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,Lancaster,Leola,Leola,17540,40.086463,-76.17603,True
+308,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,Wyoming,Mehoopany,Mehoopany,18629,41.574259,-76.043233,True
+309,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,Dauphin,Middletown,Middletown,17057,40.229379,-76.75007,True
+310,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,Beaver,Monaca,Monaca,15061,40.671667,-80.336389,True
+311,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,Allegheny,Monroeville,Monroeville,15146,40.442222,-79.731111,True
+312,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,Lancaster,Mount Joy,Mount Joy,17552,40.10846,-76.476728,True
+313,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,Philadelphia,Philadelphia,Philadelphia,19135,40.013993,-75.05283,True
+314,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,York,Spring Grove,Spring Grove,17362,39.870935,-76.868117,True
+315,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,Montgomery,West Point,West Point,19486,40.217963,-75.298823,True
+316,United States,MAT,Middle Atlantic,RFC,PA,Pennsylvania,Bradford,Wyalusing,Wyalusing,18853,41.814444,-76.2875,True
+317,United States,NEW,New England,NPCC,RI,Rhode Island,Washington,North Kingstown,North Kingstown,02852,41.593802,-71.427609,True
+318,United States,SAT,South Atlantic,SERC,SC,South Carolina,Marlboro,Bennettsville,Bennettsville,29512,34.605,-79.785,True
+319,United States,SAT,South Atlantic,SERC,SC,South Carolina,Richland,Eastover,Eastover,29044,33.8872,-80.6397,True
+320,United States,SAT,South Atlantic,SERC,SC,South Carolina,Florence,Florence,Florence,29501,34.1497,-79.5606,True
+321,United States,SAT,South Atlantic,SERC,SC,South Carolina,Georgetown,Georgetown,Georgetown,29440,33.360185,-79.302573,True
+322,United States,SAT,South Atlantic,SERC,SC,South Carolina,Spartanburg,Greer,Greer,29651,34.894167,-82.178333,True
+323,United States,SAT,South Atlantic,SERC,SC,South Carolina,Darlington,Hartsville,Hartsville,29550,34.385278,-80.067778,True
+324,United States,SAT,South Atlantic,SERC,SC,South Carolina,Kershaw,Lugoff,Lugoff,29078,34.2338,-80.6558,True
+325,United States,WNC,West North Central,MRO,SD,South Dakota,Turner,Chancellor,Chancellor,57015,43.3705,-96.9598,True
+326,United States,WNC,West North Central,MRO,SD,South Dakota,Lincoln,Hudson,Hudson,57034,43.096898,-96.476983,True
+327,United States,WNC,West North Central,MRO,SD,South Dakota,Davison,Mitchell,Mitchell,57301,43.80237,-98.10182,True
+328,United States,ESC,East South Central,SERC,TN,Tennessee,Mcminn,Calhoun,Calhoun,37309,35.2964,-84.7569,True
+329,United States,ESC,East South Central,SERC,TN,Tennessee,Hardin,Counce,Counce,38326,35.0471,-88.2661,True
+330,United States,ESC,East South Central,SERC,TN,Tennessee,Sullivan,Kingsport,Kingsport,37662,36.5219,-82.5431,True
+331,United States,ESC,East South Central,SERC,TN,Tennessee,Loudon,Loudon,Loudon,37774,35.735092,-84.319301,True
+332,United States,WSC,West South Central,TRE,TX,Texas,Brazoria,Alvin,Alvin,77512,29.2293,-95.1952,True
+333,United States,WSC,West South Central,TRE,TX,Texas,Harris,Baytown,Baytown,77522,29.759124,-95.009648,True
+334,United States,WSC,West South Central,SERC,TX,Texas,Jefferson,Beaumont,Beaumont,77701,30.0636,-94.0753,True
+335,United States,WSC,West South Central,TRE,TX,Texas,Nueces,Bishop,Bishop,78343,27.5697,-97.8228,True
+336,United States,WSC,West South Central,MRO,TX,Texas,Hutchinson,Borger,Borger,79007,35.6647,-101.4354,True
+337,United States,WSC,West South Central,TRE,TX,Texas,Wise,Bridgeport,Bridgeport,76426,33.195763,-97.802547,True
+338,United States,WSC,West South Central,TRE,TX,Texas,Nueces,Corpus Christi,Corpus Christi,78409,27.8322,-97.5281,True
+339,United States,WSC,West South Central,TRE,TX,Texas,Harris,Deer Park,Deer Park,77536,29.723185,-95.128856,True
+340,United States,WSC,West South Central,MRO,TX,Texas,Yoakum,Denver City,Denver City,79323,33.009944,-102.756945,True
+341,United States,WSC,West South Central,WECC,TX,Texas,El Paso,El Paso,El Paso,79915,31.764458,-106.391314,True
+342,United States,WSC,West South Central,TRE,TX,Texas,Jasper,Evadale,Evadale,77615,30.3419,-94.0656,True
+343,United States,WSC,West South Central,TRE,TX,Texas,Brazoria,Feeeport,Feeeport,77541,29.002,-95.394,True
+344,United States,WSC,West South Central,TRE,TX,Texas,Brazoria,Freeport,Freeport,77541,28.991289,-95.407481,True
+345,United States,WSC,West South Central,TRE,TX,Texas,San Patricio,Houston,Houston,77046,27.882778,-97.242778,True
+346,United States,WSC,West South Central,MRO,TX,Texas,Harrison,Marshall,Marshall,75671,32.574722,-94.373889,True
+347,United States,WSC,West South Central,TRE,TX,Texas,Chambers,Mont Belvieu,Mont Belvieu,77580,29.8247,-94.9197,True
+348,United States,WSC,West South Central,SERC,TX,Texas,Orange,Orange,Orange,77631,30.0552,-93.7579,True
+349,United States,WSC,West South Central,TRE,TX,Texas,Harris,Pasadena,Pasadena,77507,29.6225,-95.0458,True
+350,United States,WSC,West South Central,TRE,TX,Texas,Calhoun,Point Comfort,Point Comfort,77978,28.6917,-96.5417,True
+351,United States,WSC,West South Central,SERC,TX,Texas,Jefferson,Port Arthur,Port Arthur,77640,29.888462,-93.950984,True
+352,United States,WSC,West South Central,TRE,TX,Texas,Calhoun,Port Lavaca,Port Lavaca,77979,28.513929,-96.794154,True
+353,United States,WSC,West South Central,SERC,TX,Texas,Jefferson,Port Neeches,Port Neeches,77651,29.963502,-93.929737,True
+354,United States,WSC,West South Central,MRO,TX,Texas,Cass,Queen City,Queen City,75572,33.2553,-94.0696,True
+355,United States,WSC,West South Central,TRE,TX,Texas,Hidalgo,Santa Rosa,Santa Rosa,78593,26.269683,-97.867012,True
+356,United States,WSC,West South Central,TRE,TX,Texas,Calhoun,Seadrift,Seadrift,77983,28.5105,-96.7706,True
+357,United States,WSC,West South Central,TRE,TX,Texas,Coke,Silver,Silver,76949,32.05,-100.6917,True
+358,United States,WSC,West South Central,TRE,TX,Texas,Scurry,Snyder,Snyder,79549,32.747058,-100.954661,True
+359,United States,WSC,West South Central,TRE,TX,Texas,Galveston,Texas City,Texas City,77590,29.378097,-94.932773,True
+360,United States,WSC,West South Central,TRE,TX,Texas,Victoria,Victoria,Victoria,77905,28.675088,-96.956014,True
+361,United States,WSC,West South Central,TRE,TX,Texas,Wichita,Wichita Falls,Wichita Falls,76305,34.003489,-98.553539,True
+362,United States,MTN,Mountain,WECC,UT,Utah,Salt Lake,Magna,Magna,84044,40.7119,-112.1225,True
+363,United States,MTN,Mountain,WECC,UT,Utah,Tooele,Rowley,Rowley,84029,40.913333,-112.733889,True
+364,United States,MTN,Mountain,WECC,UT,Utah,Salt Lake,Salt Lake City,Salt Lake City,84103,40.7931,-111.9038,True
+365,United States,SAT,South Atlantic,RFC,VA,Virginia,Bedford,Big Island,Big Island,24526,37.534,-79.357,True
+366,United States,SAT,South Atlantic,SERC,VA,Virginia,Chesterfield,Chester,Chester,23836,37.3389,-77.2806,True
+367,United States,SAT,South Atlantic,SERC,VA,Virginia,Alleghany,Covington,Covington,24426,37.799722,-79.9947,True
+368,United States,SAT,South Atlantic,SERC,VA,Virginia,Rockingham,Elkton,Elkton,22827,38.3836,-78.6528,True
+369,United States,SAT,South Atlantic,SERC,VA,Virginia,Isle Of Wight,Franklin,Franklin,23851,36.6803,-76.9128,True
+370,United States,SAT,South Atlantic,SERC,VA,Virginia,Hopewell City,Hopewell,Hopewell,23860,37.2914,-77.2816,True
+371,United States,SAT,South Atlantic,RFC,VA,Virginia,Giles,Narrows,Narrows,24124,37.3439,-80.765,True
+372,United States,SAT,South Atlantic,RFC,VA,Virginia,Montgomery,Radford,Radford,24141,37.180441,-80.542767,True
+373,United States,SAT,South Atlantic,SERC,VA,Virginia,King William,West Point,West Point,23181,37.5392,-76.8053,True
+374,United States,SAT,South Atlantic,RFC,VA,Virginia,Frederick,Winchester,Winchester,22602,39.132519,-78.187474,True
+375,United States,PACC,Pacific Contiguous,WECC,WA,Washington,Grays Harbor,Aberdeen,Aberdeen,98520,46.9728,-123.7739,True
+376,United States,PACC,Pacific Contiguous,WECC,WA,Washington,Skagit,Anacortes,Anacortes,98221,48.4708,-122.56,True
+377,United States,PACC,Pacific Contiguous,WECC,WA,Washington,,,City Unavailable,,,,False
+378,United States,PACC,Pacific Contiguous,WECC,WA,Washington,Grays Harbor,Cosmopolis,Cosmopolis,98537,46.954071,-123.761086,True
+379,United States,PACC,Pacific Contiguous,WECC,WA,Washington,Snohomish,Darrington,Darrington,98241,48.269737,-121.599979,True
+380,United States,PACC,Pacific Contiguous,WECC,WA,Washington,Cowlitz,Longview,Longview,98632,46.103887,-122.918429,True
+381,United States,PACC,Pacific Contiguous,WECC,WA,Washington,Skagit,Mt Vernon,Mt Vernon,98273,48.4481,-122.4331,True
+382,United States,PACC,Pacific Contiguous,WECC,WA,Washington,Clallam,Port Angeles,Port Angeles,98363,48.134722,-123.465556,True
+383,United States,PACC,Pacific Contiguous,WECC,WA,Washington,Jefferson,Port Townsend,Port Townsend,98368,48.0931,-122.7958,True
+384,United States,ENC,East North Central,RFC,WI,Wisconsin,Outagamie,Combined Locks,Combined Locks,54113,44.2717,-88.3011,True
+385,United States,ENC,East North Central,MRO,WI,Wisconsin,Brown,Green Bay,Green Bay,54304,44.4936,-88.0303,True
+386,United States,ENC,East North Central,MRO,WI,Wisconsin,Outagamie,Kaukauna,Kaukauna,54130,44.2826,-88.2534,True
+387,United States,ENC,East North Central,MRO,WI,Wisconsin,Marathon,Mosinee,Mosinee,54455,44.7881,-89.6917,True
+388,United States,ENC,East North Central,MRO,WI,Wisconsin,Wood,Nekoosa,Nekoosa,54457,44.3142,-89.8964,True
+389,United States,ENC,East North Central,MRO,WI,Wisconsin,Oneida,Rhinelander,Rhinelander,54501,45.6394,-89.4205,True
+390,United States,ENC,East North Central,RFC,WI,Wisconsin,Portage,Stevens Point,Stevens Point,54481,44.3528,-89.5836,True
+391,United States,ENC,East North Central,RFC,WI,Wisconsin,Racine,Sturtevant,Sturtevant,53177,42.709444,-87.885278,True
+392,United States,ENC,East North Central,MRO,WI,Wisconsin,Lincoln,Tomahawk,Tomahawk,54487,45.4431,-89.7342,True
+393,United States,ENC,East North Central,MRO,WI,Wisconsin,Wood,Wisconsin Rapids,Wisconsin Rapids,54494,44.43,-89.78,True
+394,United States,SAT,South Atlantic,RFC,WV,West Virginia,Marshall,New Martinsville,New Martinsville,26155,39.7475,-80.8547,True
+395,United States,MTN,Mountain,WECC,WY,Wyoming,Sweetwater,Green River,Green River,82935,41.621667,-109.811944,True
+396,United States,MTN,Mountain,WECC,WY,Wyoming,Lincoln,Kemmerer,Kemmerer,83101,41.8805,-110.0904,True
+397,United States,MTN,Mountain,WECC,WY,Wyoming,Park,Powell,Powell,82435,44.9806,-108.8428,True
+398,United States,MTN,Mountain,WECC,WY,Wyoming,Fremont,Riverton,Riverton,82501,42.7527,-108.1697,True
+399,United States,MTN,Mountain,WECC,WY,Wyoming,Sweetwater,Rock Springs,Rock Springs,82901,41.5417,-109.1328,True
+400,United States,MTN,Mountain,WECC,WY,Wyoming,Carbon,Sinclair,Sinclair,82334,41.77952,-107.10972,True

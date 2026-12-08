@@ -1,0 +1,49 @@
+application_name,fuel_code,fuel_name,fuel_category,energy_mmbtu,share_within_application_pct,energy_gwh_t
+Combined-Cycle Combustion Turbine (CT),NG,Natural Gas,Natural Gas,1282861452.0,98.94719031392468,375969.488599092
+Combined-Cycle Combustion Turbine (CT),OG,Other Process Gas,Process & Other Gases,12326819.0,0.9507683808386057,3612.633171149
+Combined-Cycle Combustion Turbine (CT),WO,Waste / Other Oil,Petroleum & Fuel Oil,1322205.0,0.10198176082464655,387.499941555
+Combined-Cycle Combustion Turbine (CT),DFO,"Distillate Fuel Oil (No. 1, 2 & 4)",Petroleum & Fuel Oil,772.0,5.9544412066681894e-05,0.226250812
+Combined-Cycle Steam / HRSG (CA),OG,Other Process Gas,Process & Other Gases,137534212.0,72.47840169724431,40307.289045052
+Combined-Cycle Steam / HRSG (CA),NG,Natural Gas,Natural Gas,52148670.0,27.481542208836252,15283.26286557
+Combined-Cycle Steam / HRSG (CA),DFO,"Distillate Fuel Oil (No. 1, 2 & 4)",Petroleum & Fuel Oil,76010.0,0.040056093919435404,22.27632671
+Combustion Gas Turbine (GT),NG,Natural Gas,Natural Gas,1416695684.0,93.0791836074374,415192.420805564
+Combustion Gas Turbine (GT),OG,Other Process Gas,Process & Other Gases,95720095.0,6.288964100088521,28052.783961745
+Combustion Gas Turbine (GT),WO,Waste / Other Oil,Petroleum & Fuel Oil,5607261.0,0.36840606070048776,1643.325588531
+Combustion Gas Turbine (GT),LFG,Landfill Gas,Biomass,3570877.0,0.23461235865710112,1046.520493267
+Combustion Gas Turbine (GT),DFO,"Distillate Fuel Oil (No. 1, 2 & 4)",Petroleum & Fuel Oil,284921.0,0.018719767676383118,83.502082391
+Combustion Gas Turbine (GT),OBG,Other Biomass Gas,Biomass,153940.0,0.010114105440112932,45.11534974
+Fuel Cell System (FC),NG,Natural Gas,Natural Gas,2748410.0,82.06423464720032,805.47926711
+Fuel Cell System (FC),LFG,Landfill Gas,Biomass,600686.0,17.93576535279968,176.043646706
+Internal Combustion Engine (IC),NG,Natural Gas,Natural Gas,24430558.0,82.60006348192259,7159.888063618
+Internal Combustion Engine (IC),DFO,"Distillate Fuel Oil (No. 1, 2 & 4)",Petroleum & Fuel Oil,2341207.0,7.915654109264371,686.139876697
+Internal Combustion Engine (IC),OBG,Other Biomass Gas,Biomass,2160596.0,7.305005753809963,633.208030316
+Internal Combustion Engine (IC),LFG,Landfill Gas,Biomass,609068.0,2.059267556017658,178.500167828
+Internal Combustion Engine (IC),OG,Other Process Gas,Process & Other Gases,33091.0,0.11188114085156388,9.698012461
+Internal Combustion Engine (IC),OBL,Other Biomass Liquids,Biomass,2404.0,0.008127958133847861,0.704542684
+Other Thermal Combustion Unit (OT),PC,Petroleum Coke,Petroleum & Fuel Oil,19513032.0,55.783645004248726,5718.703801272
+Other Thermal Combustion Unit (OT),OTH,Other Fuel,Other Thermal Fuels,15130709.0,43.25550737161664,4434.372017339
+Other Thermal Combustion Unit (OT),WH,Waste Heat (Non-Fuel Thermal Recovery),Other Thermal Fuels,336103.0,0.9608476241346302,98.502042313
+Steam Turbine / Boiler System (ST),BLQ,Black Liquor,Biomass,1874953202.0,35.229290220296065,549494.409863342
+Steam Turbine / Boiler System (ST),NG,Natural Gas,Natural Gas,1487985572.0,27.958391443415476,436085.419571612
+Steam Turbine / Boiler System (ST),WDS,Wood / Wood Waste Solids,Biomass,725864093.0,13.638568026930933,212729.715599603
+Steam Turbine / Boiler System (ST),OG,Other Process Gas,Process & Other Gases,300418770.0,5.644695571422787,88044.02934267
+Steam Turbine / Boiler System (ST),SUB,Subbituminous Coal,Coal,266564630.0,5.00859578933418,78122.36267873
+Steam Turbine / Boiler System (ST),BIT,Bituminous Coal,Coal,257276888.0,4.834084469232852,75400.394843048
+Steam Turbine / Boiler System (ST),BFG,Blast Furnace Gas,Process & Other Gases,142067891.0,2.669373805002514,41635.978883261
+Steam Turbine / Boiler System (ST),AB,Agricultural By-Products,Biomass,66071820.0,1.2414514237903427,19363.73435922
+Steam Turbine / Boiler System (ST),PC,Petroleum Coke,Petroleum & Fuel Oil,39077178.0,0.7342376563232049,11452.387633638
+Steam Turbine / Boiler System (ST),OBS,Other Biomass Solids,Biomass,28127358.0,0.5284968483774275,8243.312936418
+Steam Turbine / Boiler System (ST),RFO,Residual Fuel Oil (No. 5 & 6),Petroleum & Fuel Oil,27863037.0,0.5235304091028974,8165.848116627
+Steam Turbine / Boiler System (ST),WH,Waste Heat (Non-Fuel Thermal Recovery),Other Thermal Fuels,22326288.0,0.41949808595484794,6543.187550448
+Steam Turbine / Boiler System (ST),OTH,Other Fuel,Other Thermal Fuels,20483730.0,0.38487748291233626,6003.18723483
+Steam Turbine / Boiler System (ST),TDF,Tire-Derived Fuels,Other Thermal Fuels,19821057.0,0.37242623910888994,5808.976996047
+Steam Turbine / Boiler System (ST),WDL,Wood Waste Liquids (excl. Black Liquor),Biomass,19435966.0,0.3651906011282978,5696.117991586
+Steam Turbine / Boiler System (ST),PUR,Purchased Steam,Other Thermal Fuels,7747269.0,0.14556672013177152,2270.499873099
+Steam Turbine / Boiler System (ST),DFO,"Distillate Fuel Oil (No. 1, 2 & 4)",Petroleum & Fuel Oil,6108539.0,0.1147759277529942,1790.235633269
+Steam Turbine / Boiler System (ST),SLW,Sludge Waste,Biomass,5924940.0,0.11132620834226079,1736.42809074
+Steam Turbine / Boiler System (ST),WO,Waste / Other Oil,Petroleum & Fuel Oil,1668602.0,0.031352070044981556,489.018856742
+Steam Turbine / Boiler System (ST),OBG,Other Biomass Gas,Biomass,978917.0,0.01839328632725072,286.892184107
+Steam Turbine / Boiler System (ST),OBL,Other Biomass Liquids,Biomass,591276.0,0.011109735316100853,173.285848596
+Steam Turbine / Boiler System (ST),LIG,Lignite Coal,Coal,500955.0,0.009412655773745768,146.815382805
+Steam Turbine / Boiler System (ST),LFG,Landfill Gas,Biomass,284420.0,0.005344087902443875,83.35525382
+Steam Turbine / Boiler System (ST),PG,Gaseous Propane,Process & Other Gases,598.0,1.1236075401383297e-05,0.175256458
